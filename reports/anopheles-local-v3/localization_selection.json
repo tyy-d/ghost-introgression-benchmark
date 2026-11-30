@@ -1,0 +1,17 @@
+{
+  "run_id": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/anopheles-local-v3/test/older/4",
+  "fingerprint": "352065b0ed5ca27b1631a37ee1420b4b1c35d17550b0969415664bfb050eb6b7",
+  "haplotype": "h17",
+  "chromosome": "1",
+  "start": 0,
+  "end": 90455,
+  "units": "zero-based half-open bp",
+  "threshold_status": "frozen",
+  "preview_threshold": null,
+  "stored_thresholds": {
+    "archie": null,
+    "trace_true_arg": null
+  },
+  "role": "test",
+  "scenario": "older"
+}

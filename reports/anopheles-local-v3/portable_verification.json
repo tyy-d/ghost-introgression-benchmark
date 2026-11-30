@@ -1,0 +1,6 @@
+{
+  "test_regions": 40,
+  "method_rows": 80,
+  "portable_metrics_and_intervals": "identical",
+  "raw_genomes_or_ARGs_included": false
+}

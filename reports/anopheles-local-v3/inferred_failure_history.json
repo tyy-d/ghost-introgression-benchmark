@@ -1,0 +1,14 @@
+{
+  "attempts": [
+    {
+      "fingerprint": "f17063f1e7af26becdcfa64d6d229926c5c26cdafd9c15bea73991b159d70053",
+      "status": "failed",
+      "finished": true,
+      "attempts": [],
+      "statistic_definition": "50-kb diversity MSE, unmapped sites, topology-only deep-coalescence fraction for h0 (not ancestry calls)",
+      "error": "RuntimeError: Command failed (1); see /Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/anopheles-local-v3/pilot/baseline/50/chain-0/singer.stdout.log",
+      "elapsed_seconds": 4.2059475826099515
+    }
+  ],
+  "compatibility_note": "Pinned SINGER rejects exact polarization probability 1 with null_emit ws>0 assertion; secondary uses supported near-certain 0.99. Known simulated ancestor remains VCF REF. Original failed pilot preserved."
+}

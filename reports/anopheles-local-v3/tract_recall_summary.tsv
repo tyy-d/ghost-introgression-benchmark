@@ -1,0 +1,19 @@
+scenario	method	length_category	recall	ci_low	ci_high	regions	tracts	true_callable_bases	bootstrap_defined_draws
+intermediate	archie	10-50 kb	0.0	0.0	0.0	10	8	165237	1999
+intermediate	archie	<10 kb	0.0	0.0	0.0	10	2	10945	1787
+intermediate	archie	>=50 kb	0.0	0.0	0.0	10	3	176309	1955
+intermediate	archie	boundary-censored	0.0	0.0	0.0	10	19	489228	2000
+intermediate	trace_true_arg	10-50 kb	0.0	0.0	0.0	10	8	165237	1999
+intermediate	trace_true_arg	<10 kb	0.0	0.0	0.0	10	2	10945	1787
+intermediate	trace_true_arg	>=50 kb	0.0	0.0	0.0	10	3	176309	1955
+intermediate	trace_true_arg	boundary-censored	0.0	0.0	0.0	10	19	489228	2000
+older	archie	10-50 kb	0.0	0.0	0.0	10	37	754988	2000
+older	archie	<10 kb	0.0	0.0	0.0	10	51	220722	2000
+older	archie	boundary-censored	0.0	0.0	0.0	10	24	298233	2000
+older	trace_true_arg	10-50 kb	0.0	0.0	0.0	10	37	754988	2000
+older	trace_true_arg	<10 kb	0.0	0.0	0.0	10	51	220722	2000
+older	trace_true_arg	boundary-censored	0.0	0.0	0.0	10	24	298233	2000
+recent	archie	10-50 kb	0.0	0.0	0.0	10	1	35701	1312
+recent	archie	boundary-censored	0.0	0.0	0.0	10	11	894647	2000
+recent	trace_true_arg	10-50 kb	0.0	0.0	0.0	10	1	35701	1312
+recent	trace_true_arg	boundary-censored	0.0	0.0	0.0	10	11	894647	2000

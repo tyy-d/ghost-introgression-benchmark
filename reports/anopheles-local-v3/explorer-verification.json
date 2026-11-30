@@ -1,0 +1,10 @@
+{
+  "source": "distributed processed-results bundle",
+  "tabs": [
+    "Performance",
+    "Ancestry tracks",
+    "Run quality"
+  ],
+  "exceptions": 0,
+  "oracle_information_warning": true
+}

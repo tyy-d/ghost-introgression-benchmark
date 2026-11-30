@@ -1,0 +1,13 @@
+scenario	metric	first_method	second_method	difference_trace_minus_archie	ci_low	ci_high	paired_replicates	paired_ids	bootstrap_defined_draws	qualification	comparison_panel
+intermediate	recall	archie	trace_true_arg	0.0	0.0	0.0	10	0,1,2,3,4,5,6,7,8,9	2000	paired replicate bootstrap	oracle-genealogy
+intermediate	fdr	archie	trace_true_arg				10	0,1,2,3,4,5,6,7,8,9	0	paired replicate bootstrap	oracle-genealogy
+intermediate	precision	archie	trace_true_arg				10	0,1,2,3,4,5,6,7,8,9	0	paired replicate bootstrap	oracle-genealogy
+null	recall	archie	trace_true_arg				10	0,1,2,3,4,5,6,7,8,9	0	paired replicate bootstrap	oracle-genealogy
+null	fdr	archie	trace_true_arg				10	0,1,2,3,4,5,6,7,8,9	0	paired replicate bootstrap	oracle-genealogy
+null	precision	archie	trace_true_arg				10	0,1,2,3,4,5,6,7,8,9	0	paired replicate bootstrap	oracle-genealogy
+older	recall	archie	trace_true_arg	0.0	0.0	0.0	10	0,1,2,3,4,5,6,7,8,9	2000	paired replicate bootstrap	oracle-genealogy
+older	fdr	archie	trace_true_arg				10	0,1,2,3,4,5,6,7,8,9	0	paired replicate bootstrap	oracle-genealogy
+older	precision	archie	trace_true_arg				10	0,1,2,3,4,5,6,7,8,9	0	paired replicate bootstrap	oracle-genealogy
+recent	recall	archie	trace_true_arg	0.0	0.0	0.0	10	0,1,2,3,4,5,6,7,8,9	2000	paired replicate bootstrap	oracle-genealogy
+recent	fdr	archie	trace_true_arg				10	0,1,2,3,4,5,6,7,8,9	0	paired replicate bootstrap	oracle-genealogy
+recent	precision	archie	trace_true_arg				10	0,1,2,3,4,5,6,7,8,9	0	paired replicate bootstrap	oracle-genealogy

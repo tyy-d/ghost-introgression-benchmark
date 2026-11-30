@@ -1,5 +1,34 @@
 # Setup and verification status
 
+## November 29 simulation-only study
+
+The TA-approved simulation direction has been implemented. The primary oracle-genealogy
+comparison completed all six calibration regions and forty test regions (ten per
+condition), using actual ArchIE and TRACE. The new report, QC plots, exact metrics,
+replicate-bootstrap intervals, PR curves, runtime tables and portable explorer
+bundle are in [anopheles-local-v3](anopheles-local-v3/research-report.md). All 45
+tests pass, and a repeated recent-ancestry region reproduced inputs and predictions
+byte for byte. Portable and original aggregation agree exactly.
+
+Neither method obtained a nonempty operating point at validation FDR <=5%. The
+frozen endpoint therefore abstains; zero null calls are not evidence of controlled
+FDR. Secondary average-precision summaries describe score ranking with paired
+replicate uncertainty. The true-genealogy input is an explicit information advantage.
+
+The optional SINGER pilot was manually stopped after 22 native starts and 21
+recovery seeds without usable chains. Exact ancestral polarization 1.0 also
+triggered an earlier native assertion; a supported 0.99 attempt remained unstable.
+No inferred performance or reconstruction-loss estimate is claimed. All inference
+processes were verified stopped. About 0.62 cumulative elapsed hours were charged,
+including historical computation, failed preflights and retraining.
+
+The source-level TRACE repair bounds numerically rounded EM transition estimates
+to [1e-6, 1-1e-6], reflecting the upstream Cython float32 local arithmetic. Nonfinite
+or materially invalid estimates still fail. A real failing genealogy is replayed
+in the test suite. Both methods receive strict ancestral-oriented biallelic sites
+and the same masks; oracle trees have migration/population labels removed before
+TRACE feature extraction. Original failed/superseded results remain archived.
+
 ## November 1 development update
 
 The November MVP now provides exact callable-base scoring, a read-only Streamlit

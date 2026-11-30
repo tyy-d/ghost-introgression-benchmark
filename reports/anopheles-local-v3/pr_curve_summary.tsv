@@ -1,0 +1,9 @@
+scenario	method	average_precision	donor_prevalence	qualification
+intermediate	archie	0.7082805888100185	0.04210683499015512	descriptive PR-curve integral; not a replacement for the frozen FDR endpoint
+intermediate	trace_true_arg	0.26310422003352024	0.04210683499015512	descriptive PR-curve integral; not a replacement for the frozen FDR endpoint
+null	archie		0.0	descriptive PR-curve integral; not a replacement for the frozen FDR endpoint
+null	trace_true_arg		0.0	descriptive PR-curve integral; not a replacement for the frozen FDR endpoint
+older	archie	0.3852533244123238	0.06373481727701072	descriptive PR-curve integral; not a replacement for the frozen FDR endpoint
+older	trace_true_arg	0.511118569224954	0.06373481727701072	descriptive PR-curve integral; not a replacement for the frozen FDR endpoint
+recent	archie	0.9529542308831892	0.0465456066376224	descriptive PR-curve integral; not a replacement for the frozen FDR endpoint
+recent	trace_true_arg	0.03138957974086788	0.0465456066376224	descriptive PR-curve integral; not a replacement for the frozen FDR endpoint

@@ -1,0 +1,14 @@
+{
+  "decision": "stop-secondary-repeated-native-failures",
+  "native_starts_observed": 22,
+  "native_recovery_seeds_observed": 21,
+  "wrapper_recoveries_logged": 15,
+  "native_checkpoint_files": [
+    "singer_nodes_0.txt",
+    "singer_nodes_1.txt",
+    "singer_nodes_2.txt"
+  ],
+  "elapsed_batch_seconds": 201.58168196678162,
+  "convergence": "unresolved; no usable independent chains",
+  "note": "Stopped rather than exhausting 100 upstream auto-retries. Primary oracle comparison complete; inferred performance not claimed."
+}

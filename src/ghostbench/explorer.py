@@ -7,7 +7,13 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-from ghostbench.analysis import bootstrap_summary, collect, paired_differences, preview
+from ghostbench.analysis import (
+    bootstrap_summary,
+    collect,
+    paired_differences,
+    pooled_curves,
+    preview,
+)
 from ghostbench.figures import (
     LABELS,
     export_bundle,
@@ -83,6 +89,12 @@ def main():
     show_diagnostics = st.sidebar.checkbox("Show diagnostic-only runs", value=diagnostic_default)
     if not show_diagnostics:
         available = available[available.eligible_test.eq(True)]
+    panels = sorted(available.comparison_panel.unique())
+    selected_panel = st.sidebar.selectbox("Comparison panel", panels,
+        index=panels.index("oracle-genealogy") if "oracle-genealogy" in panels else 0)
+    available = available[available.comparison_panel == selected_panel]
+    if selected_panel == "oracle-genealogy":
+        st.info("ORACLE GENEALOGIES: TRACE receives true simulated trees; this is not a comparison of complete sequence-analysis pipelines.")
     scenarios = sorted(available.scenario.unique())
     chosen = st.sidebar.multiselect("Conditions", scenarios, default=scenarios)
     methods = st.sidebar.multiselect("Methods", sorted(available.method.unique()), default=sorted(available.method.unique()), format_func=lambda key: LABELS[key])
@@ -94,7 +106,7 @@ def main():
             if not selected.eligible_test.eq(True).all():
                 st.warning("DIAGNOSTIC / UNFROZEN RESULTS: exploratory functionality evidence, not the calibrated research comparison.")
             summary = bootstrap_summary(selected)
-            figure = static_performance(selected, summary)
+            figure = static_performance(selected, summary, pooled_curves(selected))
             st.image(figure_bytes(figure))
             st.dataframe(summary, hide_index=True)
             st.subheader("Paired differences: TRACE minus ArchIE")
@@ -124,7 +136,7 @@ def main():
             st.warning("EXPLORATORY PREVIEW — excluded from frozen research results and report conclusions.")
         frame, errors, mask, view = track_data(path, haplotype, start, end, threshold)
         st.plotly_chart(plotly_tracks(frame, errors, mask, view), width="stretch")
-        st.caption("All tracks share the x-axis. White gaps are inaccessible. Black outlines: FP; purple: FN. Export uses the Start/End controls; transient mouse zoom is not saved.")
+        st.caption("All tracks share the x-axis. White gaps are inaccessible. Colored lines: posterior scores; filled bars: calls. Black outlines: FP; purple: FN. Export uses the Start/End controls; transient mouse zoom is not saved.")
         st.dataframe(errors, hide_index=True)
         if exploratory:
             st.dataframe(pd.DataFrame([preview(group, threshold) | {"method": method}

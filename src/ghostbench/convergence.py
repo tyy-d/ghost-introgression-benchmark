@@ -49,7 +49,7 @@ def chain_diagnostics(chains):
 
 def diagnose_tables(tables):
     diagnostics = {name: chain_diagnostics([table[name].to_numpy() for table in tables])
-                   for name in ["diversity_fit", "incompatibilities", "ancestry_fraction_h0"]}
+                   for name in ["diversity_fit", "incompatibilities", "deep_coalescence_fraction_h0" if "deep_coalescence_fraction_h0" in tables[0] else "ancestry_fraction_h0"]}
     informative = [value for value in diagnostics.values() if value["status"] != "constant-uninformative"]
     passed = len(informative) >= 2 and all(value["status"] == "pass" for value in informative)
     return {"status": "screened" if passed else "unresolved", "diagnostics": diagnostics,
@@ -59,9 +59,6 @@ def diagnose_tables(tables):
 def posterior_statistics(trees, config, destination, deadline=None):
     """Use real per-posterior TRACE calls for the predeclared focal haplotype h0."""
     import tskit
-
-    from . import trace_runner
-    from .simulation import sample_metadata
 
     rows = []
     for index, path in enumerate(trees):
@@ -78,15 +75,11 @@ def posterior_statistics(trees, config, destination, deadline=None):
                 if len(site.mutations) > 2 or (len(site.mutations) == 2
                         and all(mutation.node != tree.root for mutation in site.mutations)):
                     incompatible += 1
-        metadata = sample_metadata(ts, config["target_diploids"])
-        # Only h0 is focal; retain every other leaf as a comparison sample.
-        metadata.loc[metadata.haplotype != "h0", "population"] = "reference"
-        result_dir = Path(destination) / f"posterior-{index}"
-        trace_runner.predict([path], metadata, config, result_dir)
-        predictions = pd.read_csv(result_dir / "predictions.tsv", sep="\t")
-        ancestry = float(((predictions.end-predictions.start) * (predictions.probability >= 0.5)).sum() / ts.sequence_length)
+        # A topology-only mixing proxy, not an ancestry call or a truth label.
+        deep_span = sum(tree.span for tree in ts.trees()
+                        if tree.parent(0) != tskit.NULL and tree.time(tree.parent(0)) > config["trace_time"])
         rows.append({"sample": index, "diversity_fit": fit, "incompatibilities": incompatible,
-                     "ancestry_fraction_h0": ancestry})
+                     "deep_coalescence_fraction_h0": deep_span / ts.sequence_length})
     return pd.DataFrame(rows)
 
 
@@ -119,30 +112,31 @@ def pilot(config, output):
             return old
         raise ValueError("Interrupted pilot requires a fresh output directory")
     report = {"fingerprint": fingerprint, "status": "unresolved", "finished": False,
-              "attempts": [], "statistic_definition": "50-kb diversity MSE, unmapped sites, actual TRACE ancestry fraction for h0"}
+              "attempts": [], "statistic_definition": "50-kb diversity MSE, unmapped sites, topology-only deep-coalescence fraction for h0 (not ancestry calls)"}
     write_json(report_path, report)
     try:
         for retained in config.get("pilot_ladder", [50, 100, 200]):
             conditions = []
             setting = {"singer_samples": retained, "singer_burnin": retained, "singer_thin": 5}
             for scenario_index, (name, fraction) in enumerate([("baseline", 0.05), ("null", 0.0)]):
-                parameters = config | setting | {"seed": 900000+1000*scenario_index, "admixture_fraction": fraction}
+                parameters = config | setting | {"seed": config.get("pilot_simulation_seed", 900000)+1000*scenario_index, "admixture_fraction": fraction}
                 base = output / name / str(retained)
                 generate(parameters, base)
-                tables = []
-                for chain in range(2):
+                def run_chain(chain):
                     remaining = limit - (time.monotonic()-started)
                     if remaining <= 0:
                         raise TimeoutError("Convergence pilot budget exhausted")
-                    settings = parameters | {"singer_seed": 950000+1000*scenario_index+chain,
+                    settings = parameters | {"singer_seed": config.get("pilot_chain_seed", 950000)+1000*scenario_index+chain,
                                              "job_timeout_seconds": remaining}
                     chain_dir = base / f"chain-{chain}"
                     trees, seconds = infer_arg(base / "inputs/sequences.vcf", settings, chain_dir)
                     table = posterior_statistics(trees, settings, chain_dir / "trace_diagnostics", deadline=started+limit)
                     table.to_csv(chain_dir / "diagnostics.tsv", sep="\t", index=False)
-                    tables.append(table)
                     if time.monotonic()-started >= limit:
                         raise TimeoutError("Convergence pilot budget exhausted")
+                    return table
+
+                tables = [run_chain(chain) for chain in range(2)]
                 result = {"scenario": name, **diagnose_tables(tables)}
                 conditions.append(result)
             report["attempts"].append({"settings": setting, "conditions": conditions})

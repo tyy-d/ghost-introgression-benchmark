@@ -1,0 +1,15 @@
+[
+  {
+    "haplotype": "h17",
+    "chromosome": "1",
+    "start": 29225,
+    "end": 40455,
+    "bases": 11230,
+    "error": "FN",
+    "run_id": "test/older/4",
+    "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/reports/anopheles-local-v3/explorer-results/test/older/4",
+    "scenario": "older",
+    "replicate": 4,
+    "method": "archie"
+  }
+]

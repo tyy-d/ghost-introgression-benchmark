@@ -6,7 +6,7 @@ These are requirements extracted from the assignment, separate from project pref
 ## Assignment requirements
 
 - A computational biology data-analysis or simulation project for which data is available.
-- Written approval from the professor or TA by **November 14**. Approval has not been recorded.
+- Written approval from the professor or TA by **November 14**. The user confirmed TA approval of the simulation-only direction on November 29; a written approval artifact is not stored in this repository.
 - Final submission due **December 8** according to the slides.
 - Approximately two introduction pages explaining literature, precise question, and data contents and omissions.
 - Compare two tools/approaches with results and validity/comparison tests.

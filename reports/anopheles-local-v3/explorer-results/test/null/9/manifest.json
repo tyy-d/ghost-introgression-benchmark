@@ -1,0 +1,107 @@
+{
+  "role": "test",
+  "scenario": "null",
+  "replicate": 9,
+  "identity": {
+    "schema": 2,
+    "config": {
+      "sequence_length": 100000,
+      "target_diploids": 10,
+      "reference_diploids": 10,
+      "effective_size": 409527.12801416,
+      "donor_split": 2000000,
+      "reference_split": 50000,
+      "admixture_time": 2000,
+      "admixture_fraction": 0.0,
+      "mutation_rate": 3.5e-09,
+      "recombination_rate": 1.3e-08,
+      "window_size": 50000,
+      "trace_time": 1000000,
+      "trace_resolution": 1000,
+      "singer_samples": 4,
+      "singer_burnin": 4,
+      "singer_thin": 1,
+      "convergence_status": "not-applicable",
+      "arg_source": "true",
+      "demographic_model": "GabonAg1000G_1A17",
+      "mutation_model": "JC69",
+      "training_scenarios": [
+        {
+          "admixture_fraction": 0.0,
+          "admixture_time": 2000
+        },
+        {
+          "admixture_fraction": 0.05,
+          "admixture_time": 500
+        },
+        {
+          "admixture_fraction": 0.05,
+          "admixture_time": 2000
+        },
+        {
+          "admixture_fraction": 0.05,
+          "admixture_time": 8000
+        }
+      ],
+      "training_seed": 1000000,
+      "calibration_status": "independent-validation",
+      "inference_polarization": 1.0,
+      "role": "test",
+      "seed": 3000018,
+      "scenario": "null",
+      "replicate": 9
+    },
+    "thresholds": {
+      "archie": null,
+      "trace_true_arg": null
+    },
+    "software": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "msprime": "1.4.5",
+      "tskit": "1.0.4",
+      "pandas": "3.1.0",
+      "scikit-learn": "1.9.1",
+      "tracehmm": "0.0.1a0",
+      "psutil": "7.2.2",
+      "stdpopsim": "0.3.0"
+    },
+    "source": {
+      "simulation.py": "b028b211a9ed3563d92e7ac745af5345417c92c5d4ffe9540c7d8c66653757c7",
+      "archie.py": "be81dbce65f8ff227b6b34bfde7b99f2c2ab63c7cfaa1b47cd4ffc7bf6cfe558",
+      "trace_runner.py": "5c38a747c488ff5fec55e95c386e95e7ad9398f17ce7a2075a80380e47761b52",
+      "evaluation.py": "24a4c7a7097a17eafa2f617a8cb9fd26b1246961bafe074578907d278d0c5899",
+      "pipeline.py": "81204cc221a7c1a901bfee2e46b2ad48ffaad6894ff7f9af36dcd3b9dab81f8e",
+      "io.py": "e63456cd9ff2be0d2a9f5e02572a93e50ea304a25849e387698d8facde0b75ae",
+      "process.py": "ae3dfa202b5f0d47b10ad2c8f84799c2ae1e3359d070e0f4f58f2cae0f02e6c4",
+      "registry.py": "4cf3c9e1b928d9be3eaa2fa3fb3befb471863adce75e0af2ad958c5529fca5fa",
+      "biology.py": "074147e90465d849c18cc597f2206ace195c1aee57c904d45fa1628603b01496",
+      "trace_compat.py": "241f16daae533610188616c4b54f5fd1a58b7a710df2bbbfc25d812206441bbd",
+      "archie_glm.R": "2ace45c053a968c5e408c32bb191069d42df3f92468a4ca95d2551778355610c"
+    },
+    "model_sha256": "d6449025cce5842a31064c9ebff0f6aa45c9d73b7d79bb85f02d88031af3c3de",
+    "model_metadata_sha256": "733fdade83ea445d535b59e800b49ea7a1ad0b18e8ce5fa255f088f72afac16c",
+    "singer_sha256": null,
+    "wrapper_sha256": null,
+    "r_version": "Rscript (R) version 4.6.2 (2026-10-29)"
+  },
+  "status": "complete",
+  "schema": 2,
+  "bundle_kind": "processed-view-only",
+  "artifact_dir": "processed",
+  "source_fingerprint": "bbd2db582afe4c144c92a90d91bfb62c18d0e7b1fd3b8994b0c78035c37e4e78",
+  "fingerprint": "c0efa28fffb3a22e2590b082137dbb667bc2236f507e98f9c9a65346ea4e8543",
+  "artifact_hashes": {
+    "config.json": "b1e1e1539b1884b4a19583c41e46d896a39a0d4e6c627034400294c9971fdb13",
+    "runtime.json": "0632ac1acf19d1dc737a91e6fe6605992f53179afabc4efd8b067d95dd635850",
+    "base_metrics.json": "19c766921c891507936b0119508ab0cc0211acd967d5b5bf47b543ef30811962",
+    "provenance.json": "1a0b5112597ff6e4ac3157edc33f1b620d16b74438b388619d0ee953bba6d7c9",
+    "inputs/samples.tsv": "8fcf2030e86a371823d474082d6a69c7ee2f4b72beb0cbbe7f90484818f2e5ef",
+    "inputs/callable.tsv": "e58970d2748010d645af879d2c44c7091531e9161a7d8e1b1cd8e4aa16d86ca2",
+    "archie/segments.tsv": "3fe0f4f74b55db40ab5827c0327441464ca30b5cf6ba88a7bd323c6208da3f3b",
+    "trace_true_arg/segments.tsv": "cb3135259b7b99b00f15dcf200324d88e3d523b68b87f6df3f0e902b1eff37fa",
+    "biology.json": "146b30bddd0806168fd6fab09d0831e116889e302f15e830b8add31ed620a6b5",
+    "site_filter.json": "a15e475183c929ce5f9c2e64252eca53ead74589bda4de8107a965be76945212"
+  },
+  "note": "Processed probabilities and ancestry only. Raw inputs and ARGs are not distributed. Fingerprint differs from an inference run, so this bundle cannot be resumed as one."
+}

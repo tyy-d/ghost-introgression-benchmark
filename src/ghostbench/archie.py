@@ -77,12 +77,15 @@ def features(genotypes, positions, target_haplotypes, window_start, window_end):
 
 
 def training_window(task):
-    from .simulation import donor_intervals, simulate
+    from .simulation import donor_intervals, inference_sites, simulate
 
     config, index, offset = task
     seed = config["training_seed"] + offset + 2 * index
-    fraction = config["admixture_fraction"] if index % 2 else 0.0
+    scenario = config.get("training_scenarios", [])[index % len(config["training_scenarios"])] if config.get("training_scenarios") else {}
+    config = config | scenario
+    fraction = scenario.get("admixture_fraction", config["admixture_fraction"] if index % 2 else 0.0)
     ts = simulate(config, seed, length=config["window_size"], fraction=fraction)
+    ts, _ = inference_sites(ts)
     count = 2 * config["target_diploids"]
     matrix = features(ts.genotype_matrix(), np.array(ts.tables.sites.position), count,
                       0, config["window_size"])
@@ -121,7 +124,9 @@ def train(config, output):
         rscript(), str(ROOT / "scripts/archie_glm.R"), "train",
         str(output / "training.tsv"), str(output / "model.rds"),
     ], output / "train.log")
+    from .biology import model_signature
     write_json(output / "training_summary.json", {
+        "biology_signature": model_signature(config), "training_config": config,
         "windows": len(tasks), "labeled_haplotypes": int(eligible.sum()),
         "positive_haplotypes": int((labels == 1).sum()), "seed": config["training_seed"],
         "features": matrix.shape[1], "glm_seconds": seconds,
@@ -145,6 +150,10 @@ def predict(vcf, metadata, config, model, output, replicate="0", chromosome="1",
     count = int((metadata.population == "target").sum())
     training = json.loads((Path(model).parent / "training_summary.json").read_text())
     reference_count = int((metadata.population == "reference").sum())
+    if config.get("demographic_model"):
+        from .biology import model_signature
+        if training.get("biology_signature") != model_signature(config):
+            raise ValueError("ArchIE model biology/orientation/training design does not match; retrain")
     if (training.get("target_haplotypes") != count
             or training.get("reference_haplotypes") != reference_count
             or training.get("window_size") != config["window_size"]):

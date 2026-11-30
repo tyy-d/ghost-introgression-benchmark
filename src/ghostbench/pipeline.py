@@ -12,6 +12,7 @@ from pathlib import Path
 import pandas as pd
 
 from . import archie, trace_runner
+from .biology import methods, panel
 from .evaluation import (
     base_curve,
     base_metrics,
@@ -26,7 +27,7 @@ from .simulation import generate
 ROOT = Path(__file__).resolve().parents[2]
 
 
-def provenance(output):
+def provenance(output, config=None):
     commits = {}
     for name in ["ArchIE", "trace", "SINGER", "SINGER-source"]:
         path = ROOT / "vendor" / name
@@ -41,13 +42,13 @@ def provenance(output):
     for path in sorted((ROOT / "src").rglob("*.py")):
         source_hash.update(str(path.relative_to(ROOT)).encode())
         source_hash.update(path.read_bytes())
-    native = Path(trace_runner.singer_binary()).parent / "singer"
+    native = Path(trace_runner.singer_binary()).parent / "singer" if config is None or "trace" in methods(config) else None
     r_version = subprocess.run([archie.rscript(), "--version"], capture_output=True, text=True)
     write_json(Path(output) / "provenance.json", {
         "python": platform.python_version(), "platform": platform.platform(),
         "upstream_commits": commits, "packages": versions,
         "project_source_sha256": source_hash.hexdigest(),
-        "singer_binary_sha256": hashlib.sha256(native.read_bytes()).hexdigest(),
+        "singer_binary_sha256": hashlib.sha256(native.read_bytes()).hexdigest() if native else None,
         "r_version": (r_version.stdout + r_version.stderr).strip(),
     })
 
@@ -61,7 +62,7 @@ def evaluate(output, config, thresholds=None):
     targets = metadata.query("population == 'target'").haplotype.tolist()
     results = []
     primary = []
-    for method in ["archie", "trace", "trace_true_arg"]:
+    for method in methods(config):
         path = output / method / "predictions.tsv"
         if not path.exists():
             raise FileNotFoundError(f"Missing method output cannot be scored as no ancestry: {path}")
@@ -75,7 +76,7 @@ def evaluate(output, config, thresholds=None):
         segments.to_csv(output / method / "segments.tsv", sep="\t", index=False)
         base_curve(segments).to_csv(output / method / "base_curve.tsv", sep="\t", index=False)
         interpretation = "alternative-history call rate" if config.get("ancestral_structure") else "simulation accuracy"
-        row = {"method": method, "interpretation": interpretation,
+        row = {"method": method, "comparison_panel": panel(config), "interpretation": interpretation,
                "threshold_status": "frozen" if thresholds is not None else "diagnostic-unfrozen",
                **base_metrics(segments, threshold)}
         if config.get("ancestral_structure"):
@@ -95,7 +96,7 @@ def _execute_run(config, output, model, include_true_arg=True, thresholds=None):
     output = Path(output).resolve()
     output.mkdir(parents=True, exist_ok=True)
     generate(config, output)
-    provenance(output)
+    provenance(output, config)
     metadata = pd.read_csv(output / "inputs/samples.tsv", sep="\t")
     runtimes = {}
     training_summary = json.loads((Path(model).parent / "training_summary.json").read_text())
@@ -104,16 +105,17 @@ def _execute_run(config, output, model, include_true_arg=True, thresholds=None):
     archie.predict(output / "inputs/sequences.vcf", metadata, config, model,
                    output / "archie", replicate=str(config["seed"]))
     runtimes["archie_inference_seconds"] = time.monotonic() - started
-    trees, runtimes["singer_seconds"] = trace_runner.infer_arg(
-        output / "inputs/sequences.vcf", config, output / "singer"
-    )
-    runtimes["trace_hmm_seconds"] = trace_runner.predict(
-        trees, metadata, config, output / "trace", replicate=str(config["seed"])
-    )
-    runtimes["trace_end_to_end_seconds"] = (
-        runtimes["singer_seconds"] + runtimes["trace_hmm_seconds"]
-    )
-    if include_true_arg:
+    if "trace" in methods(config):
+        trees, runtimes["singer_seconds"] = trace_runner.infer_arg(
+            output / "inputs/sequences.vcf", config, output / "singer"
+        )
+        runtimes["trace_hmm_seconds"] = trace_runner.predict(
+            trees, metadata, config, output / "trace", replicate=str(config["seed"])
+        )
+        runtimes["trace_end_to_end_seconds"] = (
+            runtimes["singer_seconds"] + runtimes["trace_hmm_seconds"]
+        )
+    if include_true_arg and "trace_true_arg" in methods(config):
         runtimes["trace_true_arg_seconds"] = trace_runner.predict(
             [output / "truth/ancestry.trees"], metadata, config,
             output / "trace_true_arg", replicate=str(config["seed"]), method="trace_true_arg",
@@ -127,8 +129,9 @@ def _execute_run(config, output, model, include_true_arg=True, thresholds=None):
                     largest_child_peak_rss_bytes=children_after.ru_maxrss*scale)
     write_json(output / "runtime.json", runtimes)
     evaluate(output, config, thresholds)
-    from .report import create_report
-    create_report(output)
+    if config.get("arg_source", "both") == "both":
+        from .report import create_report
+        create_report(output)
 
 
 def run(config, output, model, include_true_arg=True, thresholds=None):

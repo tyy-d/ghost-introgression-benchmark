@@ -6,10 +6,11 @@ import json
 import time
 from pathlib import Path
 
+from .biology import methods
 from .io import write_json
 
 ROOT = Path(__file__).resolve().parents[2]
-CORE_FILES = ["simulation.py", "archie.py", "trace_runner.py", "evaluation.py", "pipeline.py", "io.py", "process.py", "registry.py"]
+CORE_FILES = ["simulation.py", "archie.py", "trace_runner.py", "evaluation.py", "pipeline.py", "io.py", "process.py", "registry.py", "biology.py", "trace_compat.py"]
 METHODS = ["archie", "trace", "trace_true_arg"]
 
 
@@ -28,16 +29,16 @@ def identity(config, model, thresholds):
     from .trace_runner import singer_binary
 
     versions = {}
-    for package in ["numpy", "scipy", "msprime", "tskit", "pandas", "scikit-learn", "tracehmm", "psutil"]:
+    for package in ["numpy", "scipy", "msprime", "tskit", "pandas", "scikit-learn", "tracehmm", "psutil", "stdpopsim"]:
         versions[package] = importlib.metadata.version(package)
     r = subprocess.run([rscript(), "--version"], capture_output=True, text=True, check=True)
-    wrapper = Path(singer_binary())
+    wrapper = Path(singer_binary()) if "trace" in methods(config) else None
     source = {name: digest(ROOT / "src/ghostbench" / name) for name in CORE_FILES}
     source["archie_glm.R"] = digest(ROOT / "scripts/archie_glm.R")
     payload = {"schema": 2, "config": config, "thresholds": thresholds, "software": versions,
                "source": source, "model_sha256": digest(model),
                "model_metadata_sha256": digest(Path(model).parent / "training_summary.json"),
-               "singer_sha256": digest(wrapper.parent / "singer"), "wrapper_sha256": digest(wrapper),
+               "singer_sha256": digest(wrapper.parent / "singer") if wrapper else None, "wrapper_sha256": digest(wrapper) if wrapper else None,
                "r_version": (r.stdout+r.stderr).strip()}
     fingerprint = hashlib.sha256(json.dumps(payload, sort_keys=True).encode()).hexdigest()
     return fingerprint, payload
@@ -113,7 +114,11 @@ class Run:
             required = ["config.json", "runtime.json", "base_metrics.json", "provenance.json",
                         "inputs/sequences.vcf", "inputs/samples.tsv", "inputs/callable.tsv",
                         "truth/ancestry.tsv", "truth/ancestry.trees"]
-            required += [f"{method}/{name}" for method in METHODS for name in ["predictions.tsv", "segments.tsv", "grid.tsv", "base_curve.tsv"]]
+            required += [f"{method}/{name}" for method in methods(self.payload["config"]) for name in ["predictions.tsv", "segments.tsv", "grid.tsv", "base_curve.tsv"]]
+            if self.payload["config"].get("demographic_model"):
+                required += ["biology.json", "site_filter.json"]
+            if "trace" in methods(self.payload["config"]):
+                required += ["singer/quality.json"]
             try:
                 self.manifest["artifact_hashes"] = {name: digest(self.data / name) for name in required}
                 self.manifest["input_hashes"] = {name: self.manifest["artifact_hashes"][name] for name in required if name.startswith("inputs/")}

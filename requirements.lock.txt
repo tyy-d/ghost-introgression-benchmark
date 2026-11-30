@@ -1,6 +1,7 @@
 # Verified Python 3.13 environment. Install pinned upstream TRACE separately; see configs/upstream-lock.json.
 altair==6.3.0
 anyio==4.16.0
+appdirs==1.4.4
 attrs==26.1.0
 certifi==2026.10.23
 charset-normalizer==3.5.2
@@ -48,6 +49,7 @@ pydeck==0.9.3
 Pygments==2.21.0
 pyparsing==3.3.3
 pysam==0.24.1
+pyslim==1.1.1
 pytest==9.2.0
 python-dateutil==3.0.0
 python-multipart==0.0.33
@@ -65,6 +67,7 @@ scipy==1.18.1
 six==1.17.0
 sortedcontainers==2.4.0
 starlette==1.10.0
+stdpopsim==0.3.0
 streamlit==1.66.1
 threadpoolctl==3.7.0
 tqdm==4.70.1

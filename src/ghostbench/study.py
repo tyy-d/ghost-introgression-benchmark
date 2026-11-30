@@ -10,16 +10,18 @@ from pathlib import Path
 
 import pandas as pd
 
+from .biology import methods
 from .evaluation import base_curve, fdr_threshold
 from .io import terminate_group, write_json
-from .registry import METHODS, digest, identity, validate_complete
+from .registry import digest, identity, validate_complete
 
 COMPUTE_KEYS = ["sequence_length", "target_diploids", "reference_diploids", "effective_size",
                 "donor_split", "reference_split", "admixture_time", "admixture_fraction",
                 "mutation_rate", "recombination_rate", "window_size", "trace_time", "trace_resolution",
                 "singer_samples", "singer_burnin", "singer_thin", "ancestral_structure",
                 "reference_admixture_fraction", "simulation_effective_size", "convergence_status",
-                "pilot_fingerprint"]
+                "pilot_fingerprint", "arg_source", "demographic_model", "mutation_model", "training_scenarios",
+                "training_seed", "calibration_status", "inference_polarization"]
 
 
 def experiment_config(config, role, seed, scenario="baseline", replicate=0, changes=None):
@@ -118,12 +120,12 @@ def calibration(config, output, model, budget):
         jobs.append({"config": parameters, "output": str((output / "validation" / str(replicate)).resolve()),
                      "model": str(Path(model).resolve()), "thresholds": None})
     batch(jobs, config, output, budget)
-    pools = {method: [] for method in METHODS}
+    pools = {method: [] for method in methods(config)}
     records = []
     for job in jobs:
         data, manifest = validate_complete(job["output"])
         records.append({"path": job["output"], "fingerprint": manifest["fingerprint"], "seed": job["config"]["seed"]})
-        for method in METHODS:
+        for method in methods(config):
             pools[method].append(pd.read_csv(data / method / "segments.tsv", sep="\t"))
     selected = {}
     for method, frames in pools.items():
@@ -152,6 +154,8 @@ def validate_seed_ranges(config, model):
 
 def configured(config, output):
     config = dict(config)
+    if config.get("arg_source") == "true":
+        return config | {"convergence_status": "not-applicable", "calibration_status": "independent-validation"}
     pilot_path = Path(output) / "pilot" / "pilot.json"
     if not pilot_path.exists():
         raise ValueError("Run the convergence pilot before calibration or research inference")
@@ -163,7 +167,7 @@ def configured(config, output):
         raise ValueError("Convergence is unresolved: retain diagnostic-only results, do not silently run the research benchmark")
     config.update(report["selected_settings"])
     config.update(convergence_status="screened", pilot_fingerprint=digest(pilot_path))
-    return config
+    return config | {"calibration_status": "independent-validation"}
 
 
 def run_study(config, output, model, stage="core"):

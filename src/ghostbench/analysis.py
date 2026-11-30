@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from .evaluation import base_metrics
+from .evaluation import base_curve, base_metrics
 from .io import write_json
 from .registry import validate_complete
 
@@ -50,9 +50,11 @@ def collect(root):
                "scenario": manifest.get("scenario"), "replicate": manifest.get("replicate"),
                "error": manifest.get("error", ""), "fingerprint": manifest["fingerprint"]}
         configuration = manifest.get("identity", {}).get("config", {})
+        oracle = configuration.get("arg_source") == "true"
+        row["comparison_panel"] = "oracle-genealogy" if oracle else "inferred-genealogy"
+        input_ready = oracle or configuration.get("convergence_status") == "screened"
         row["eligible_test"] = (row["role"] == "test" and row["status"] == "complete"
-                                and configuration.get("convergence_status") == "screened"
-                                and manifest.get("identity", {}).get("thresholds") is not None)
+                                and input_ready and manifest.get("identity", {}).get("thresholds") is not None)
         if manifest["status"] in {"complete", "diagnostic-only"}:
             try:
                 data, checked = validate_complete(path.parent)
@@ -78,6 +80,9 @@ def bootstrap_summary(frame, draws=2000, seed=20261101):
     rows = []
     if frame.empty:
         return pd.DataFrame()
+    if "comparison_panel" in frame:
+        return pd.concat([bootstrap_summary(group.drop(columns="comparison_panel"), draws, seed).assign(comparison_panel=panel)
+                          for panel, group in frame.groupby("comparison_panel", sort=True)], ignore_index=True)
     for (scenario, method), group in frame.groupby(["scenario", "method"], sort=True):
         if group.replicate.duplicated().any():
             raise ValueError("Duplicate replicate IDs in a scenario/method")
@@ -108,9 +113,13 @@ def paired_differences(frame, draws=2000, seed=20261101):
     rows = []
     if frame.empty:
         return pd.DataFrame()
+    if "comparison_panel" in frame:
+        return pd.concat([paired_differences(group.drop(columns="comparison_panel"), draws, seed).assign(comparison_panel=panel)
+                          for panel, group in frame.groupby("comparison_panel", sort=True)], ignore_index=True)
     for scenario, group in frame.groupby("scenario", sort=True):
         first = group[group.method == "archie"].set_index("replicate")
-        second = group[group.method == "trace"].set_index("replicate")
+        comparator = "trace" if "trace" in set(group.method) else "trace_true_arg"
+        second = group[group.method == comparator].set_index("replicate")
         ids = sorted(set(first.index) & set(second.index))
         if not ids:
             continue
@@ -127,7 +136,7 @@ def paired_differences(frame, draws=2000, seed=20261101):
         for key in keys:
             a, b = estimates[0][key], estimates[1][key]
             interval = np.quantile(samples[key], [0.025, 0.975]) if len(samples[key]) else [None, None]
-            rows.append({"scenario": scenario, "metric": key, "difference_trace_minus_archie": b-a if a is not None and b is not None else None,
+            rows.append({"scenario": scenario, "metric": key, "first_method": "archie", "second_method": comparator, "difference_trace_minus_archie": b-a if a is not None and b is not None else None,
                          "ci_low": interval[0], "ci_high": interval[1], "paired_replicates": len(ids),
                          "paired_ids": ",".join(map(str, ids)), "bootstrap_defined_draws": len(samples[key]),
                          "qualification": "paired replicate bootstrap" if len(ids) >= 5 else "descriptive: fewer than five paired replicates"})
@@ -165,7 +174,7 @@ def error_regions(segments, threshold):
 def select_errors(frame):
     candidates = []
     for result in frame.itertuples():
-        if result.interpretation != "simulation accuracy" or result.method == "trace_true_arg":
+        if result.interpretation != "simulation accuracy":
             continue
         data, _ = validate_complete(result.path)
         segments = pd.read_csv(data / result.method / "segments.tsv", sep="\t")
@@ -193,7 +202,8 @@ def summarize(root, draws=2000):
     if not frame.empty:
         frame = frame[frame.eligible_test.eq(True)].copy()
         # Paired comparison uses complete pairs for all group summaries as well.
-        paired = frame.groupby(["scenario", "replicate"]).method.transform(lambda x: {"archie", "trace"}.issubset(set(x)))
+        groups = ["comparison_panel", "scenario", "replicate"]
+        paired = frame.groupby(groups).method.transform(lambda x: "archie" in set(x) and bool({"trace", "trace_true_arg"} & set(x)))
         frame = frame[paired]
     summary = bootstrap_summary(frame, draws)
     differences = paired_differences(frame, draws)
@@ -209,3 +219,80 @@ def summarize(root, draws=2000):
 
 def preview(segments, threshold):
     return base_metrics(segments, threshold) | {"operating_point": "preview", "threshold_status": "EXPLORATORY PREVIEW - not a frozen research result"}
+
+
+def pooled_curves(frame):
+    """Test-label PR curves are descriptive; they never select frozen thresholds."""
+    curves = []
+    if frame.empty:
+        return pd.DataFrame()
+    for keys, group in frame.groupby(["comparison_panel", "scenario", "method"], sort=True):
+        segments = []
+        for run in group.itertuples():
+            data, _ = validate_complete(run.path)
+            segments.append(pd.read_csv(data / run.method / "segments.tsv", sep="\t"))
+        curve = base_curve(pd.concat(segments, ignore_index=True))
+        for key, value in zip(["comparison_panel", "scenario", "method"], keys, strict=True):
+            curve[key] = value
+        curve["replicates"] = len(group)
+        curves.append(curve)
+    return pd.concat(curves, ignore_index=True)
+
+
+def ranking_summary(frame, draws=2000, seed=20261101):
+    """Weighted average precision; bootstrap entire regions with paired draw IDs."""
+    from threadpoolctl import threadpool_limits
+
+    records, differences = [], []
+    for (panel, scenario), group in frame.groupby(['comparison_panel', 'scenario'], sort=True):
+        ids = sorted(group.replicate.unique())
+        rng = np.random.default_rng(seed)
+        choices = rng.integers(0, len(ids), (draws, len(ids))) if len(ids) >= 5 else []
+        weights = np.array([np.bincount(choice, minlength=len(ids)) for choice in choices])
+        method_draws, estimates = {}, {}
+        for method, data_group in group.groupby('method', sort=True):
+            tables = []
+            for run in data_group.itertuples():
+                data, _ = validate_complete(run.path)
+                segments = pd.read_csv(data / method / 'segments.tsv', sep='\t')
+                tables.append(segments.assign(replicate=run.replicate))
+            all_segments = pd.concat(tables, ignore_index=True)
+            scores = sorted(all_segments.probability.unique(), reverse=True)
+            binned = all_segments.assign(tp=all_segments.bases*all_segments.truth.astype(int),
+                fp=all_segments.bases*(~all_segments.truth.astype(bool)).astype(int)).groupby(['replicate', 'probability'])[['tp', 'fp']].sum()
+            tp = binned.tp.unstack(fill_value=0).reindex(index=ids, columns=scores, fill_value=0).to_numpy(dtype=float)
+            fp = binned.fp.unstack(fill_value=0).reindex(index=ids, columns=scores, fill_value=0).to_numpy(dtype=float)
+
+            def ap(t, f):
+                total = t.sum()
+                if total == 0:
+                    return np.nan
+                cumulative_t = t.cumsum()
+                denominator = cumulative_t+f.cumsum()
+                precision = np.divide(cumulative_t, denominator, out=np.zeros_like(cumulative_t, dtype=float), where=denominator > 0)
+                return float(np.sum((t/total)*precision))
+
+            estimate = ap(tp.sum(axis=0), fp.sum(axis=0))
+            values = []
+            with threadpool_limits(limits=1):
+                for counts in weights:
+                    values.append(ap(counts @ tp, counts @ fp))
+            values = np.asarray(values)
+            finite = values[np.isfinite(values)]
+            low, high = np.quantile(finite, [0.025, 0.975]) if len(finite) else [None, None]
+            prevalence = tp.sum()/(tp.sum()+fp.sum())
+            records.append({'comparison_panel': panel, 'scenario': scenario, 'method': method,
+                'average_precision': estimate if np.isfinite(estimate) else None, 'ci_low': low, 'ci_high': high,
+                'donor_prevalence': float(prevalence), 'regions': len(ids),
+                'bootstrap_defined_draws': len(finite), 'qualification': 'secondary PR-curve summary; frozen FDR endpoint unchanged'})
+            method_draws[method], estimates[method] = values, estimate
+        comparator = 'trace_true_arg' if panel == 'oracle-genealogy' else 'trace'
+        if 'archie' in method_draws and comparator in method_draws:
+            delta = method_draws[comparator]-method_draws['archie']
+            finite = delta[np.isfinite(delta)]
+            low, high = np.quantile(finite, [0.025, 0.975]) if len(finite) else [None, None]
+            difference = estimates[comparator]-estimates['archie']
+            differences.append({'comparison_panel': panel, 'scenario': scenario, 'second_method': comparator,
+                'difference_ap_minus_archie': difference if np.isfinite(difference) else None,
+                'ci_low': low, 'ci_high': high, 'paired_regions': len(ids), 'bootstrap_defined_draws': len(finite)})
+    return pd.DataFrame(records), pd.DataFrame(differences)

@@ -31,7 +31,7 @@ def infer_arg(vcf, config, output):
                "-output", str(prefix), "-m", str(config["mutation_rate"]),
                "-Ne", str(config["effective_size"]),
                "-ratio", str(config["recombination_rate"] / config["mutation_rate"]),
-               "-polar", "0.99",
+               "-polar", str(config.get("inference_polarization", 0.99)),
                "-start", "0", "-end", str(config["sequence_length"]),
                "-n", str(config["singer_samples"] + config["singer_burnin"]),
                "-thin", str(config["singer_thin"]), "-seed", str(config.get("singer_seed", config["seed"]))]
@@ -62,8 +62,9 @@ def infer_arg(vcf, config, output):
 
 def predict(trees, metadata, config, output, replicate="0", method="trace", chromosome="1",
             callable_intervals=None):
-    from tracehmm import TRACE
     from tracehmm.extract_cli import get_data
+
+    from .trace_compat import BoundedTRACE
 
     output = Path(output)
     output.mkdir(parents=True, exist_ok=True)
@@ -77,6 +78,12 @@ def predict(trees, metadata, config, output, replicate="0", method="trace", chro
         ts = tskit.load(path)
         if list(ts.samples()) != metadata.node.astype(int).tolist():
             raise ValueError("ARG leaf order does not match VCF haplotype order")
+        # Oracle structure is available by design; migration/population labels are not.
+        tables = ts.dump_tables()
+        tables.migrations.clear()
+        tables.nodes.population = np.full(tables.nodes.num_rows, tskit.NULL, dtype=np.int32)
+        tables.populations.clear()
+        ts = tables.tree_sequence()
         ncoal, _, _, _, spans, _, _ = get_data(
             ts, nodes, config["trace_time"], resolution
         )
@@ -96,7 +103,7 @@ def predict(trees, metadata, config, output, replicate="0", method="trace", chro
     # to use the configured uniform rate while retaining physical output coordinates.
     rate_scale = config["recombination_rate"] / 1e-8
     for index, target in enumerate(targets.itertuples()):
-        hmm = TRACE()
+        hmm = BoundedTRACE()
         observed = ncoal[index].copy()
         observed[accessible == 0] = 0
         hmm.init_hmm(observed, spans * rate_scale, include_regions=accessible,
@@ -106,7 +113,8 @@ def predict(trees, metadata, config, output, replicate="0", method="trace", chro
         probabilities = np.exp(posterior)[1]
         if not np.isfinite(probabilities).all():
             raise RuntimeError(f"Nonfinite TRACE posterior for {target.haplotype}")
-        parameters.append({"haplotype": target.haplotype, "fit": str(fitted)})
+        parameters.append({"haplotype": target.haplotype, "fit": str(fitted),
+                           "transition_boundary_repairs": hmm.transition_boundary_repairs})
         for (left, right), probability, include in zip(spans, probabilities, accessible, strict=True):
             if include:
                 rows.append({"replicate": replicate, "method": method,

@@ -12,11 +12,11 @@ def main():
     parser = argparse.ArgumentParser(prog="ghostbench")
     parser.add_argument("command", choices=["simulate", "train", "run", "smoke", "benchmark",
                                            "evaluate", "report", "empirical-prepare", "empirical-run",
-                                           "pilot", "calibrate", "summarize", "view", "export", "paper", "readiness"])
+                                           "pilot", "calibrate", "summarize", "view", "export", "paper", "readiness", "local-study", "simulation-report"])
     parser.add_argument("--config")
     parser.add_argument("--output")
     parser.add_argument("--model", default="work/archie/model.rds")
-    parser.add_argument("--stage", choices=["core", "expansion", "stress"], default="core")
+    parser.add_argument("--stage", choices=["train", "core", "expansion", "stress", "inferred"], default="core")
     parser.add_argument("--destination", default="reports/research-v2")
     args = parser.parse_args()
     research_commands = {"pilot", "calibrate", "benchmark", "summarize", "view", "export", "paper"}
@@ -25,8 +25,10 @@ def main():
     default_output = "results/research-v2" if args.command in research_commands else "results/empirical-readiness" if args.command == "readiness" else "results/empirical" if args.command in empirical_commands else "results/smoke"
     config = read_config(args.config or default_config)
     output = Path(args.output or default_output)
-    if args.command == "view" and args.output is None and not output.exists():
-        output = Path("reports/nov14-mvp/explorer-results")
+    if args.command == "view" and args.output is None:
+        candidates = [Path("results/anopheles-local-v3"), Path("reports/anopheles-local-v3/explorer-results"),
+                      output, Path("reports/nov14-mvp/explorer-results")]
+        output = next((path for path in candidates if path.exists()), output)
     if args.command == "simulate":
         from .simulation import generate
         generate(config, output)
@@ -58,6 +60,15 @@ def main():
         from .report import create_report
         output = active_dir(output)
         create_report(output)
+    elif args.command == "simulation-report":
+        from .simulation_report import write_report
+        write_report(args.output or "results/anopheles-local-v3",
+                     args.destination if args.destination != "reports/research-v2" else "reports/anopheles-local-v3")
+    elif args.command == "local-study":
+        from .campaign import campaign
+        config = read_config(args.config or "configs/anopheles-local.yaml")
+        campaign(config, args.output or "results/anopheles-local-v3",
+                 args.model if args.model != "work/archie/model.rds" else "work/archie-anopheles/model.rds", args.stage)
     elif args.command == "pilot":
         from .convergence import pilot
         from .study import Budget

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "bootstrap_unit": "independent simulation replicate",
+  "bootstrap_seed": 20261101,
+  "bootstrap_draws": 2000,
+  "test_rows": 80,
+  "status_counts": {
+    "complete": 40
+  },
+  "note": "No ranking is inferred from smoke or preview results"
+}

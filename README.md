@@ -8,7 +8,50 @@ interactive threshold previews.
 **November 14**; final readiness targeted for **December 7**. The assignment states
 **December 8** as the submission deadline. See [course requirements](reports/course-requirements.md).
 
-## Current deliverables
+## Simulation-only local study (November 29 update)
+
+The primary simulation study is complete: six validation regions and ten test regions
+per condition (forty total), using both actual methods. Neither method met the
+nonempty 5% validation-FDR target; secondary PR summaries and uncertainty are
+reported without changing that endpoint. SINGER repeatedly restarted natively,
+so the optional reconstruction check remains unresolved. All 45 tests pass.
+
+See [the results report](reports/anopheles-local-v3/research-report.md),
+[the figures and tables](reports/anopheles-local-v3/), and
+[the portable explorer data](reports/anopheles-local-v3/explorer-results/).
+The TA-approved direction uses published mosquito-inspired simulations. See
+[the redesign](reports/simulation-redesign.md) and `configs/anopheles-local.yaml`.
+The primary comparison is **ArchIE versus oracle TRACE supplied with true simulated
+genealogies**. TRACE has extra information; this is not a ranking of complete
+sequence-analysis pipelines. A bounded SINGER subset tests reconstruction and
+threshold transfer separately. Empirical inference and HPC are outside this study.
+
+```bash
+export MPLCONFIGDIR="$PWD/.cache/matplotlib"
+.venv/bin/ghostbench local-study --stage train
+.venv/bin/ghostbench local-study --stage core
+.venv/bin/ghostbench local-study --stage expansion
+.venv/bin/ghostbench local-study --stage inferred
+.venv/bin/ghostbench simulation-report
+.venv/bin/ghostbench view --output results/anopheles-local-v3
+```
+
+The campaign carries prior elapsed computation forward and charges training,
+failed jobs and retries. The inferred stage has a two-hour allowance within the
+cumulative twelve-hour budget. No SINGER convergence gate applies to true genealogies.
+For a fresh checkout, `ghostbench view` automatically opens the distributed
+processed-results bundle. Its summaries and intervals were verified against the
+local experiment output. A fresh reproduction produced byte-identical inputs
+and both method predictions. The cumulative compute ledger used about 0.62 hours
+including carried historical time; raw data, ARGs and models stay ignored.
+
+The known ancestor is encoded as REF/0, unsupported finite-sites alleles are
+masked, and the old ArchIE model is rejected for this biological configuration.
+Training/validation/test seeds are disjoint. Published history and hypothetical
+donor assumptions are documented separately. Existing November 1 results below
+are historical functionality evidence, not the new experiment's results.
+
+## Historical November MVP
 
 - [Approval proposal](reports/approval-proposal.md), ready for student review and submission.
 - [November MVP report](reports/nov14-mvp/research-report-draft.pdf), with five text
