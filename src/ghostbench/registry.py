@@ -10,7 +10,7 @@ from .biology import methods
 from .io import write_json
 
 ROOT = Path(__file__).resolve().parents[2]
-CORE_FILES = ["simulation.py", "archie.py", "trace_runner.py", "evaluation.py", "pipeline.py", "io.py", "process.py", "registry.py", "biology.py", "trace_compat.py"]
+CORE_FILES = ["simulation.py", "archie.py", "trace_runner.py", "evaluation.py", "pipeline.py", "io.py", "process.py", "registry.py", "biology.py", "trace_compat.py", "trace_numeric.py", "context_data.py", "context_study.py"]
 METHODS = ["archie", "trace", "trace_true_arg"]
 
 
@@ -117,6 +117,9 @@ class Run:
             required += [f"{method}/{name}" for method in methods(self.payload["config"]) for name in ["predictions.tsv", "segments.tsv", "grid.tsv", "base_curve.tsv"]]
             if self.payload["config"].get("demographic_model"):
                 required += ["biology.json", "site_filter.json"]
+            if self.payload["config"].get("context_label"):
+                required += ["inputs/context_callable.tsv", "context_predictions/trace_true_arg/fits.json"]
+                required += [f"context_predictions/{method}/predictions.tsv" for method in methods(self.payload["config"])]
             if "trace" in methods(self.payload["config"]):
                 required += ["singer/quality.json"]
             try:

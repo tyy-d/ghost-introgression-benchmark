@@ -1,0 +1,14 @@
+base: anopheles-local.yaml
+name: paired-context-v4
+sequence_length: 1000000
+focal_start: 450000
+focal_end: 550000
+trace_numeric_backend: float64-audited
+validation_seed: 8000000
+seed: 9000000
+pilot_simulation_seed: 7000000
+pilot_chain_seed: 10000000
+budget_seconds: 21600
+workers: 2
+estimated_job_seconds: 90
+trace_probability_epsilon: 1.0e-12

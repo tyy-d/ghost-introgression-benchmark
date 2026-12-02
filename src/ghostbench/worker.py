@@ -15,7 +15,11 @@ def main():
     signal.signal(signal.SIGTERM, cancelled)
     spec = json.loads(open(sys.argv[1]).read())
     os.environ["GHOSTBENCH_TIMEOUT"] = str(spec["timeout"])
-    run(spec["config"], spec["output"], spec["model"], thresholds=spec["thresholds"])
+    if spec.get("kind") == "context":
+        from .context_study import execute_pair
+        execute_pair(spec)
+    else:
+        run(spec["config"], spec["output"], spec["model"], thresholds=spec["thresholds"])
 
 
 if __name__ == "__main__":

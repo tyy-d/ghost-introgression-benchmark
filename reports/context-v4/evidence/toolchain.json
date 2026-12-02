@@ -1,0 +1,17 @@
+{
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:23:37) [Clang 14.0.6 ]",
+  "resolved_versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "3.1.0",
+    "msprime": "1.4.5",
+    "tskit": "1.0.4",
+    "Cython": "3.3.0",
+    "streamlit": "1.66.1",
+    "plotly": "7.1.0",
+    "matplotlib": "3.11.2",
+    "stdpopsim": "0.3.0",
+    "setuptools_build_only": "72.1.0"
+  },
+  "build_note": "Offline float64 extension build used base Conda setuptools appended after venv packages; installed TRACE unchanged"
+}

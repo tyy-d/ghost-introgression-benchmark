@@ -1,0 +1,175 @@
+{
+  "role": "test",
+  "scenario": "older",
+  "replicate": 3,
+  "identity": {
+    "schema": 2,
+    "config": {
+      "name": "paired-context-v4",
+      "seed": 9003006,
+      "sequence_length": 100000,
+      "target_diploids": 10,
+      "reference_diploids": 10,
+      "effective_size": 409527.12801416,
+      "donor_split": 2000000,
+      "reference_split": 50000,
+      "admixture_time": 8000,
+      "admixture_fraction": 0.05,
+      "mutation_rate": 3.5e-09,
+      "recombination_rate": 1.3e-08,
+      "training_windows": 2000,
+      "validation_windows": 200,
+      "window_size": 50000,
+      "training_seed": 1000000,
+      "validation_seed": 8000000,
+      "trace_time": 1000000,
+      "trace_min_length": 0,
+      "singer_samples": 4,
+      "singer_burnin": 4,
+      "singer_thin": 1,
+      "replicates": 1,
+      "base": "anopheles-local.yaml",
+      "arg_source": "true",
+      "demographic_model": "GabonAg1000G_1A17",
+      "mutation_model": "JC69",
+      "trace_resolution": 1000,
+      "workers": 2,
+      "training_jobs": 2,
+      "budget_seconds": 21600,
+      "pilot_budget_seconds": 7200,
+      "pilot_ladder": [
+        50,
+        100
+      ],
+      "estimated_job_seconds": 90,
+      "target_fdr": 0.05,
+      "training_scenarios": [
+        {
+          "admixture_fraction": 0.0,
+          "admixture_time": 2000
+        },
+        {
+          "admixture_fraction": 0.05,
+          "admixture_time": 500
+        },
+        {
+          "admixture_fraction": 0.05,
+          "admixture_time": 2000
+        },
+        {
+          "admixture_fraction": 0.05,
+          "admixture_time": 8000
+        }
+      ],
+      "scenarios": [
+        {
+          "name": "null",
+          "admixture_fraction": 0.0
+        },
+        {
+          "name": "recent",
+          "admixture_fraction": 0.05,
+          "admixture_time": 500
+        },
+        {
+          "name": "intermediate",
+          "admixture_fraction": 0.05,
+          "admixture_time": 2000
+        },
+        {
+          "name": "older",
+          "admixture_fraction": 0.05,
+          "admixture_time": 8000
+        }
+      ],
+      "pilot_simulation_seed": 7000000,
+      "pilot_chain_seed": 10000000,
+      "inference_polarization": 1.0,
+      "focal_start": 450000,
+      "focal_end": 550000,
+      "trace_numeric_backend": "float64-audited",
+      "trace_probability_epsilon": 1e-12,
+      "trace_binary_sha256": "c03895bb83a1fac0f892d4173084eba59aad9fa343329c744d831780bf8e2e5b",
+      "role": "test",
+      "scenario": "older",
+      "replicate": 3,
+      "context_label": "short",
+      "context_length": 100000,
+      "context_origin": 0,
+      "parent_region_id": "test/older/3",
+      "input_sequence_length": 100000,
+      "evaluation_sequence_length": 100000,
+      "focal_start_in_input": 0,
+      "focal_end_in_input": 100000,
+      "evaluation_origin_in_parent": 450000,
+      "source_hashes": {
+        "site_filter.json": "c84c74881fb72fafa3a112769f81feb31b1d1b353679a51705f87e0b5cae1f61",
+        "config.json": "ac6b5892df4808ceac5b43424811b1a884d1b440dad41f4b488e5229490633ab",
+        "biology.json": "146b30bddd0806168fd6fab09d0831e116889e302f15e830b8add31ed620a6b5",
+        "truth/ancestry.tsv": "a426b9eaa45572555f0ae32d3c7aa2aefd2f8eb6022164d3359dc2459b6b7275",
+        "truth/focal.trees": "21f232bad3afd137e40973b78216c8daac5bbc6b2f0491ccdf87d8adf2698c1e",
+        "truth/ancestry.trees": "714c74ce66228007f528bbc4c829bb1b0b9f249156cab68e374630941280bb3e",
+        "inputs/sequences.vcf": "0288d99cdad45747d043cf3d7a44fa4f1a7170b1666e16b35e0bd2add0dd2e23",
+        "inputs/callable.tsv": "b1d5f67d4dbfb7af24c74a06535a412351560b5595edb926dcb6cdbd1e70c384",
+        "inputs/samples.tsv": "8fcf2030e86a371823d474082d6a69c7ee2f4b72beb0cbbe7f90484818f2e5ef"
+      },
+      "calibration_status": "independent-validation",
+      "convergence_status": "not-applicable"
+    },
+    "thresholds": {
+      "archie": null,
+      "trace_true_arg": 0.9999999999999992
+    },
+    "software": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "msprime": "1.4.5",
+      "tskit": "1.0.4",
+      "pandas": "3.1.0",
+      "scikit-learn": "1.9.1",
+      "tracehmm": "0.0.1a0",
+      "psutil": "7.2.2",
+      "stdpopsim": "0.3.0"
+    },
+    "source": {
+      "simulation.py": "b028b211a9ed3563d92e7ac745af5345417c92c5d4ffe9540c7d8c66653757c7",
+      "archie.py": "be81dbce65f8ff227b6b34bfde7b99f2c2ab63c7cfaa1b47cd4ffc7bf6cfe558",
+      "trace_runner.py": "6bb2f39929d83349843f596b986eca3de9393c02422993d5da5b38233c5852a1",
+      "evaluation.py": "24a4c7a7097a17eafa2f617a8cb9fd26b1246961bafe074578907d278d0c5899",
+      "pipeline.py": "81204cc221a7c1a901bfee2e46b2ad48ffaad6894ff7f9af36dcd3b9dab81f8e",
+      "io.py": "e63456cd9ff2be0d2a9f5e02572a93e50ea304a25849e387698d8facde0b75ae",
+      "process.py": "ae3dfa202b5f0d47b10ad2c8f84799c2ae1e3359d070e0f4f58f2cae0f02e6c4",
+      "registry.py": "e3833f9e8ebe2df4cf64eb986a3dc98ba8e02854195403088421ced847f3bf00",
+      "biology.py": "074147e90465d849c18cc597f2206ace195c1aee57c904d45fa1628603b01496",
+      "trace_compat.py": "241f16daae533610188616c4b54f5fd1a58b7a710df2bbbfc25d812206441bbd",
+      "trace_numeric.py": "2e580a784e71bae536c94beef2ba32670549704c86a7ce7948613b27cad936d3",
+      "context_data.py": "d5f8e0358e43a6f754ece78ae85ba4c027a6769fc8ea6d7bfb803531fc7ab1e3",
+      "context_study.py": "363e35644c047d7203a594b942f9dce7071522bd32393b8a2346562f6ddac975",
+      "archie_glm.R": "2ace45c053a968c5e408c32bb191069d42df3f92468a4ca95d2551778355610c"
+    },
+    "model_sha256": "d6449025cce5842a31064c9ebff0f6aa45c9d73b7d79bb85f02d88031af3c3de",
+    "model_metadata_sha256": "733fdade83ea445d535b59e800b49ea7a1ad0b18e8ce5fa255f088f72afac16c",
+    "singer_sha256": null,
+    "wrapper_sha256": null,
+    "r_version": "Rscript (R) version 4.6.2 (2026-10-29)"
+  },
+  "status": "complete",
+  "schema": 2,
+  "bundle_kind": "processed-view-only",
+  "artifact_dir": "processed",
+  "source_fingerprint": "5832fbbb2799089f28d8a02be954deb429a5598b0744b5da6227ad77b93b2a3c",
+  "fingerprint": "7eb66a9a5ce52190bb9f0a0b5e520424765ceb81cdf88a6e1cff6e6b5e3a8047",
+  "artifact_hashes": {
+    "config.json": "fd02313b6a81e3a9dba83816ab993a2119002d063463df62ac3b74a5572eb414",
+    "runtime.json": "518671861999960e41d57bb08fb77650a5cefd9962ace6950a5d53a44cd17a0c",
+    "base_metrics.json": "0fc54586290092be60a179a0636595dacb2eaa37248e812106741e29b2288ef1",
+    "provenance.json": "812edb476aaa0abbacc7947785c48f5b7d0755f53167f78e033e0645d3fbe51d",
+    "inputs/samples.tsv": "8fcf2030e86a371823d474082d6a69c7ee2f4b72beb0cbbe7f90484818f2e5ef",
+    "inputs/callable.tsv": "58e622461e3fea7a94250bd0258faea7ac7cb3f7c9abdba14659b7e8dfe16635",
+    "archie/segments.tsv": "3d306c71b742441027b99c46d1e5f71866c605846fed7d9f33ac356703a5c01b",
+    "trace_true_arg/segments.tsv": "f5b0353df346eff173b460c7e558ba9fb9ce1544f35774d43e8e1ab46e05110c",
+    "biology.json": "146b30bddd0806168fd6fab09d0831e116889e302f15e830b8add31ed620a6b5",
+    "site_filter.json": "33468a7a6435884c228490419266fb73297696f0a003c188825dc163f6a28436"
+  },
+  "note": "Processed probabilities and ancestry only. Raw inputs and ARGs are not distributed. Fingerprint differs from an inference run, so this bundle cannot be resumed as one."
+}

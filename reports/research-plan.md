@@ -1,4 +1,19 @@
-# Research delivery plan, revised November 29, 2026
+# Research delivery plan, revised December 2, 2026
+
+The [paired context follow-up](context-followup-plan.md) has now completed its full
+forty-parent test matrix. Its [report](context-v4/research-report.md) is the current
+evidence: a positive oracle TRACE context effect, unchanged ArchIE focal scores,
+and held-out FDR above the calibration target. The original study remains archived.
+The six-hour limit is cumulative including prior computation; unused time does
+not justify expanding the prespecified matrix. SINGER diagnosis confirmed a native
+memory defect, and reconstruction remains unresolved.
+
+The remaining student-facing work is interpretation, course-format manuscript
+assembly and annotated-code review by December 5-6, followed by reproducibility
+and submission review December 7. The documented course deadline is December 8.
+No real-data or HPC execution is required for this simulation-only scope.
+
+## Historical November 29 plan
 
 The current direction and protocol are in [simulation-redesign.md](simulation-redesign.md).
 The TA approved a simulation-only project, according to the user. Empirical inference

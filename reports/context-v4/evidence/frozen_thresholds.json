@@ -1,0 +1,97 @@
+{
+  "status": "frozen",
+  "source_role": "validation",
+  "operating_points": {
+    "short": {
+      "archie": {
+        "threshold": null,
+        "status": "no qualifying operating point",
+        "target_fdr": 0.05
+      },
+      "trace_true_arg": {
+        "threshold": 0.9999999999999992,
+        "status": "qualified",
+        "target_fdr": 0.05,
+        "validation_recall": 0.025207977962892425,
+        "validation_fdr": 0.047952631140021684,
+        "validation_called_bases": 23982.0
+      }
+    },
+    "long": {
+      "archie": {
+        "threshold": null,
+        "status": "no qualifying operating point",
+        "target_fdr": 0.05
+      },
+      "trace_true_arg": {
+        "threshold": 0.9975339827347447,
+        "status": "qualified",
+        "target_fdr": 0.05,
+        "validation_recall": 0.8325290230694069,
+        "validation_fdr": 0.04841473756473807,
+        "validation_called_bases": 792424.0
+      }
+    }
+  },
+  "thresholds": {
+    "short": {
+      "archie": null,
+      "trace_true_arg": 0.9999999999999992
+    },
+    "long": {
+      "archie": null,
+      "trace_true_arg": 0.9975339827347447
+    }
+  },
+  "validation_runs": [
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/context-v4/pairs/validation/intermediate/0/short",
+      "fingerprint": "d426e7bbc69300ffb9de5b644b09d2d35bef5dcd2881fb5585aa90f69f8bcf52"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/context-v4/pairs/validation/intermediate/1/short",
+      "fingerprint": "4103bc12fecb4f56582f8c6bcd3034b3f91dadc62b4ae18337876ff2b8b8488e"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/context-v4/pairs/validation/intermediate/2/short",
+      "fingerprint": "3e574ba00d2e2ab94d47fb4902b4773792590f79e87fd753d57ee07d2c06c413"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/context-v4/pairs/validation/intermediate/3/short",
+      "fingerprint": "e83cc7c52e55a36538f7fe4620ed72f92f68768f5d71ea38298d1842cbcaf6b4"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/context-v4/pairs/validation/intermediate/4/short",
+      "fingerprint": "1e5f4cd1b34c7692a574aef7db6c4fedb53b783b040f35aa54ad3c4362098eb8"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/context-v4/pairs/validation/intermediate/5/short",
+      "fingerprint": "ef18b851a7c90eb03214f0dabc6cdc9d7794823bce03b5aac2146b9b8205777f"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/context-v4/pairs/validation/intermediate/0/long",
+      "fingerprint": "ee186798ba55efcace9d37c00c64ec471f3038bbff821814087104ca4424224b"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/context-v4/pairs/validation/intermediate/1/long",
+      "fingerprint": "8b2220f45f2536f3119b9c73794f1525573fcff6d595a1808f6786b827832e29"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/context-v4/pairs/validation/intermediate/2/long",
+      "fingerprint": "455eeff811251c7af65c9d7e4544c081544734914e1a94632c578af40ed2d8eb"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/context-v4/pairs/validation/intermediate/3/long",
+      "fingerprint": "b056a1a07d3f946a4a3b4b0b42fe0db1f19b50595e79747253e2be5e6a497a6f"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/context-v4/pairs/validation/intermediate/4/long",
+      "fingerprint": "48aaf869bbd80425bb39322cbbdeddec00fed526331c4b27723ce180e3231691"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/context-v4/pairs/validation/intermediate/5/long",
+      "fingerprint": "48c54eee91af3d2ea503d37d248d21507197f80bc183f4b9037964c284aa9e18"
+    }
+  ],
+  "protocol_sha256": "1d6bb1226ebf9e3ee1341faf7b267060364b6cb3c83d5ba1bca6243ca0d2b535"
+}

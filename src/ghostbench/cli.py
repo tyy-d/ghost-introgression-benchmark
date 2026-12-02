@@ -12,11 +12,11 @@ def main():
     parser = argparse.ArgumentParser(prog="ghostbench")
     parser.add_argument("command", choices=["simulate", "train", "run", "smoke", "benchmark",
                                            "evaluate", "report", "empirical-prepare", "empirical-run",
-                                           "pilot", "calibrate", "summarize", "view", "export", "paper", "readiness", "local-study", "simulation-report"])
+                                           "pilot", "calibrate", "summarize", "view", "export", "paper", "readiness", "local-study", "simulation-report", "context-study", "context-report", "context-singer"])
     parser.add_argument("--config")
     parser.add_argument("--output")
     parser.add_argument("--model", default="work/archie/model.rds")
-    parser.add_argument("--stage", choices=["train", "core", "expansion", "stress", "inferred"], default="core")
+    parser.add_argument("--stage", choices=["train", "core", "expansion", "stress", "inferred", "audit", "reproduce"], default="core")
     parser.add_argument("--destination", default="reports/research-v2")
     args = parser.parse_args()
     research_commands = {"pilot", "calibrate", "benchmark", "summarize", "view", "export", "paper"}
@@ -26,7 +26,8 @@ def main():
     config = read_config(args.config or default_config)
     output = Path(args.output or default_output)
     if args.command == "view" and args.output is None:
-        candidates = [Path("results/anopheles-local-v3"), Path("reports/anopheles-local-v3/explorer-results"),
+        candidates = [Path("results/context-v4"), Path("reports/context-v4/explorer-results"),
+                      Path("results/anopheles-local-v3"), Path("reports/anopheles-local-v3/explorer-results"),
                       output, Path("reports/nov14-mvp/explorer-results")]
         output = next((path for path in candidates if path.exists()), output)
     if args.command == "simulate":
@@ -60,6 +61,28 @@ def main():
         from .report import create_report
         output = active_dir(output)
         create_report(output)
+    elif args.command == "context-singer":
+        from .singer_diagnostic import diagnostic
+        diagnostic(args.output or "results/context-v4",args.model)
+    elif args.command == "context-report":
+        import sys
+
+        from .io import run_command
+        from .study import Budget
+        output = Path(args.output or "results/context-v4").resolve()
+        destination = args.destination if args.destination != "reports/research-v2" else "reports/context-v4"
+        with Budget(output,21600) as budget:
+            run_command([sys.executable,"-m","ghostbench.context_report",str(output),str(Path(destination).resolve())],
+                        output / "analysis.stdout.log",timeout=min(1800,budget.remaining()))
+    elif args.command == "context-study":
+        from .context_launch import launch
+        if args.stage == "audit":
+            from .context_audit import budgeted_audit
+            budgeted_audit(read_config(args.config or "configs/context-local.yaml"), args.output or "results/context-v4")
+            return
+        launch(read_config(args.config or "configs/context-local.yaml"),
+                    args.output or "results/context-v4",
+                    args.model if args.model != "work/archie/model.rds" else "work/archie-anopheles/model.rds", args.stage)
     elif args.command == "simulation-report":
         from .simulation_report import write_report
         write_report(args.output or "results/anopheles-local-v3",

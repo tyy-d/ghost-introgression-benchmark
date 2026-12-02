@@ -8,7 +8,53 @@ interactive threshold previews.
 **November 14**; final readiness targeted for **December 7**. The assignment states
 **December 8** as the submission deadline. See [course requirements](reports/course-requirements.md).
 
-## Simulation-only local study (November 29 update)
+## Paired context follow-up (December 2 update)
+
+The six-hour cumulative local follow-up completed **40 independent 1-Mb test
+parents**, six validation parents and two numerical/runtime pilot parents. Each
+parent supplies 100-kb and 1-Mb inputs; both are scored on the identical central
+100 kb. ArchIE is unchanged on those bases, as required by the negative control.
+TRACE on true genealogies has positive paired average-precision effects in all
+three introgression conditions (parent-bootstrap 95% intervals exclude zero).
+Long-context TRACE test FDR is **9.5-11.7%, exceeding the 5% validation target**.
+ArchIE has no qualifying nonempty operating point. These results support a context
+effect under this model, not a ranking of complete sequence-analysis pipelines.
+
+See the [current research report](reports/context-v4/research-report.md),
+[three figures and tables](reports/context-v4/), and
+[portable explorer bundle](reports/context-v4/explorer-results/).
+The isolated float64 TRACE backend passed independent numerical checks before
+science; its hashes and limited sensitivity audit are distributed with the results.
+One SINGER sanitizer build confirmed a heap-use-after-free in `Node::write_state`
+on the failing null input after five production failures. Reconstruction remains
+unresolved; no inferred-ARG accuracy or reconstruction-loss result is claimed.
+
+From the repository root, after the installation steps below:
+
+```bash
+export MPLCONFIGDIR="$PWD/.cache/matplotlib"
+.venv/bin/ghostbench context-study --stage audit
+.venv/bin/ghostbench context-study --stage train
+.venv/bin/ghostbench context-study --stage core
+.venv/bin/ghostbench context-study --stage expansion
+.venv/bin/ghostbench context-study --stage reproduce
+.venv/bin/ghostbench context-report
+.venv/bin/python scripts/package_context.py
+.venv/bin/python scripts/verify_context.py
+.venv/bin/ghostbench view --output reports/context-v4/explorer-results
+```
+
+The train stage reuses the compatible fixed model when present. On a clean setup
+it trains that model first. Source/model fingerprints must match frozen calibration
+for resumption. A different binary build requires a fresh campaign and calibration;
+the saved numerical results are never silently reused with incompatible software.
+The optional `ghostbench context-singer --model work/archie-anopheles/model.rds`
+command performs the bounded native diagnostic; it is unnecessary for browsing.
+The cumulative ledger includes historical time and all new experiment stages;
+workers are capped at two, with one numerical-library thread each. Stop once the
+specified matrix is complete. Raw genomes, ARGs and binaries remain ignored.
+
+## Historical simulation-only local study (November 29)
 
 The primary simulation study is complete: six validation regions and ten test regions
 per condition (forty total), using both actual methods. Neither method met the

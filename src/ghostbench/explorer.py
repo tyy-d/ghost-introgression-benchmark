@@ -40,6 +40,9 @@ def signature(root):
         records.append((str(path), path.stat().st_mtime_ns))
         try:
             manifest = json.loads(path.read_text())
+            if manifest.get("identity", {}).get("config", {}).get("context_label"):
+                control = path.parent.parent / "pair.json"
+                records.append((str(control), control.stat().st_mtime_ns, control.stat().st_size) if control.exists() else (str(control), "pair-pending"))
             for name in manifest.get("artifact_hashes", {}):
                 artifact = path.parent / manifest["artifact_dir"] / name
                 records.append((str(artifact), artifact.stat().st_mtime_ns, artifact.stat().st_size))
@@ -71,7 +74,9 @@ def main():
                 quality = data / "singer/quality.json"
                 if quality.exists():
                     st.json(json.loads(quality.read_text()))
-        for filename in ["pilot/pilot.json", "frozen_thresholds.json", "budget.json", "last_batch.json"]:
+        for filename in ["pilot/pilot.json", "frozen_thresholds.json", "budget.json", "last_batch.json",
+                         "audit/audit.json", "audit/focal_features.json", "singer/summary.json",
+                         "reproduction.json", "bundle_verification.json"]:
             path = Path(root) / filename
             if path.exists():
                 with st.expander(filename):
@@ -89,6 +94,14 @@ def main():
     show_diagnostics = st.sidebar.checkbox("Show diagnostic-only runs", value=diagnostic_default)
     if not show_diagnostics:
         available = available[available.eligible_test.eq(True)]
+    contexts = sorted(available.context_label.unique())
+    context = st.sidebar.selectbox("Input context", contexts)
+    available = available[available.context_label == context]
+    if context in {"short", "long"}:
+        st.caption("Context comparison: the same central 100 kb is scored in both inputs. Plotted coordinates are rebased from parent positions 450,000-550,000 bp.")
+    backends = sorted(available.numeric_backend.unique())
+    backend = st.sidebar.selectbox("Numerical backend", backends)
+    available = available[available.numeric_backend == backend]
     panels = sorted(available.comparison_panel.unique())
     selected_panel = st.sidebar.selectbox("Comparison panel", panels,
         index=panels.index("oracle-genealogy") if "oracle-genealogy" in panels else 0)
@@ -100,6 +113,14 @@ def main():
     methods = st.sidebar.multiselect("Methods", sorted(available.method.unique()), default=sorted(available.method.unique()), format_func=lambda key: LABELS[key])
     selected = available[available.scenario.isin(chosen) & available.method.isin(methods)]
     with performance_tab:
+        effects_path = Path(root) / "summary/context_effects.tsv"
+        if effects_path.exists():
+            st.subheader("Paired context effects: long minus short")
+            st.caption("Both contexts score the identical central 100 kb; uncertainty resamples whole 1-Mb parents.")
+            effects = pd.read_csv(effects_path, sep="\t", keep_default_na=False)
+            effects = effects[effects.scenario.isin(chosen) & effects.method.isin(methods)
+                              & effects.numeric_backend.eq(backend)]
+            st.dataframe(effects, hide_index=True)
         if selected.empty:
             st.info("Choose at least one condition and method.")
         else:

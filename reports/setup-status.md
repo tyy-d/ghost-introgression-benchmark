@@ -1,5 +1,34 @@
 # Setup and verification status
 
+## December 2 paired context follow-up
+
+The new independent context experiment completed six validation parents and forty
+test parents (ten per null/recent/intermediate/older history), each supplying short
+and long inputs scored on the same central 100 kb. The historical November 29
+numerical results are unchanged. See [the current report](context-v4/research-report.md)
+and its portable, read-only explorer data.
+
+All ArchIE focal controls agree exactly. The isolated float64 TRACE implementation
+passed twelve independent log-space reference cases; direct HMM enumeration checks
+the reference itself. Focal coalescent summaries match exactly on both pilot
+histories. Fresh resimulation of recent parent 0 reproduces both methods' inputs
+and predictions exactly in both contexts (genealogy provenance timestamps excluded).
+
+TRACE's paired context AP effect is positive in all positive histories, but its
+long-context achieved test FDR is 9.5-11.7%, exceeding the 5% validation target.
+ArchIE abstains because no qualifying nonempty point exists. The short TRACE
+threshold is near machine precision and does not establish robust error control.
+
+SINGER received one instrumented build and five production null-chain failures.
+The instrumented replay identified a heap-use-after-free in Node::write_state.
+The saved evidence includes the pinned source commit, source/binary hashes, flags,
+commands and sanitizer report. No native repair or inferred performance is claimed.
+This is a concrete blocker for this build/input, not proof all SINGER runs fail.
+
+The six-hour cumulative ledger includes the 2,228.38-second historical carryover.
+Final elapsed time and verification records are distributed in context-v4/evidence.
+The older statuses below are retained as dated history.
+
 ## November 29 simulation-only study
 
 The TA-approved simulation direction has been implemented. The primary oracle-genealogy

@@ -50,6 +50,10 @@ def collect(root):
                "scenario": manifest.get("scenario"), "replicate": manifest.get("replicate"),
                "error": manifest.get("error", ""), "fingerprint": manifest["fingerprint"]}
         configuration = manifest.get("identity", {}).get("config", {})
+        row["context_label"] = configuration.get("context_label", "original")
+        row["numeric_backend"] = configuration.get("trace_numeric_backend", "pinned-float32-bounded")
+        row["context_length"] = configuration.get("context_length", configuration.get("sequence_length"))
+        row["parent_region_id"] = configuration.get("parent_region_id", row["run_id"])
         oracle = configuration.get("arg_source") == "true"
         row["comparison_panel"] = "oracle-genealogy" if oracle else "inferred-genealogy"
         input_ready = oracle or configuration.get("convergence_status") == "screened"
@@ -58,18 +62,27 @@ def collect(root):
         if manifest["status"] in {"complete", "diagnostic-only"}:
             try:
                 data, checked = validate_complete(path.parent)
+                if configuration.get("context_label"):
+                    control_path = path.parent.parent / "pair.json"
+                    if not control_path.exists():
+                        raise ValueError("Context pair not yet verified")
+                    control = json.loads(control_path.read_text())
+                    expected = manifest.get("source_fingerprint", manifest["fingerprint"])
+                    if control.get("status") != "complete" or control["context_fingerprints"].get(row["context_label"]) != expected:
+                        raise ValueError("Context pair control/provenance does not match")
                 row["artifact_dir"] = str(data)
                 runtime = json.loads((data / "runtime.json").read_text())
                 for result in json.loads((data / "base_metrics.json").read_text()):
                     metrics.append(row | result | runtime)
             except (ValueError, OSError, KeyError) as error:
-                row.update(status="invalid", error=str(error))
+                row.update(status="invalid", eligible_test=False, error=str(error))
         runs.append(row)
     planned = root / "planned_jobs.json"
     if planned.exists():
         existing = {row["path"] for row in runs}
         for job in json.loads(planned.read_text()).values():
-            if job["output"] not in existing:
+            context_present = job.get("kind") == "context" and any(value.startswith(job["output"]+"/") for value in existing)
+            if job["output"] not in existing and not context_present:
                 runs.append({"run_id": str(Path(job["output"]).relative_to(root.resolve())),
                              "path": job["output"], "status": "not-run", "role": job["config"]["role"],
                              "scenario": job["config"]["scenario"], "replicate": job["config"]["replicate"], "error": ""})
@@ -77,6 +90,9 @@ def collect(root):
 
 
 def bootstrap_summary(frame, draws=2000, seed=20261101):
+    if not frame.empty and "context_label" in frame:
+        return pd.concat([bootstrap_summary(group.drop(columns=["context_label", "numeric_backend"]), draws, seed).assign(context_label=context, numeric_backend=backend)
+            for (context, backend), group in frame.groupby(["context_label", "numeric_backend"], sort=True)], ignore_index=True)
     rows = []
     if frame.empty:
         return pd.DataFrame()
@@ -110,6 +126,9 @@ def bootstrap_summary(frame, draws=2000, seed=20261101):
 
 
 def paired_differences(frame, draws=2000, seed=20261101):
+    if not frame.empty and "context_label" in frame:
+        return pd.concat([paired_differences(group.drop(columns=["context_label", "numeric_backend"]), draws, seed).assign(context_label=context, numeric_backend=backend)
+            for (context, backend), group in frame.groupby(["context_label", "numeric_backend"], sort=True)], ignore_index=True)
     rows = []
     if frame.empty:
         return pd.DataFrame()
@@ -202,7 +221,7 @@ def summarize(root, draws=2000):
     if not frame.empty:
         frame = frame[frame.eligible_test.eq(True)].copy()
         # Paired comparison uses complete pairs for all group summaries as well.
-        groups = ["comparison_panel", "scenario", "replicate"]
+        groups = ["context_label", "numeric_backend", "comparison_panel", "scenario", "replicate"]
         paired = frame.groupby(groups).method.transform(lambda x: "archie" in set(x) and bool({"trace", "trace_true_arg"} & set(x)))
         frame = frame[paired]
     summary = bootstrap_summary(frame, draws)
@@ -226,6 +245,9 @@ def pooled_curves(frame):
     curves = []
     if frame.empty:
         return pd.DataFrame()
+    if not frame.empty and "context_label" in frame:
+        return pd.concat([pooled_curves(group.drop(columns=["context_label", "numeric_backend"])).assign(context_label=context, numeric_backend=backend)
+            for (context, backend), group in frame.groupby(["context_label", "numeric_backend"], sort=True)], ignore_index=True)
     for keys, group in frame.groupby(["comparison_panel", "scenario", "method"], sort=True):
         segments = []
         for run in group.itertuples():
@@ -243,6 +265,13 @@ def ranking_summary(frame, draws=2000, seed=20261101):
     """Weighted average precision; bootstrap entire regions with paired draw IDs."""
     from threadpoolctl import threadpool_limits
 
+    if not frame.empty and "context_label" in frame:
+        summaries, contrasts = [], []
+        for (context, backend), group in frame.groupby(["context_label", "numeric_backend"], sort=True):
+            summary, contrast = ranking_summary(group.drop(columns=["context_label", "numeric_backend"]), draws, seed)
+            summaries.append(summary.assign(context_label=context, numeric_backend=backend))
+            contrasts.append(contrast.assign(context_label=context, numeric_backend=backend))
+        return pd.concat(summaries, ignore_index=True), pd.concat(contrasts, ignore_index=True)
     records, differences = [], []
     for (panel, scenario), group in frame.groupby(['comparison_panel', 'scenario'], sort=True):
         ids = sorted(group.replicate.unique())

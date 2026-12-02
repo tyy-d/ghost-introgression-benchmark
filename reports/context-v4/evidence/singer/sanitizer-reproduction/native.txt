@@ -1,0 +1,611 @@
+valid mutations: 2599
+removed mutations: 0
+Iteration: 1
+[09:48:21.371] : begin BSP
+BSP avg num of states: nan
+[09:48:21.417] : begin sampling branches
+[09:48:21.419] : begin TSP
+[09:48:21.570] : begin sampling points
+[09:48:21.585] : begin adding
+[09:48:21.606] : begin sampling recombination
+[09:48:21.614] : finish
+1490
+Number of incompatibilities: 0
+Number of flippings: 0
+Iteration: 2
+[09:48:21.639] : begin BSP
+BSP avg num of states: 15.0908
+[09:48:21.821] : begin sampling branches
+[09:48:21.828] : begin TSP
+[09:48:21.988] : begin sampling points
+[09:48:22.006] : begin adding
+[09:48:22.043] : begin sampling recombination
+[09:48:22.048] : finish
+2535
+Number of incompatibilities: 0
+Number of flippings: 4
+Iteration: 3
+[09:48:22.099] : begin BSP
+BSP avg num of states: 15.4193
+[09:48:22.297] : begin sampling branches
+[09:48:22.305] : begin TSP
+[09:48:22.453] : begin sampling points
+[09:48:22.473] : begin adding
+[09:48:22.510] : begin sampling recombination
+[09:48:22.514] : finish
+3256
+Number of incompatibilities: 0
+Number of flippings: 9
+Iteration: 4
+[09:48:22.571] : begin BSP
+BSP avg num of states: 17.1132
+[09:48:22.782] : begin sampling branches
+[09:48:22.790] : begin TSP
+[09:48:22.927] : begin sampling points
+[09:48:22.945] : begin adding
+[09:48:22.976] : begin sampling recombination
+[09:48:22.979] : finish
+3756
+Number of incompatibilities: 0
+Number of flippings: 12
+Iteration: 5
+[09:48:23.043] : begin BSP
+BSP avg num of states: 18.8872
+[09:48:23.270] : begin sampling branches
+[09:48:23.279] : begin TSP
+[09:48:23.420] : begin sampling points
+[09:48:23.439] : begin adding
+[09:48:23.476] : begin sampling recombination
+[09:48:23.479] : finish
+4283
+Number of incompatibilities: 1
+Number of flippings: 15
+Iteration: 6
+[09:48:23.555] : begin BSP
+BSP avg num of states: 21.2057
+[09:48:23.804] : begin sampling branches
+[09:48:23.813] : begin TSP
+[09:48:23.942] : begin sampling points
+[09:48:23.962] : begin adding
+[09:48:24.003] : begin sampling recombination
+[09:48:24.006] : finish
+4737
+Number of incompatibilities: 2
+Number of flippings: 14
+Iteration: 7
+[09:48:24.080] : begin BSP
+BSP avg num of states: 22.5858
+[09:48:24.337] : begin sampling branches
+[09:48:24.346] : begin TSP
+[09:48:24.473] : begin sampling points
+[09:48:24.493] : begin adding
+[09:48:24.520] : begin sampling recombination
+[09:48:24.522] : finish
+5077
+Number of incompatibilities: 2
+Number of flippings: 17
+Iteration: 8
+[09:48:24.602] : begin BSP
+BSP avg num of states: 24.7147
+[09:48:24.883] : begin sampling branches
+[09:48:24.893] : begin TSP
+[09:48:25.017] : begin sampling points
+[09:48:25.038] : begin adding
+[09:48:25.064] : begin sampling recombination
+[09:48:25.066] : finish
+5408
+Number of incompatibilities: 2
+Number of flippings: 21
+Iteration: 9
+[09:48:25.146] : begin BSP
+BSP avg num of states: 27.1193
+[09:48:25.440] : begin sampling branches
+[09:48:25.450] : begin TSP
+[09:48:25.567] : begin sampling points
+[09:48:25.589] : begin adding
+[09:48:25.613] : begin sampling recombination
+[09:48:25.615] : finish
+5678
+Number of incompatibilities: 2
+Number of flippings: 23
+Iteration: 10
+[09:48:25.704] : begin BSP
+BSP avg num of states: 29.7926
+[09:48:26.020] : begin sampling branches
+[09:48:26.030] : begin TSP
+[09:48:26.148] : begin sampling points
+[09:48:26.171] : begin adding
+[09:48:26.196] : begin sampling recombination
+[09:48:26.198] : finish
+5953
+Number of incompatibilities: 2
+Number of flippings: 24
+Iteration: 11
+[09:48:26.286] : begin BSP
+BSP avg num of states: 31.9534
+[09:48:26.616] : begin sampling branches
+[09:48:26.627] : begin TSP
+[09:48:26.739] : begin sampling points
+[09:48:26.763] : begin adding
+[09:48:26.787] : begin sampling recombination
+[09:48:26.792] : finish
+6176
+Number of incompatibilities: 2
+Number of flippings: 24
+Iteration: 12
+[09:48:26.883] : begin BSP
+BSP avg num of states: 34.2324
+[09:48:27.223] : begin sampling branches
+[09:48:27.234] : begin TSP
+[09:48:27.351] : begin sampling points
+[09:48:27.376] : begin adding
+[09:48:27.399] : begin sampling recombination
+[09:48:27.402] : finish
+6426
+Number of incompatibilities: 2
+Number of flippings: 26
+Iteration: 13
+[09:48:27.502] : begin BSP
+BSP avg num of states: 35.6582
+[09:48:27.855] : begin sampling branches
+[09:48:27.867] : begin TSP
+[09:48:27.983] : begin sampling points
+[09:48:28.010] : begin adding
+[09:48:28.033] : begin sampling recombination
+[09:48:28.035] : finish
+6631
+Number of incompatibilities: 2
+Number of flippings: 26
+Iteration: 14
+[09:48:28.139] : begin BSP
+BSP avg num of states: 37.5241
+[09:48:28.505] : begin sampling branches
+[09:48:28.516] : begin TSP
+[09:48:28.625] : begin sampling points
+[09:48:28.652] : begin adding
+[09:48:28.674] : begin sampling recombination
+[09:48:28.676] : finish
+6827
+Number of incompatibilities: 5
+Number of flippings: 26
+Iteration: 15
+[09:48:28.780] : begin BSP
+BSP avg num of states: 40.6147
+[09:48:29.172] : begin sampling branches
+[09:48:29.190] : begin TSP
+[09:48:29.302] : begin sampling points
+[09:48:29.329] : begin adding
+[09:48:29.351] : begin sampling recombination
+[09:48:29.353] : finish
+7029
+Number of incompatibilities: 5
+Number of flippings: 26
+Iteration: 16
+[09:48:29.462] : begin BSP
+BSP avg num of states: 42.2512
+[09:48:29.862] : begin sampling branches
+[09:48:29.874] : begin TSP
+[09:48:29.981] : begin sampling points
+[09:48:30.009] : begin adding
+[09:48:30.029] : begin sampling recombination
+[09:48:30.031] : finish
+7205
+Number of incompatibilities: 5
+Number of flippings: 27
+Iteration: 17
+[09:48:30.141] : begin BSP
+BSP avg num of states: 45.8334
+[09:48:30.587] : begin sampling branches
+[09:48:30.602] : begin TSP
+[09:48:30.715] : begin sampling points
+[09:48:30.744] : begin adding
+[09:48:30.766] : begin sampling recombination
+[09:48:30.767] : finish
+7416
+Number of incompatibilities: 5
+Number of flippings: 28
+Iteration: 18
+[09:48:30.885] : begin BSP
+BSP avg num of states: 42.9725
+[09:48:31.281] : begin sampling branches
+[09:48:31.294] : begin TSP
+[09:48:31.400] : begin sampling points
+[09:48:31.430] : begin adding
+[09:48:31.446] : begin sampling recombination
+[09:48:31.447] : finish
+7526
+Number of incompatibilities: 5
+Number of flippings: 28
+Iteration: 19
+[09:48:31.557] : begin BSP
+BSP avg num of states: 50.224
+[09:48:32.033] : begin sampling branches
+[09:48:32.048] : begin TSP
+[09:48:32.164] : begin sampling points
+[09:48:32.194] : begin adding
+[09:48:32.216] : begin sampling recombination
+[09:48:32.218] : finish
+7715
+Number of incompatibilities: 5
+Number of flippings: 28
+Iteration: 20
+[09:48:32.341] : begin BSP
+BSP avg num of states: 45.7901
+[09:48:32.771] : begin sampling branches
+[09:48:32.783] : begin TSP
+[09:48:32.897] : begin sampling points
+[09:48:32.929] : begin adding
+[09:48:32.945] : begin sampling recombination
+[09:48:32.947] : finish
+7814
+Number of incompatibilities: 5
+Number of flippings: 29
+Iteration: 21
+[09:48:33.063] : begin BSP
+BSP avg num of states: 53.7177
+[09:48:33.558] : begin sampling branches
+[09:48:33.572] : begin TSP
+[09:48:33.686] : begin sampling points
+[09:48:33.717] : begin adding
+[09:48:33.737] : begin sampling recombination
+[09:48:33.739] : finish
+7959
+Number of incompatibilities: 6
+Number of flippings: 29
+Iteration: 22
+[09:48:33.867] : begin BSP
+BSP avg num of states: 56.5969
+[09:48:34.387] : begin sampling branches
+[09:48:34.402] : begin TSP
+[09:48:34.517] : begin sampling points
+[09:48:34.549] : begin adding
+[09:48:34.571] : begin sampling recombination
+[09:48:34.573] : finish
+8101
+Number of incompatibilities: 6
+Number of flippings: 29
+Iteration: 23
+[09:48:34.714] : begin BSP
+BSP avg num of states: 58.8202
+[09:48:35.239] : begin sampling branches
+[09:48:35.255] : begin TSP
+[09:48:35.369] : begin sampling points
+[09:48:35.401] : begin adding
+[09:48:35.427] : begin sampling recombination
+[09:48:35.429] : finish
+8287
+Number of incompatibilities: 6
+Number of flippings: 29
+Iteration: 24
+[09:48:35.568] : begin BSP
+BSP avg num of states: 58.3843
+[09:48:36.094] : begin sampling branches
+[09:48:36.109] : begin TSP
+[09:48:36.217] : begin sampling points
+[09:48:36.251] : begin adding
+[09:48:36.270] : begin sampling recombination
+[09:48:36.271] : finish
+8423
+Number of incompatibilities: 8
+Number of flippings: 29
+Iteration: 25
+[09:48:36.419] : begin BSP
+BSP avg num of states: 60.8665
+[09:48:36.958] : begin sampling branches
+[09:48:36.975] : begin TSP
+[09:48:37.085] : begin sampling points
+[09:48:37.123] : begin adding
+[09:48:37.142] : begin sampling recombination
+[09:48:37.144] : finish
+8554
+Number of incompatibilities: 8
+Number of flippings: 29
+Iteration: 26
+[09:48:37.282] : begin BSP
+BSP avg num of states: 60.4702
+[09:48:37.815] : begin sampling branches
+[09:48:37.830] : begin TSP
+[09:48:37.942] : begin sampling points
+[09:48:37.977] : begin adding
+[09:48:37.993] : begin sampling recombination
+[09:48:37.994] : finish
+8625
+Number of incompatibilities: 8
+Number of flippings: 29
+Iteration: 27
+[09:48:38.137] : begin BSP
+BSP avg num of states: 67.1915
+[09:48:38.729] : begin sampling branches
+[09:48:38.746] : begin TSP
+[09:48:38.862] : begin sampling points
+[09:48:38.899] : begin adding
+[09:48:38.918] : begin sampling recombination
+[09:48:38.921] : finish
+8764
+Number of incompatibilities: 8
+Number of flippings: 29
+Iteration: 28
+[09:48:39.081] : begin BSP
+BSP avg num of states: 68.3595
+[09:48:39.676] : begin sampling branches
+[09:48:39.695] : begin TSP
+[09:48:39.812] : begin sampling points
+[09:48:39.848] : begin adding
+[09:48:39.868] : begin sampling recombination
+[09:48:39.870] : finish
+8921
+Number of incompatibilities: 8
+Number of flippings: 30
+Iteration: 29
+[09:48:40.031] : begin BSP
+BSP avg num of states: 68.962
+[09:48:40.623] : begin sampling branches
+[09:48:40.642] : begin TSP
+[09:48:40.754] : begin sampling points
+[09:48:40.797] : begin adding
+[09:48:40.817] : begin sampling recombination
+[09:48:40.819] : finish
+9075
+Number of incompatibilities: 8
+Number of flippings: 30
+Iteration: 30
+[09:48:40.976] : begin BSP
+BSP avg num of states: 70.8859
+[09:48:41.593] : begin sampling branches
+[09:48:41.609] : begin TSP
+[09:48:41.727] : begin sampling points
+[09:48:41.767] : begin adding
+[09:48:41.786] : begin sampling recombination
+[09:48:41.789] : finish
+9194
+Number of incompatibilities: 9
+Number of flippings: 30
+Iteration: 31
+[09:48:41.950] : begin BSP
+BSP avg num of states: 73.3162
+[09:48:42.585] : begin sampling branches
+[09:48:42.603] : begin TSP
+[09:48:42.713] : begin sampling points
+[09:48:42.754] : begin adding
+[09:48:42.771] : begin sampling recombination
+[09:48:42.773] : finish
+9281
+Number of incompatibilities: 9
+Number of flippings: 30
+Iteration: 32
+[09:48:42.936] : begin BSP
+BSP avg num of states: 78.0594
+[09:48:43.623] : begin sampling branches
+[09:48:43.642] : begin TSP
+[09:48:43.759] : begin sampling points
+[09:48:43.797] : begin adding
+[09:48:43.818] : begin sampling recombination
+[09:48:43.820] : finish
+9418
+Number of incompatibilities: 9
+Number of flippings: 30
+Iteration: 33
+[09:48:43.990] : begin BSP
+BSP avg num of states: 76.1556
+[09:48:44.649] : begin sampling branches
+[09:48:44.669] : begin TSP
+[09:48:44.779] : begin sampling points
+[09:48:44.823] : begin adding
+[09:48:44.840] : begin sampling recombination
+[09:48:44.842] : finish
+9502
+Number of incompatibilities: 9
+Number of flippings: 30
+Iteration: 34
+[09:48:45.000] : begin BSP
+BSP avg num of states: 80.062
+[09:48:45.685] : begin sampling branches
+[09:48:45.702] : begin TSP
+[09:48:45.822] : begin sampling points
+[09:48:45.868] : begin adding
+[09:48:45.887] : begin sampling recombination
+[09:48:45.889] : finish
+9594
+Number of incompatibilities: 9
+Number of flippings: 30
+Iteration: 35
+[09:48:46.055] : begin BSP
+BSP avg num of states: 80.5215
+[09:48:46.747] : begin sampling branches
+[09:48:46.765] : begin TSP
+[09:48:46.878] : begin sampling points
+[09:48:46.918] : begin adding
+[09:48:46.934] : begin sampling recombination
+[09:48:46.936] : finish
+9674
+Number of incompatibilities: 9
+Number of flippings: 30
+Iteration: 36
+[09:48:47.105] : begin BSP
+BSP avg num of states: 85.8561
+[09:48:47.840] : begin sampling branches
+[09:48:47.859] : begin TSP
+[09:48:47.975] : begin sampling points
+[09:48:48.015] : begin adding
+[09:48:48.036] : begin sampling recombination
+[09:48:48.038] : finish
+9786
+Number of incompatibilities: 9
+Number of flippings: 30
+Iteration: 37
+[09:48:48.215] : begin BSP
+BSP avg num of states: 86.5552
+[09:48:48.958] : begin sampling branches
+[09:48:48.978] : begin TSP
+[09:48:49.094] : begin sampling points
+[09:48:49.133] : begin adding
+[09:48:49.153] : begin sampling recombination
+[09:48:49.155] : finish
+9926
+Number of incompatibilities: 9
+Number of flippings: 30
+Iteration: 38
+[09:48:49.330] : begin BSP
+BSP avg num of states: 90.6053
+[09:48:50.098] : begin sampling branches
+[09:48:50.117] : begin TSP
+[09:48:50.237] : begin sampling points
+[09:48:50.280] : begin adding
+[09:48:50.304] : begin sampling recombination
+[09:48:50.306] : finish
+10047
+Number of incompatibilities: 9
+Number of flippings: 30
+Iteration: 39
+[09:48:50.489] : begin BSP
+BSP avg num of states: 90.8058
+[09:48:51.255] : begin sampling branches
+[09:48:51.277] : begin TSP
+[09:48:51.397] : begin sampling points
+[09:48:51.440] : begin adding
+[09:48:51.460] : begin sampling recombination
+[09:48:51.462] : finish
+10135
+Number of incompatibilities: 9
+Number of flippings: 30
+orignal ARG length: 762957
+rescaled ARG length: 906621
+[09:48:52.347] Iteration: 0
+Random seed: 1614690843
+Number of incompatibilities: 9
+Start: 42168 , End: 43586
+Number of trees: 9955
+Number of flippings: 30
+[09:48:58.801] Iteration: 1
+Random seed: 1980530491
+Number of incompatibilities: 9
+Start: 22683 , End: 100000
+Number of trees: 9770
+Number of flippings: 31
+[09:49:05.930] Iteration: 2
+Random seed: 1716804968
+Number of incompatibilities: 8
+Start: 27610 , End: 29569
+Number of trees: 9661
+Number of flippings: 30
+[09:49:12.470] Iteration: 3
+Random seed: 2107121245
+Number of incompatibilities: 7
+Start: 0 , End: 100000
+Number of trees: 9690
+Number of flippings: 27
+[09:49:19.943] Iteration: 4
+Random seed: -249220644
+Number of incompatibilities: 8
+Start: 0 , End: 100000
+Number of trees: 9680
+Number of flippings: 26
+[09:49:27.215] Iteration: 5
+Random seed: -1820390631
+Number of incompatibilities: 8
+Start: 49175 , End: 49540
+Number of trees: 9668
+Number of flippings: 25
+[09:49:34.002] Iteration: 6
+Random seed: -1682005731
+Number of incompatibilities: 8
+Start: 17350 , End: 24381
+Number of trees: 9763
+Number of flippings: 25
+[09:49:40.795] Iteration: 7
+Random seed: 794815352
+Number of incompatibilities: 8
+Start: 0 , End: 100000
+Number of trees: 9686
+Number of flippings: 23
+[09:49:48.266] Iteration: 8
+Random seed: 695213608
+Number of incompatibilities: 8
+Start: 32518 , End: 79811
+Number of trees: 9652
+Number of flippings: 22
+[09:49:55.385] Iteration: 9
+Random seed: -909039914
+=================================================================
+==71289==ERROR: AddressSanitizer: heap-use-after-free on address 0x00010890cb70 at pc 0x000100f75ac4 bp 0x00016ef92930 sp 0x00016ef92928
+READ of size 8 at 0x00010890cb70 thread T0
+==71289==WARNING: external symbolizer didn't start up correctly!
+==71289==WARNING: Can't write to symbolizer at fd 4
+==71289==WARNING: external symbolizer didn't start up correctly!
+==71289==WARNING: Can't write to symbolizer at fd 5
+==71289==WARNING: external symbolizer didn't start up correctly!
+==71289==WARNING: Can't write to symbolizer at fd 6
+==71289==WARNING: external symbolizer didn't start up correctly!
+==71289==WARNING: Can't write to symbolizer at fd 7
+==71289==WARNING: external symbolizer didn't start up correctly!
+==71289==WARNING: Failed to use and restart external symbolizer!
+    #0 0x100f75ac0 in Node::write_state(double, double)+0x2f4 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x10010dac0)
+    #1 0x100e854c8 in ARG::map_mutation(double, Branch, Branch)+0x278 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x10001d4c8)
+    #2 0x100e77ea0 in ARG::impute(std::__1::map<double, Branch, std::__1::less<double>, std::__1::allocator<std::__1::pair<double const, Branch>>>&, std::__1::map<double, Branch, std::__1::less<double>, std::__1::allocator<std::__1::pair<double const, Branch>>>&)+0x420 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x10000fea0)
+    #3 0x100e76b3c in ARG::add(std::__1::map<double, Branch, std::__1::less<double>, std::__1::allocator<std::__1::pair<double const, Branch>>>&, std::__1::map<double, Branch, std::__1::less<double>, std::__1::allocator<std::__1::pair<double const, Branch>>>&)+0xa44 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x10000eb3c)
+    #4 0x1010366ac in Threader_smc::internal_rethread(ARG&, std::__1::tuple<double, Branch, double>)+0x1c4 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x1001ce6ac)
+    #5 0x100fbc318 in Sampler::internal_sample(int, int)+0x7a0 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x100154318)
+    #6 0x1010d0ac4 in main+0x2e34 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x100268ac4)
+    #7 0x1837690dc  (<unknown module>)
+
+0x00010890cb70 is located 32 bytes inside of 48-byte region [0x00010890cb50,0x00010890cb80)
+freed by thread T0 here:
+    #0 0x101f31b8c in wrap__ZdlPv+0x74 (/Library/Developer/CommandLineTools/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.asan_osx_dynamic.dylib:arm64e+0x61b8c)
+    #1 0x100f77da0 in std::__1::__tree<std::__1::__value_type<double, double>, std::__1::__map_value_compare<double, std::__1::__value_type<double, double>, std::__1::less<double>, true>, std::__1::allocator<std::__1::__value_type<double, double>>>::erase(std::__1::__tree_const_iterator<std::__1::__value_type<double, double>, std::__1::__tree_node<std::__1::__value_type<double, double>, void*>*, long>)+0x110 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x10010fda0)
+    #2 0x100f779b4 in unsigned long std::__1::__tree<std::__1::__value_type<double, double>, std::__1::__map_value_compare<double, std::__1::__value_type<double, double>, std::__1::less<double>, true>, std::__1::allocator<std::__1::__value_type<double, double>>>::__erase_unique<double>(double const&)+0x54 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x10010f9b4)
+    #3 0x100f758c0 in Node::write_state(double, double)+0xf4 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x10010d8c0)
+    #4 0x100e854c8 in ARG::map_mutation(double, Branch, Branch)+0x278 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x10001d4c8)
+    #5 0x100e77ea0 in ARG::impute(std::__1::map<double, Branch, std::__1::less<double>, std::__1::allocator<std::__1::pair<double const, Branch>>>&, std::__1::map<double, Branch, std::__1::less<double>, std::__1::allocator<std::__1::pair<double const, Branch>>>&)+0x420 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x10000fea0)
+    #6 0x100e76b3c in ARG::add(std::__1::map<double, Branch, std::__1::less<double>, std::__1::allocator<std::__1::pair<double const, Branch>>>&, std::__1::map<double, Branch, std::__1::less<double>, std::__1::allocator<std::__1::pair<double const, Branch>>>&)+0xa44 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x10000eb3c)
+    #7 0x1010366ac in Threader_smc::internal_rethread(ARG&, std::__1::tuple<double, Branch, double>)+0x1c4 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x1001ce6ac)
+    #8 0x100fbc318 in Sampler::internal_sample(int, int)+0x7a0 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x100154318)
+    #9 0x1010d0ac4 in main+0x2e34 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x100268ac4)
+    #10 0x1837690dc  (<unknown module>)
+
+previously allocated by thread T0 here:
+    #0 0x101f3174c in wrap__Znwm+0x74 (/Library/Developer/CommandLineTools/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.asan_osx_dynamic.dylib:arm64e+0x6174c)
+    #1 0x100eec93c in std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<double, double>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<double, double>, void*>>>> std::__1::__tree<std::__1::__value_type<double, double>, std::__1::__map_value_compare<double, std::__1::__value_type<double, double>, std::__1::less<double>, true>, std::__1::allocator<std::__1::__value_type<double, double>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<double const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<double const&>&&, std::__1::tuple<>&&)+0xe0 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x10008493c)
+    #2 0x100eec174 in std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<double, double>, std::__1::__tree_node<std::__1::__value_type<double, double>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<double, double>, std::__1::__map_value_compare<double, std::__1::__value_type<double, double>, std::__1::less<double>, true>, std::__1::allocator<std::__1::__value_type<double, double>>>::__emplace_unique_key_args<double, std::__1::piecewise_construct_t const&, std::__1::tuple<double const&>, std::__1::tuple<>>(double const&, std::__1::piecewise_construct_t const&, std::__1::tuple<double const&>&&, std::__1::tuple<>&&)+0x154 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x100084174)
+    #3 0x100e8d600 in std::__1::map<double, double, std::__1::less<double>, std::__1::allocator<std::__1::pair<double const, double>>>::operator[](double const&)+0x108 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x100025600)
+    #4 0x100f7596c in Node::write_state(double, double)+0x1a0 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x10010d96c)
+    #5 0x100e854c8 in ARG::map_mutation(double, Branch, Branch)+0x278 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x10001d4c8)
+    #6 0x100e77ea0 in ARG::impute(std::__1::map<double, Branch, std::__1::less<double>, std::__1::allocator<std::__1::pair<double const, Branch>>>&, std::__1::map<double, Branch, std::__1::less<double>, std::__1::allocator<std::__1::pair<double const, Branch>>>&)+0x420 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x10000fea0)
+    #7 0x100e76b3c in ARG::add(std::__1::map<double, Branch, std::__1::less<double>, std::__1::allocator<std::__1::pair<double const, Branch>>>&, std::__1::map<double, Branch, std::__1::less<double>, std::__1::allocator<std::__1::pair<double const, Branch>>>&)+0xa44 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x10000eb3c)
+    #8 0x1010366ac in Threader_smc::internal_rethread(ARG&, std::__1::tuple<double, Branch, double>)+0x1c4 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x1001ce6ac)
+    #9 0x100fbc318 in Sampler::internal_sample(int, int)+0x7a0 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x100154318)
+    #10 0x1010d0ac4 in main+0x2e34 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x100268ac4)
+    #11 0x1837690dc  (<unknown module>)
+
+SUMMARY: AddressSanitizer: heap-use-after-free (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-sanitize/singer:arm64+0x10010dac0) in Node::write_state(double, double)+0x2f4
+Shadow bytes around the buggy address:
+  0x00010890c880: fa fa fd fd fd fd fd fd fa fa fa fa fa fa fa fa
+  0x00010890c900: fa fa fa fa fa fa fa fa fa fa 00 00 00 00 00 00
+  0x00010890c980: fa fa fd fd fd fd fd fd fa fa fa fa fa fa fa fa
+  0x00010890ca00: fa fa fd fd fd fd fd fd fa fa fa fa fa fa fa fa
+  0x00010890ca80: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+=>0x00010890cb00: fa fa fd fd fd fd fd fa fa fa fd fd fd fd[fd]fd
+  0x00010890cb80: fa fa fd fd fd fd fd fd fa fa fa fa fa fa fa fa
+  0x00010890cc00: fa fa fd fd fd fd fd fd fa fa 00 00 00 00 00 00
+  0x00010890cc80: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x00010890cd00: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x00010890cd80: fa fa fd fd fd fd fd fd fa fa fd fd fd fd fd fa
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==71289==ABORTING

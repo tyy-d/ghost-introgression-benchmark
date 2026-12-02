@@ -1,0 +1,3 @@
+# Preserve Matplotlib SVG path formatting and verbatim sanitizer evidence.
+reports/context-v4/*.svg -whitespace
+reports/context-v4/**/sanitizer-reproduction/native.txt -whitespace

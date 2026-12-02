@@ -1,0 +1,9 @@
+{
+  "scenario": "intermediate",
+  "replicate": 1,
+  "haplotype": "h13",
+  "integrated_absolute_score_change_bp": 76078.70294161966,
+  "short_path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/context-v4/pairs/test/intermediate/1/short",
+  "long_path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/context-v4/pairs/test/intermediate/1/long",
+  "rule": "largest integrated absolute score change over callable focal bases, without truth filtering"
+}

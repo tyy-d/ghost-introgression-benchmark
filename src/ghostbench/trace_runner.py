@@ -64,7 +64,7 @@ def predict(trees, metadata, config, output, replicate="0", method="trace", chro
             callable_intervals=None):
     from tracehmm.extract_cli import get_data
 
-    from .trace_compat import BoundedTRACE
+    from .trace_numeric import make_hmm
 
     output = Path(output)
     output.mkdir(parents=True, exist_ok=True)
@@ -103,7 +103,7 @@ def predict(trees, metadata, config, output, replicate="0", method="trace", chro
     # to use the configured uniform rate while retaining physical output coordinates.
     rate_scale = config["recombination_rate"] / 1e-8
     for index, target in enumerate(targets.itertuples()):
-        hmm = BoundedTRACE()
+        hmm = make_hmm(config)
         observed = ncoal[index].copy()
         observed[accessible == 0] = 0
         hmm.init_hmm(observed, spans * rate_scale, include_regions=accessible,
