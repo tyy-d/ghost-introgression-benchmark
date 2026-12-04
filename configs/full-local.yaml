@@ -1,8 +1,8 @@
 base: context-local.yaml
 name: full-local-v5
 budget_seconds: 43200
-validation_seed: 12000000
-seed: 13000000
+validation_seed: 21000000
+seed: 22000000
 pilot_simulation_seed: 14000000
 pilot_chain_seed: 15000000
 scenarios:
