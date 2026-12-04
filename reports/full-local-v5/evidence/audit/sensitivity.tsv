@@ -1,0 +1,9 @@
+scenario	context	comparison	primary_backend	max_abs_score_difference	mean_abs_score_difference	seconds	basis
+null	short	float32_1e6	float64_1e12	8.964745335515723e-07	1.1286324399510863e-08	1.6891174586489797	unconditioned numerical sensitivity on pilot data; no ancestry accuracy used for backend selection
+null	short	float64_1e6	float64_1e12	4.510301389037963e-07	2.9712894625901888e-09	1.664610500447452	unconditioned numerical sensitivity on pilot data; no ancestry accuracy used for backend selection
+null	long	float32_1e6	float64_1e12	4.176839251690545e-07	8.617720599089127e-09	16.407038082368672	unconditioned numerical sensitivity on pilot data; no ancestry accuracy used for backend selection
+null	long	float64_1e6	float64_1e12	0.0	0.0	16.213119708001614	unconditioned numerical sensitivity on pilot data; no ancestry accuracy used for backend selection
+intermediate	short	float32_1e6	float64_1e12	7.488385656007068e-07	1.1274413687466336e-08	2.056323917582631	unconditioned numerical sensitivity on pilot data; no ancestry accuracy used for backend selection
+intermediate	short	float64_1e6	float64_1e12	6.153549322873708e-07	6.506037471629129e-09	2.047164666466415	unconditioned numerical sensitivity on pilot data; no ancestry accuracy used for backend selection
+intermediate	long	float32_1e6	float64_1e12	7.430990447504504e-06	1.35956337818922e-08	19.449518457986414	unconditioned numerical sensitivity on pilot data; no ancestry accuracy used for backend selection
+intermediate	long	float64_1e6	float64_1e12	0.0	0.0	19.694254333153367	unconditioned numerical sensitivity on pilot data; no ancestry accuracy used for backend selection

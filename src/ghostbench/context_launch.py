@@ -65,7 +65,7 @@ def validate_frozen_execution(root,model):
             raise ValueError('Frozen calibration source/model changed; use a new campaign directory')
 
 
-def reproduce_context(root,model):
+def reproduce_context(root,model,budget_seconds=21600):
     import tskit
 
     from .registry import digest, validate_complete
@@ -74,7 +74,7 @@ def reproduce_context(root,model):
     config=json.loads((original/'source/dataset.json').read_text())['config'] | {'role':'reproduction'}
     output=root/'reproduction/recent/0'
     frozen=json.loads((root/'frozen_thresholds.json').read_text())
-    with Budget(root,21600) as budget:
+    with Budget(root,budget_seconds) as budget:
         spec=root/'reproduction.spec.json'
         write_json(spec,{'kind':'context','config':config,'output':str(output),'model':str(model),
             'thresholds':frozen['thresholds'],'timeout':min(600,budget.remaining())})

@@ -172,3 +172,18 @@ def test_trace_focal_features_match_before_context_fitting():
     full=get_data(ts,list(range(20)),1000000,1000)[0]
     short=get_data(crop,list(range(20)),1000000,1000)[0]
     np.testing.assert_allclose(full[:,2:8],short,rtol=1e-12,atol=1e-6)
+
+
+def test_demographic_size_mismatch_scales_all_epochs_without_changing_inference():
+    from ghostbench.biology import demography, model_signature
+    config=read_config('configs/anopheles-local.yaml')
+    base=demography(config)
+    changed=config | {'simulation_size_multiplier':2.0}
+    doubled=demography(changed)
+    assert model_signature(config)==model_signature(changed)
+    for first,second in zip(base.populations,doubled.populations,strict=True):
+        assert second.initial_size==pytest.approx(2*first.initial_size)
+    for first,second in zip(base.events,doubled.events,strict=True):
+        assert first.time==second.time
+        if getattr(first,'initial_size',None) is not None:
+            assert second.initial_size==pytest.approx(2*first.initial_size)

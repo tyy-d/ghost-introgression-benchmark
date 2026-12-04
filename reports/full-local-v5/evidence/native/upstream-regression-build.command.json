@@ -1,0 +1,26 @@
+{
+  "command": [
+    "c++",
+    "-std=c++17",
+    "-O1",
+    "-g",
+    "-fsanitize=address,undefined",
+    "-fno-omit-frame-pointer",
+    "-I",
+    "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/vendor/SINGER-final/SINGER/SINGER",
+    "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/tests/singer_node_regression.cpp",
+    "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/vendor/SINGER-final/SINGER/SINGER/Node.cpp",
+    "-o",
+    "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-repaired/node-regression-upstream"
+  ],
+  "cwd": null,
+  "seconds": 2.244329582899809,
+  "returncode": 0,
+  "status": "complete",
+  "cpu_seconds_sampled": null,
+  "peak_tree_rss_bytes_sampled": null,
+  "sampling_seconds": 0.1,
+  "sampling_available": false,
+  "cleanup_error": null,
+  "resource_note": "Sampled process-tree lower bounds; very short-lived processes may be missed"
+}

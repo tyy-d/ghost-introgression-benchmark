@@ -1,0 +1,9 @@
+{
+  "bootstrap_unit": "independent 1-Mb parent region",
+  "draws": 2000,
+  "context_bootstrap_seed": 20261202,
+  "marginal_bootstrap_seed": 20261101,
+  "test_method_context_rows": 320,
+  "independent_test_parents": 80,
+  "note": "Context crops are paired observations, not independent replicates; previous study is unchanged"
+}

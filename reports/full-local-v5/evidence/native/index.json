@@ -1,0 +1,246 @@
+{
+  "files": {
+    "pilot/100/intermediate/chain-0/attempt-0.command.json": {
+      "source": "results/full-local-v5/singer/pilot/100/intermediate/chain-0/attempt-0.command.json",
+      "sha256": "77510c992e7f468a3a0b9218dcb9cbe6e423da86e0e592feda73af85a1b2cff6"
+    },
+    "pilot/100/intermediate/chain-0/attempts.json": {
+      "source": "results/full-local-v5/singer/pilot/100/intermediate/chain-0/attempts.json",
+      "sha256": "7fcefefed4046671426590c8a434e27a5b1a100a1aebb7f0ea933b67fb85a1f7"
+    },
+    "pilot/100/intermediate/chain-0/convert.command.json": {
+      "source": "results/full-local-v5/singer/pilot/100/intermediate/chain-0/convert.command.json",
+      "sha256": "db200703e37adb37e8c3b7ca0a1c0bd9f111c587668cdd9fc53dfcac9ae3377f"
+    },
+    "pilot/100/intermediate/chain-0/statistics.tsv": {
+      "source": "results/full-local-v5/singer/pilot/100/intermediate/chain-0/statistics.tsv",
+      "sha256": "e31f6f282a69b9fc8cbb1d408027b094c4b0bf16402c2855a0ff61ce8c125651"
+    },
+    "pilot/100/intermediate/chain-1/attempt-0.command.json": {
+      "source": "results/full-local-v5/singer/pilot/100/intermediate/chain-1/attempt-0.command.json",
+      "sha256": "fedd1d2136534688f00faed84f6fdc5288a1944adaaa058fb538e1db2ed36214"
+    },
+    "pilot/100/intermediate/chain-1/attempts.json": {
+      "source": "results/full-local-v5/singer/pilot/100/intermediate/chain-1/attempts.json",
+      "sha256": "0257823a735ae4a65d476881fbdd5248e3474f36edd3e694b42cbffc6a032e1d"
+    },
+    "pilot/100/intermediate/chain-1/convert.command.json": {
+      "source": "results/full-local-v5/singer/pilot/100/intermediate/chain-1/convert.command.json",
+      "sha256": "cc68ebec2f35bb4e170712c561b87955e75392193a898e57508c15135a4b3086"
+    },
+    "pilot/100/intermediate/chain-1/statistics.tsv": {
+      "source": "results/full-local-v5/singer/pilot/100/intermediate/chain-1/statistics.tsv",
+      "sha256": "f27fd152b9f2e73ab7a504e8eab0cb330651b3f7d2933ef42b803d3a865a2aa3"
+    },
+    "pilot/100/null/chain-0/attempt-0.command.json": {
+      "source": "results/full-local-v5/singer/pilot/100/null/chain-0/attempt-0.command.json",
+      "sha256": "0465aa00a4e1e119aa1dd2e79615ab7e826c60ac0b7dd505a2d2863baac63b26"
+    },
+    "pilot/100/null/chain-0/attempts.json": {
+      "source": "results/full-local-v5/singer/pilot/100/null/chain-0/attempts.json",
+      "sha256": "a5059dd23e33e0278374f1e47851434e678a31a29c8f831756a44b70e8ca2833"
+    },
+    "pilot/100/null/chain-0/convert.command.json": {
+      "source": "results/full-local-v5/singer/pilot/100/null/chain-0/convert.command.json",
+      "sha256": "21b72ec81dc5f5cd9eafeae5bf04c204da86047f64655cbd91af68b53296e040"
+    },
+    "pilot/100/null/chain-0/statistics.tsv": {
+      "source": "results/full-local-v5/singer/pilot/100/null/chain-0/statistics.tsv",
+      "sha256": "8f272daea785872b225c0fda5bf92eba12eea11a79a7788bf90e8a8cc256fc27"
+    },
+    "pilot/100/null/chain-1/attempt-0.command.json": {
+      "source": "results/full-local-v5/singer/pilot/100/null/chain-1/attempt-0.command.json",
+      "sha256": "cb25a18b5472c8aff6a6585c3a1dcbbba5c218ecf2cafe72d5320d5cc97ffff8"
+    },
+    "pilot/100/null/chain-1/attempts.json": {
+      "source": "results/full-local-v5/singer/pilot/100/null/chain-1/attempts.json",
+      "sha256": "e7843435ae0e8a73aa8e285c740b19795641d925ab64187d6c59cd4160978282"
+    },
+    "pilot/100/null/chain-1/convert.command.json": {
+      "source": "results/full-local-v5/singer/pilot/100/null/chain-1/convert.command.json",
+      "sha256": "b01c06f32d297f58f64bc9ab49d0964e60702b5a5357c26629d993a30f5c3c5a"
+    },
+    "pilot/100/null/chain-1/statistics.tsv": {
+      "source": "results/full-local-v5/singer/pilot/100/null/chain-1/statistics.tsv",
+      "sha256": "0b1861bce8a9c58dc29d6cc778b43ddf2d70a394184361de328ac795f6a611b2"
+    },
+    "pilot/200/intermediate/chain-0/attempt-0.command.json": {
+      "source": "results/full-local-v5/singer/pilot/200/intermediate/chain-0/attempt-0.command.json",
+      "sha256": "f7edf310b1bed55c3c339d0a41c0c95ba8c9a03bfe5e52ebe3365580d9197ea8"
+    },
+    "pilot/200/intermediate/chain-0/attempts.json": {
+      "source": "results/full-local-v5/singer/pilot/200/intermediate/chain-0/attempts.json",
+      "sha256": "cee79dcccf27535909a66306d610b2d2d9efe3dbb4b4e4dc539f3d57542ab03e"
+    },
+    "pilot/200/intermediate/chain-0/convert.command.json": {
+      "source": "results/full-local-v5/singer/pilot/200/intermediate/chain-0/convert.command.json",
+      "sha256": "b446bd00bf9b539cd2fbea7035c01d3ed336378646beaaa0aeb96a5293cbd55a"
+    },
+    "pilot/200/intermediate/chain-0/statistics.tsv": {
+      "source": "results/full-local-v5/singer/pilot/200/intermediate/chain-0/statistics.tsv",
+      "sha256": "17d12ce0df1d078d8b8f94361bdb65ff870d18081fe475019dea2eb336d9e722"
+    },
+    "pilot/200/intermediate/chain-1/attempt-0.command.json": {
+      "source": "results/full-local-v5/singer/pilot/200/intermediate/chain-1/attempt-0.command.json",
+      "sha256": "6d4e6ca31a3ccb01c8f77b88431f54c2c2be0f65534f8413b461f481f984cbe4"
+    },
+    "pilot/200/intermediate/chain-1/attempts.json": {
+      "source": "results/full-local-v5/singer/pilot/200/intermediate/chain-1/attempts.json",
+      "sha256": "26bbf4ae99b1fa00096e75797231e066de89330e974bdb092874f799907e9e8f"
+    },
+    "pilot/200/intermediate/chain-1/convert.command.json": {
+      "source": "results/full-local-v5/singer/pilot/200/intermediate/chain-1/convert.command.json",
+      "sha256": "2a3a67840d8eee922431f76485a784c0ca259441b4a1f91fea0228556b290cd5"
+    },
+    "pilot/200/intermediate/chain-1/statistics.tsv": {
+      "source": "results/full-local-v5/singer/pilot/200/intermediate/chain-1/statistics.tsv",
+      "sha256": "f00168b69cc708999275bb8b7d64e56ffb32c2ad43e37d90929154ef3a82571f"
+    },
+    "pilot/200/null/chain-0/attempt-0.command.json": {
+      "source": "results/full-local-v5/singer/pilot/200/null/chain-0/attempt-0.command.json",
+      "sha256": "ab0df33efb2e66e6d8cf0df025c751cb989ff455e4de8ddf8f7b7b0f48af23fd"
+    },
+    "pilot/200/null/chain-0/attempts.json": {
+      "source": "results/full-local-v5/singer/pilot/200/null/chain-0/attempts.json",
+      "sha256": "afe2e48c4a76b86331dcc4002adbdaf094faa481e1ec4d72c51eb332b9744c40"
+    },
+    "pilot/200/null/chain-0/convert.command.json": {
+      "source": "results/full-local-v5/singer/pilot/200/null/chain-0/convert.command.json",
+      "sha256": "58d87dcb51771d9b19e3fcb27be2308c5f1b4070e20692cb454689d579e050a7"
+    },
+    "pilot/200/null/chain-0/statistics.tsv": {
+      "source": "results/full-local-v5/singer/pilot/200/null/chain-0/statistics.tsv",
+      "sha256": "8fdce8cb263281e515dc767cc55a0019285c0c82e9566dbeac5a58e468eafaa7"
+    },
+    "pilot/200/null/chain-1/attempt-0.command.json": {
+      "source": "results/full-local-v5/singer/pilot/200/null/chain-1/attempt-0.command.json",
+      "sha256": "7335a4588bbf2e1e7fea809ca1845890caeea55b8ea1365df17c4948eceab806"
+    },
+    "pilot/200/null/chain-1/attempts.json": {
+      "source": "results/full-local-v5/singer/pilot/200/null/chain-1/attempts.json",
+      "sha256": "064a762763a93fb7a938bfcaec0a69387ae308fcf5a16b0a085c920ee3e853a9"
+    },
+    "pilot/200/null/chain-1/convert.command.json": {
+      "source": "results/full-local-v5/singer/pilot/200/null/chain-1/convert.command.json",
+      "sha256": "dd450373b490c0f817257c9ac5105aabb019d29eb32c40b4695a7880c1814a29"
+    },
+    "pilot/200/null/chain-1/statistics.tsv": {
+      "source": "results/full-local-v5/singer/pilot/200/null/chain-1/statistics.tsv",
+      "sha256": "b16a6af90968f48a75a5f6da18c1b55d47169145083f960d8c85697e618ebde6"
+    },
+    "pilot/50/intermediate/chain-0/attempt-0.command.json": {
+      "source": "results/full-local-v5/singer/pilot/50/intermediate/chain-0/attempt-0.command.json",
+      "sha256": "5ebf9c87a0e0fa521700afbee63de1925983703a340934b253008caaffd107af"
+    },
+    "pilot/50/intermediate/chain-0/attempts.json": {
+      "source": "results/full-local-v5/singer/pilot/50/intermediate/chain-0/attempts.json",
+      "sha256": "214f4cc1248d0eb0b35c147b4dcce95e0eecafb8a44be8266e9c5ad47b11c844"
+    },
+    "pilot/50/intermediate/chain-0/convert.command.json": {
+      "source": "results/full-local-v5/singer/pilot/50/intermediate/chain-0/convert.command.json",
+      "sha256": "98bebd24e0f521fc0510a67760863912d6d88e36006738a9ae74ac8d70374f85"
+    },
+    "pilot/50/intermediate/chain-0/statistics.tsv": {
+      "source": "results/full-local-v5/singer/pilot/50/intermediate/chain-0/statistics.tsv",
+      "sha256": "17f8ecff4ec3cb099d0d99cd07a914deb878cba82c203e4bb3e1698ec3fe050a"
+    },
+    "pilot/50/intermediate/chain-1/attempt-0.command.json": {
+      "source": "results/full-local-v5/singer/pilot/50/intermediate/chain-1/attempt-0.command.json",
+      "sha256": "c95c91ac0385084f8f1deccfa001ab024f2f63a73829866ec6e4c8435a4ef150"
+    },
+    "pilot/50/intermediate/chain-1/attempts.json": {
+      "source": "results/full-local-v5/singer/pilot/50/intermediate/chain-1/attempts.json",
+      "sha256": "8b86ad83639c8da6330e576830d9dc6b0d5b486233858cadaccd8710672bb135"
+    },
+    "pilot/50/intermediate/chain-1/convert.command.json": {
+      "source": "results/full-local-v5/singer/pilot/50/intermediate/chain-1/convert.command.json",
+      "sha256": "594e002dd482be4d644a73de39422b25b1606085579220e4b1700989ccb79169"
+    },
+    "pilot/50/intermediate/chain-1/statistics.tsv": {
+      "source": "results/full-local-v5/singer/pilot/50/intermediate/chain-1/statistics.tsv",
+      "sha256": "ff603a200234159c31a88d211ea863489f09e76294b62bc1242906cee4706055"
+    },
+    "pilot/50/null/chain-0/attempt-0.command.json": {
+      "source": "results/full-local-v5/singer/pilot/50/null/chain-0/attempt-0.command.json",
+      "sha256": "af8735cb9cef11655206448eb402b3f81bb8747dfc285b6b2b4fa3182a408742"
+    },
+    "pilot/50/null/chain-0/attempts.json": {
+      "source": "results/full-local-v5/singer/pilot/50/null/chain-0/attempts.json",
+      "sha256": "b9d96ef095d8057b125415550b6b2d243b6c2d070c36014a484202ec699ac199"
+    },
+    "pilot/50/null/chain-0/convert.command.json": {
+      "source": "results/full-local-v5/singer/pilot/50/null/chain-0/convert.command.json",
+      "sha256": "6e9f3f7f739953d630fc23a196696a5ccd62da0a612fd3171e7158b726aab4d3"
+    },
+    "pilot/50/null/chain-0/statistics.tsv": {
+      "source": "results/full-local-v5/singer/pilot/50/null/chain-0/statistics.tsv",
+      "sha256": "df6a53087b9192afd551e73803c6047690ff1c6d8e3f11007893eb95e2cb775c"
+    },
+    "pilot/50/null/chain-1/attempt-0.command.json": {
+      "source": "results/full-local-v5/singer/pilot/50/null/chain-1/attempt-0.command.json",
+      "sha256": "ea61954eb9223431d7906051e7c0e86df1ec5653e3a707b14568f666c50ccacf"
+    },
+    "pilot/50/null/chain-1/attempts.json": {
+      "source": "results/full-local-v5/singer/pilot/50/null/chain-1/attempts.json",
+      "sha256": "cbc3a4a3230d171c2234211407024f9c5163ec6ec142e744428a7f5d6f5a889f"
+    },
+    "pilot/50/null/chain-1/convert.command.json": {
+      "source": "results/full-local-v5/singer/pilot/50/null/chain-1/convert.command.json",
+      "sha256": "c6b3db07c3dca8419853cc65af155ede8e8d8ca8912b6bbaa728faf3449d97ee"
+    },
+    "pilot/50/null/chain-1/statistics.tsv": {
+      "source": "results/full-local-v5/singer/pilot/50/null/chain-1/statistics.tsv",
+      "sha256": "44892b73fc6e4c86b2955cdacc4dc0b0d0a1067204a073fc5742f5e5aab0459b"
+    },
+    "production-build.command.json": {
+      "source": "results/full-local-v5/singer/production-build.command.json",
+      "sha256": "64aced1159edd974b8cec19ac5910f724e8b5932e1d3547891f1223c6e9dff0c"
+    },
+    "regression-build.command.json": {
+      "source": "results/full-local-v5/singer/regression-build.command.json",
+      "sha256": "bc802312533ae03e42d4a0513d2e363144db73f0657ffc99d7b7c59afd7c4774"
+    },
+    "regression.command.json": {
+      "source": "results/full-local-v5/singer/regression.command.json",
+      "sha256": "0d729a683e628d784ee2b5d8897b226d4acf5a6d564febb972409a36ad466e6e"
+    },
+    "regression.txt": {
+      "source": "results/full-local-v5/singer/regression.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sanitizer-build.command.json": {
+      "source": "results/full-local-v5/singer/sanitizer-build.command.json",
+      "sha256": "a910816925f1946aaab0a68bd428fda764699042a1539ffdbd532b1603daf583"
+    },
+    "sanitizer-replay/attempt-0.command.json": {
+      "source": "results/full-local-v5/singer/sanitizer-replay/attempt-0.command.json",
+      "sha256": "308afb7aa1f0725fa7064d6ac1e15f816e8b6e9de74327364e44c6fb6c0c7067"
+    },
+    "sanitizer-replay/attempt-0.txt": {
+      "source": "results/full-local-v5/singer/sanitizer-replay/attempt-0.log",
+      "sha256": "1e92ad1bdda80c67b63ed7d1505d8b4d8ba5102ab649c25972ccdaa2076b00d8"
+    },
+    "sanitizer-replay/attempts.json": {
+      "source": "results/full-local-v5/singer/sanitizer-replay/attempts.json",
+      "sha256": "8b4bb1c58b6b275aa80148a3635b602068d3f1b51fcf46f4ecc82e55b0c6c368"
+    },
+    "summary.json": {
+      "source": "results/full-local-v5/singer/summary.json",
+      "sha256": "7f33fa8e9870de4f50b27f12763eb0f8f0f7c3010f3d00242a2ae75a6835c5cc"
+    },
+    "upstream-regression-build.command.json": {
+      "source": "results/full-local-v5/singer/upstream-regression-build.command.json",
+      "sha256": "c3d9bba7fda9d689efc87ca9b13f1ec83e59180e07f0434a4531e74982c4afff"
+    },
+    "upstream-regression.command.json": {
+      "source": "results/full-local-v5/singer/upstream-regression.command.json",
+      "sha256": "b6180ef3e281e63ba5bf109d33f68d5d7dc7f0154a4fc9d00decafe739ba4dbc"
+    },
+    "upstream-regression.txt": {
+      "source": "results/full-local-v5/singer/upstream-regression.log",
+      "sha256": "ccf056ab8159831fb100f1acd81f39eddcecae999f344ad6236bbc1dd484a706"
+    }
+  },
+  "raw_arg_files_included": false,
+  "compiled_binaries_included": false
+}

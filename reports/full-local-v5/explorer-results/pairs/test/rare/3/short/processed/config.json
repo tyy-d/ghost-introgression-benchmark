@@ -1,0 +1,134 @@
+{
+  "name": "full-local-v5",
+  "seed": 13004006,
+  "sequence_length": 100000,
+  "target_diploids": 10,
+  "reference_diploids": 10,
+  "effective_size": 409527.12801416,
+  "donor_split": 2000000,
+  "reference_split": 50000,
+  "admixture_time": 2000,
+  "admixture_fraction": 0.01,
+  "mutation_rate": 3.5e-09,
+  "recombination_rate": 1.3e-08,
+  "training_windows": 2000,
+  "validation_windows": 200,
+  "window_size": 50000,
+  "training_seed": 1000000,
+  "validation_seed": 12000000,
+  "trace_time": 1000000,
+  "trace_min_length": 0,
+  "singer_samples": 4,
+  "singer_burnin": 4,
+  "singer_thin": 1,
+  "replicates": 1,
+  "base": "context-local.yaml",
+  "arg_source": "true",
+  "demographic_model": "GabonAg1000G_1A17",
+  "mutation_model": "JC69",
+  "trace_resolution": 1000,
+  "workers": 2,
+  "training_jobs": 2,
+  "budget_seconds": 43200,
+  "pilot_budget_seconds": 7200,
+  "pilot_ladder": [
+    50,
+    100
+  ],
+  "estimated_job_seconds": 90,
+  "target_fdr": 0.05,
+  "training_scenarios": [
+    {
+      "admixture_fraction": 0.0,
+      "admixture_time": 2000
+    },
+    {
+      "admixture_fraction": 0.05,
+      "admixture_time": 500
+    },
+    {
+      "admixture_fraction": 0.05,
+      "admixture_time": 2000
+    },
+    {
+      "admixture_fraction": 0.05,
+      "admixture_time": 8000
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "null",
+      "admixture_fraction": 0.0
+    },
+    {
+      "name": "recent",
+      "admixture_fraction": 0.05,
+      "admixture_time": 500
+    },
+    {
+      "name": "intermediate",
+      "admixture_fraction": 0.05,
+      "admixture_time": 2000
+    },
+    {
+      "name": "older",
+      "admixture_fraction": 0.05,
+      "admixture_time": 8000
+    },
+    {
+      "name": "rare",
+      "admixture_fraction": 0.01,
+      "admixture_time": 2000
+    },
+    {
+      "name": "structure",
+      "admixture_fraction": 0.0,
+      "ancestral_structure": true
+    },
+    {
+      "name": "reference_admixed",
+      "admixture_fraction": 0.05,
+      "admixture_time": 2000,
+      "reference_admixture_fraction": 0.05
+    },
+    {
+      "name": "double_size",
+      "admixture_fraction": 0.05,
+      "admixture_time": 2000,
+      "simulation_size_multiplier": 2.0
+    }
+  ],
+  "pilot_simulation_seed": 14000000,
+  "pilot_chain_seed": 15000000,
+  "inference_polarization": 1.0,
+  "focal_start": 450000,
+  "focal_end": 550000,
+  "trace_numeric_backend": "float64-audited",
+  "trace_probability_epsilon": 1e-12,
+  "trace_binary_sha256": "c03895bb83a1fac0f892d4173084eba59aad9fa343329c744d831780bf8e2e5b",
+  "role": "test",
+  "scenario": "rare",
+  "replicate": 3,
+  "context_label": "short",
+  "context_length": 100000,
+  "context_origin": 0,
+  "parent_region_id": "test/rare/3",
+  "input_sequence_length": 100000,
+  "evaluation_sequence_length": 100000,
+  "focal_start_in_input": 0,
+  "focal_end_in_input": 100000,
+  "evaluation_origin_in_parent": 450000,
+  "source_hashes": {
+    "site_filter.json": "c5c25805ae668de3d51108b47f61453d423eac7446ff1d453802d67a43eb94b5",
+    "config.json": "299e71d05dfecb7237bed98b01a9c3893427b6ecf77705a906394ff93e384735",
+    "biology.json": "146b30bddd0806168fd6fab09d0831e116889e302f15e830b8add31ed620a6b5",
+    "truth/ancestry.tsv": "10ac1e4173930c2397eed077fa8228d8b2473e8b4523b4eeea3866b9617ec242",
+    "truth/focal.trees": "2874d15144daf2f079880d83098fa19b36f88848c8fb01fcc85e2ee702cc46e9",
+    "truth/ancestry.trees": "c9fa7e48ee7e69e9df69d2ec60690325bdbb873c073d587aa9cecc2f9f0dc2e4",
+    "inputs/sequences.vcf": "0719aebff8d02cfb0a84ca669d7b8e2e82fd19b930148bce8ff5407b1493208c",
+    "inputs/callable.tsv": "a63b4f88a4e493dc8ddd5d23477fe26dd5df29318f60ee91956e4d486200d9fa",
+    "inputs/samples.tsv": "8fcf2030e86a371823d474082d6a69c7ee2f4b72beb0cbbe7f90484818f2e5ef"
+  },
+  "calibration_status": "independent-validation",
+  "convergence_status": "not-applicable"
+}

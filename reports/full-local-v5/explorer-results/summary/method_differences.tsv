@@ -1,0 +1,17 @@
+comparison_panel	scenario	second_method	difference_ap_minus_archie	ci_low	ci_high	paired_regions	bootstrap_defined_draws	context_label	numeric_backend
+oracle-genealogy	double_size	trace_true_arg	0.05324727635081816	-0.07099787918599974	0.2863962866652705	10	2000	long	float64-audited
+oracle-genealogy	intermediate	trace_true_arg	0.32905872948603965	0.23312378310587478	0.46817869049400573	10	2000	long	float64-audited
+oracle-genealogy	null	trace_true_arg				10	0	long	float64-audited
+oracle-genealogy	older	trace_true_arg	0.6426778422294174	0.557837015223739	0.7505430628265388	10	2000	long	float64-audited
+oracle-genealogy	rare	trace_true_arg	0.23512154561667353	0.08087479332624083	0.6805496137981975	10	1998	long	float64-audited
+oracle-genealogy	recent	trace_true_arg	-0.4733330071695252	-0.711680632807717	-0.2785898406159564	10	2000	long	float64-audited
+oracle-genealogy	reference_admixed	trace_true_arg	0.2790152478744552	0.03784048434648348	0.6152746953480178	10	2000	long	float64-audited
+oracle-genealogy	structure	trace_true_arg				10	0	long	float64-audited
+oracle-genealogy	double_size	trace_true_arg	-0.518274133072252	-0.6926799721205037	-0.24834869584227257	10	2000	short	float64-audited
+oracle-genealogy	intermediate	trace_true_arg	-0.3775901950804806	-0.5772215637569105	-0.026027929077763703	10	2000	short	float64-audited
+oracle-genealogy	null	trace_true_arg				10	0	short	float64-audited
+oracle-genealogy	older	trace_true_arg	0.28682448958950557	0.09150532718652758	0.509271928205979	10	2000	short	float64-audited
+oracle-genealogy	rare	trace_true_arg	-0.6369264779968496	-0.8669283656959923	-0.1688859313281776	10	1998	short	float64-audited
+oracle-genealogy	recent	trace_true_arg	-0.900604674459944	-0.9453980071092503	-0.8101220978684408	10	2000	short	float64-audited
+oracle-genealogy	reference_admixed	trace_true_arg	-0.4897238904102763	-0.6827201588028721	-0.2018891349038483	10	2000	short	float64-audited
+oracle-genealogy	structure	trace_true_arg				10	0	short	float64-audited

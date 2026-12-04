@@ -37,6 +37,9 @@ def model_signature(config):
 
 
 def demography(config, fraction=None):
+    size_multiplier = float(config.get("simulation_size_multiplier", 1.0))
+    if not 0 < size_multiplier < float("inf"):
+        raise ValueError("Simulation population-size multiplier must be finite and positive")
     donor_time, ref_time = config["donor_split"], config["reference_split"]
     if not 0 < config["admixture_time"] < ref_time < donor_time:
         raise ValueError("Require pulse < target/reference split < donor split, in generations")
@@ -49,13 +52,13 @@ def demography(config, fraction=None):
     demo = msprime.Demography()
     for name in ["target", "reference", "donor", "modern", "ancestor"]:
         size = published["epochs"][0]["effective_size"] if published and name in {"target", "reference"} else ancient_size
-        demo.add_population(name=name, initial_size=size)
+        demo.add_population(name=name, initial_size=size * size_multiplier)
     if published:
         for name in ["target", "reference"]:
             for epoch in published["epochs"][1:]:
                 if epoch["time_generations"] < ref_time:
                     demo.add_population_parameters_change(time=epoch["time_generations"],
-                        initial_size=epoch["effective_size"], population=name)
+                        initial_size=epoch["effective_size"] * size_multiplier, population=name)
     proportion = config["admixture_fraction"] if fraction is None else fraction
     if not 0 <= proportion <= 1:
         raise ValueError("Admixture fraction must be a probability")

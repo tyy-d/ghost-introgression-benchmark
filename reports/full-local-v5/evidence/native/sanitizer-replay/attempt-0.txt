@@ -1,0 +1,1072 @@
+valid mutations: 2599
+removed mutations: 0
+Iteration: 1
+[17:57:16.654] : begin BSP
+BSP avg num of states: nan
+[17:57:16.701] : begin sampling branches
+[17:57:16.703] : begin TSP
+[17:57:16.858] : begin sampling points
+[17:57:16.872] : begin adding
+[17:57:16.895] : begin sampling recombination
+[17:57:16.904] : finish
+1490
+Number of incompatibilities: 0
+Number of flippings: 0
+Iteration: 2
+[17:57:16.929] : begin BSP
+BSP avg num of states: 15.0908
+[17:57:17.116] : begin sampling branches
+[17:57:17.122] : begin TSP
+[17:57:17.284] : begin sampling points
+[17:57:17.302] : begin adding
+[17:57:17.340] : begin sampling recombination
+[17:57:17.346] : finish
+2535
+Number of incompatibilities: 0
+Number of flippings: 4
+Iteration: 3
+[17:57:17.399] : begin BSP
+BSP avg num of states: 15.4193
+[17:57:17.600] : begin sampling branches
+[17:57:17.607] : begin TSP
+[17:57:17.756] : begin sampling points
+[17:57:17.775] : begin adding
+[17:57:17.812] : begin sampling recombination
+[17:57:17.817] : finish
+3256
+Number of incompatibilities: 0
+Number of flippings: 9
+Iteration: 4
+[17:57:17.874] : begin BSP
+BSP avg num of states: 17.1132
+[17:57:18.088] : begin sampling branches
+[17:57:18.096] : begin TSP
+[17:57:18.236] : begin sampling points
+[17:57:18.254] : begin adding
+[17:57:18.286] : begin sampling recombination
+[17:57:18.289] : finish
+3756
+Number of incompatibilities: 0
+Number of flippings: 12
+Iteration: 5
+[17:57:18.348] : begin BSP
+BSP avg num of states: 18.8872
+[17:57:18.580] : begin sampling branches
+[17:57:18.590] : begin TSP
+[17:57:18.731] : begin sampling points
+[17:57:18.750] : begin adding
+[17:57:18.784] : begin sampling recombination
+[17:57:18.787] : finish
+4283
+Number of incompatibilities: 1
+Number of flippings: 15
+Iteration: 6
+[17:57:18.866] : begin BSP
+BSP avg num of states: 21.2057
+[17:57:19.108] : begin sampling branches
+[17:57:19.117] : begin TSP
+[17:57:19.242] : begin sampling points
+[17:57:19.261] : begin adding
+[17:57:19.298] : begin sampling recombination
+[17:57:19.300] : finish
+4737
+Number of incompatibilities: 2
+Number of flippings: 14
+Iteration: 7
+[17:57:19.372] : begin BSP
+BSP avg num of states: 22.5858
+[17:57:19.622] : begin sampling branches
+[17:57:19.631] : begin TSP
+[17:57:19.760] : begin sampling points
+[17:57:19.779] : begin adding
+[17:57:19.807] : begin sampling recombination
+[17:57:19.810] : finish
+5077
+Number of incompatibilities: 2
+Number of flippings: 17
+Iteration: 8
+[17:57:19.887] : begin BSP
+BSP avg num of states: 24.7147
+[17:57:20.164] : begin sampling branches
+[17:57:20.173] : begin TSP
+[17:57:20.294] : begin sampling points
+[17:57:20.315] : begin adding
+[17:57:20.342] : begin sampling recombination
+[17:57:20.344] : finish
+5408
+Number of incompatibilities: 2
+Number of flippings: 21
+Iteration: 9
+[17:57:20.429] : begin BSP
+BSP avg num of states: 27.1193
+[17:57:20.721] : begin sampling branches
+[17:57:20.731] : begin TSP
+[17:57:20.845] : begin sampling points
+[17:57:20.867] : begin adding
+[17:57:20.892] : begin sampling recombination
+[17:57:20.894] : finish
+5678
+Number of incompatibilities: 2
+Number of flippings: 23
+Iteration: 10
+[17:57:20.986] : begin BSP
+BSP avg num of states: 29.7926
+[17:57:21.302] : begin sampling branches
+[17:57:21.313] : begin TSP
+[17:57:21.429] : begin sampling points
+[17:57:21.451] : begin adding
+[17:57:21.477] : begin sampling recombination
+[17:57:21.479] : finish
+5953
+Number of incompatibilities: 2
+Number of flippings: 24
+Iteration: 11
+[17:57:21.572] : begin BSP
+BSP avg num of states: 31.9534
+[17:57:21.906] : begin sampling branches
+[17:57:21.917] : begin TSP
+[17:57:22.031] : begin sampling points
+[17:57:22.053] : begin adding
+[17:57:22.076] : begin sampling recombination
+[17:57:22.083] : finish
+6176
+Number of incompatibilities: 2
+Number of flippings: 24
+Iteration: 12
+[17:57:22.175] : begin BSP
+BSP avg num of states: 34.2324
+[17:57:22.514] : begin sampling branches
+[17:57:22.525] : begin TSP
+[17:57:22.644] : begin sampling points
+[17:57:22.668] : begin adding
+[17:57:22.693] : begin sampling recombination
+[17:57:22.695] : finish
+6426
+Number of incompatibilities: 2
+Number of flippings: 26
+Iteration: 13
+[17:57:22.794] : begin BSP
+BSP avg num of states: 35.6582
+[17:57:23.141] : begin sampling branches
+[17:57:23.153] : begin TSP
+[17:57:23.271] : begin sampling points
+[17:57:23.296] : begin adding
+[17:57:23.319] : begin sampling recombination
+[17:57:23.321] : finish
+6631
+Number of incompatibilities: 2
+Number of flippings: 26
+Iteration: 14
+[17:57:23.424] : begin BSP
+BSP avg num of states: 37.5241
+[17:57:23.790] : begin sampling branches
+[17:57:23.801] : begin TSP
+[17:57:23.910] : begin sampling points
+[17:57:23.935] : begin adding
+[17:57:23.956] : begin sampling recombination
+[17:57:23.958] : finish
+6827
+Number of incompatibilities: 5
+Number of flippings: 26
+Iteration: 15
+[17:57:24.061] : begin BSP
+BSP avg num of states: 40.6147
+[17:57:24.461] : begin sampling branches
+[17:57:24.478] : begin TSP
+[17:57:24.589] : begin sampling points
+[17:57:24.614] : begin adding
+[17:57:24.638] : begin sampling recombination
+[17:57:24.640] : finish
+7029
+Number of incompatibilities: 5
+Number of flippings: 26
+Iteration: 16
+[17:57:24.748] : begin BSP
+BSP avg num of states: 42.2512
+[17:57:25.158] : begin sampling branches
+[17:57:25.171] : begin TSP
+[17:57:25.283] : begin sampling points
+[17:57:25.311] : begin adding
+[17:57:25.333] : begin sampling recombination
+[17:57:25.335] : finish
+7205
+Number of incompatibilities: 5
+Number of flippings: 27
+Iteration: 17
+[17:57:25.451] : begin BSP
+BSP avg num of states: 45.8334
+[17:57:25.901] : begin sampling branches
+[17:57:25.915] : begin TSP
+[17:57:26.029] : begin sampling points
+[17:57:26.056] : begin adding
+[17:57:26.077] : begin sampling recombination
+[17:57:26.079] : finish
+7416
+Number of incompatibilities: 5
+Number of flippings: 28
+Iteration: 18
+[17:57:26.190] : begin BSP
+BSP avg num of states: 42.9725
+[17:57:26.588] : begin sampling branches
+[17:57:26.600] : begin TSP
+[17:57:26.707] : begin sampling points
+[17:57:26.734] : begin adding
+[17:57:26.750] : begin sampling recombination
+[17:57:26.751] : finish
+7526
+Number of incompatibilities: 5
+Number of flippings: 28
+Iteration: 19
+[17:57:26.864] : begin BSP
+BSP avg num of states: 50.224
+[17:57:27.330] : begin sampling branches
+[17:57:27.343] : begin TSP
+[17:57:27.462] : begin sampling points
+[17:57:27.491] : begin adding
+[17:57:27.515] : begin sampling recombination
+[17:57:27.517] : finish
+7715
+Number of incompatibilities: 5
+Number of flippings: 28
+Iteration: 20
+[17:57:27.638] : begin BSP
+BSP avg num of states: 45.7901
+[17:57:28.067] : begin sampling branches
+[17:57:28.079] : begin TSP
+[17:57:28.195] : begin sampling points
+[17:57:28.224] : begin adding
+[17:57:28.240] : begin sampling recombination
+[17:57:28.241] : finish
+7814
+Number of incompatibilities: 5
+Number of flippings: 29
+Iteration: 21
+[17:57:28.355] : begin BSP
+BSP avg num of states: 53.7177
+[17:57:28.851] : begin sampling branches
+[17:57:28.865] : begin TSP
+[17:57:28.982] : begin sampling points
+[17:57:29.017] : begin adding
+[17:57:29.038] : begin sampling recombination
+[17:57:29.040] : finish
+7959
+Number of incompatibilities: 6
+Number of flippings: 29
+Iteration: 22
+[17:57:29.171] : begin BSP
+BSP avg num of states: 56.5969
+[17:57:29.701] : begin sampling branches
+[17:57:29.717] : begin TSP
+[17:57:29.832] : begin sampling points
+[17:57:29.863] : begin adding
+[17:57:29.883] : begin sampling recombination
+[17:57:29.885] : finish
+8101
+Number of incompatibilities: 6
+Number of flippings: 29
+Iteration: 23
+[17:57:30.021] : begin BSP
+BSP avg num of states: 58.8202
+[17:57:30.549] : begin sampling branches
+[17:57:30.566] : begin TSP
+[17:57:30.684] : begin sampling points
+[17:57:30.715] : begin adding
+[17:57:30.739] : begin sampling recombination
+[17:57:30.741] : finish
+8287
+Number of incompatibilities: 6
+Number of flippings: 29
+Iteration: 24
+[17:57:30.878] : begin BSP
+BSP avg num of states: 58.3843
+[17:57:31.404] : begin sampling branches
+[17:57:31.419] : begin TSP
+[17:57:31.527] : begin sampling points
+[17:57:31.558] : begin adding
+[17:57:31.577] : begin sampling recombination
+[17:57:31.579] : finish
+8423
+Number of incompatibilities: 8
+Number of flippings: 29
+Iteration: 25
+[17:57:31.722] : begin BSP
+BSP avg num of states: 60.8665
+[17:57:32.252] : begin sampling branches
+[17:57:32.268] : begin TSP
+[17:57:32.374] : begin sampling points
+[17:57:32.409] : begin adding
+[17:57:32.428] : begin sampling recombination
+[17:57:32.430] : finish
+8554
+Number of incompatibilities: 8
+Number of flippings: 29
+Iteration: 26
+[17:57:32.572] : begin BSP
+BSP avg num of states: 60.4702
+[17:57:33.114] : begin sampling branches
+[17:57:33.131] : begin TSP
+[17:57:33.243] : begin sampling points
+[17:57:33.280] : begin adding
+[17:57:33.297] : begin sampling recombination
+[17:57:33.298] : finish
+8625
+Number of incompatibilities: 8
+Number of flippings: 29
+Iteration: 27
+[17:57:33.447] : begin BSP
+BSP avg num of states: 67.1915
+[17:57:34.043] : begin sampling branches
+[17:57:34.061] : begin TSP
+[17:57:34.175] : begin sampling points
+[17:57:34.209] : begin adding
+[17:57:34.228] : begin sampling recombination
+[17:57:34.230] : finish
+8764
+Number of incompatibilities: 8
+Number of flippings: 29
+Iteration: 28
+[17:57:34.388] : begin BSP
+BSP avg num of states: 68.3595
+[17:57:34.990] : begin sampling branches
+[17:57:35.006] : begin TSP
+[17:57:35.116] : begin sampling points
+[17:57:35.153] : begin adding
+[17:57:35.173] : begin sampling recombination
+[17:57:35.175] : finish
+8921
+Number of incompatibilities: 8
+Number of flippings: 30
+Iteration: 29
+[17:57:35.339] : begin BSP
+BSP avg num of states: 68.962
+[17:57:35.940] : begin sampling branches
+[17:57:35.957] : begin TSP
+[17:57:36.068] : begin sampling points
+[17:57:36.111] : begin adding
+[17:57:36.132] : begin sampling recombination
+[17:57:36.134] : finish
+9075
+Number of incompatibilities: 8
+Number of flippings: 30
+Iteration: 30
+[17:57:36.286] : begin BSP
+BSP avg num of states: 70.8859
+[17:57:36.927] : begin sampling branches
+[17:57:36.981] : begin TSP
+[17:57:37.126] : begin sampling points
+[17:57:37.169] : begin adding
+[17:57:37.191] : begin sampling recombination
+[17:57:37.193] : finish
+9194
+Number of incompatibilities: 9
+Number of flippings: 30
+Iteration: 31
+[17:57:37.366] : begin BSP
+BSP avg num of states: 73.3162
+[17:57:38.016] : begin sampling branches
+[17:57:38.033] : begin TSP
+[17:57:38.135] : begin sampling points
+[17:57:38.180] : begin adding
+[17:57:38.195] : begin sampling recombination
+[17:57:38.197] : finish
+9281
+Number of incompatibilities: 9
+Number of flippings: 30
+Iteration: 32
+[17:57:38.354] : begin BSP
+BSP avg num of states: 78.0594
+[17:57:39.040] : begin sampling branches
+[17:57:39.059] : begin TSP
+[17:57:39.175] : begin sampling points
+[17:57:39.215] : begin adding
+[17:57:39.235] : begin sampling recombination
+[17:57:39.237] : finish
+9418
+Number of incompatibilities: 9
+Number of flippings: 30
+Iteration: 33
+[17:57:39.405] : begin BSP
+BSP avg num of states: 76.1556
+[17:57:40.071] : begin sampling branches
+[17:57:40.089] : begin TSP
+[17:57:40.193] : begin sampling points
+[17:57:40.234] : begin adding
+[17:57:40.250] : begin sampling recombination
+[17:57:40.252] : finish
+9502
+Number of incompatibilities: 9
+Number of flippings: 30
+Iteration: 34
+[17:57:40.409] : begin BSP
+BSP avg num of states: 80.062
+[17:57:41.097] : begin sampling branches
+[17:57:41.114] : begin TSP
+[17:57:41.238] : begin sampling points
+[17:57:41.282] : begin adding
+[17:57:41.299] : begin sampling recombination
+[17:57:41.301] : finish
+9594
+Number of incompatibilities: 9
+Number of flippings: 30
+Iteration: 35
+[17:57:41.471] : begin BSP
+BSP avg num of states: 80.5215
+[17:57:42.191] : begin sampling branches
+[17:57:42.208] : begin TSP
+[17:57:42.321] : begin sampling points
+[17:57:42.361] : begin adding
+[17:57:42.377] : begin sampling recombination
+[17:57:42.379] : finish
+9674
+Number of incompatibilities: 9
+Number of flippings: 30
+Iteration: 36
+[17:57:42.549] : begin BSP
+BSP avg num of states: 85.8561
+[17:57:43.284] : begin sampling branches
+[17:57:43.301] : begin TSP
+[17:57:43.418] : begin sampling points
+[17:57:43.455] : begin adding
+[17:57:43.476] : begin sampling recombination
+[17:57:43.478] : finish
+9786
+Number of incompatibilities: 9
+Number of flippings: 30
+Iteration: 37
+[17:57:43.659] : begin BSP
+BSP avg num of states: 86.5552
+[17:57:44.398] : begin sampling branches
+[17:57:44.419] : begin TSP
+[17:57:44.538] : begin sampling points
+[17:57:44.582] : begin adding
+[17:57:44.603] : begin sampling recombination
+[17:57:44.605] : finish
+9926
+Number of incompatibilities: 9
+Number of flippings: 30
+Iteration: 38
+[17:57:44.792] : begin BSP
+BSP avg num of states: 90.6053
+[17:57:45.601] : begin sampling branches
+[17:57:45.620] : begin TSP
+[17:57:45.748] : begin sampling points
+[17:57:45.792] : begin adding
+[17:57:45.817] : begin sampling recombination
+[17:57:45.819] : finish
+10047
+Number of incompatibilities: 9
+Number of flippings: 30
+Iteration: 39
+[17:57:46.010] : begin BSP
+BSP avg num of states: 90.8058
+[17:57:46.804] : begin sampling branches
+[17:57:46.823] : begin TSP
+[17:57:46.940] : begin sampling points
+[17:57:46.986] : begin adding
+[17:57:47.004] : begin sampling recombination
+[17:57:47.006] : finish
+10135
+Number of incompatibilities: 9
+Number of flippings: 30
+orignal ARG length: 762957
+rescaled ARG length: 906621
+[17:57:47.890] Iteration: 0
+Random seed: 1614690843
+Number of incompatibilities: 9
+Start: 42168 , End: 43586
+Number of trees: 9955
+Number of flippings: 30
+[17:57:54.412] Iteration: 1
+Random seed: 1980530491
+Number of incompatibilities: 9
+Start: 22683 , End: 100000
+Number of trees: 9770
+Number of flippings: 31
+[17:58:01.807] Iteration: 2
+Random seed: 1716804968
+Number of incompatibilities: 8
+Start: 27610 , End: 29569
+Number of trees: 9661
+Number of flippings: 30
+[17:58:08.480] Iteration: 3
+Random seed: 2107121245
+Number of incompatibilities: 7
+Start: 0 , End: 100000
+Number of trees: 9690
+Number of flippings: 27
+[17:58:16.179] Iteration: 4
+Random seed: -249220644
+Number of incompatibilities: 8
+Start: 0 , End: 100000
+Number of trees: 9680
+Number of flippings: 26
+[17:58:23.668] Iteration: 5
+Random seed: -1820390631
+Number of incompatibilities: 8
+Start: 49175 , End: 49540
+Number of trees: 9668
+Number of flippings: 25
+[17:58:30.736] Iteration: 6
+Random seed: -1682005731
+Number of incompatibilities: 8
+Start: 17350 , End: 24381
+Number of trees: 9763
+Number of flippings: 25
+[17:58:37.845] Iteration: 7
+Random seed: 794815352
+Number of incompatibilities: 8
+Start: 0 , End: 100000
+Number of trees: 9686
+Number of flippings: 23
+[17:58:45.656] Iteration: 8
+Random seed: 695213608
+Number of incompatibilities: 8
+Start: 32518 , End: 79811
+Number of trees: 9652
+Number of flippings: 22
+[17:58:52.617] Iteration: 9
+Random seed: -909039914
+Number of incompatibilities: 8
+Start: 79022 , End: 80042
+Number of trees: 9674
+Number of flippings: 21
+[17:58:59.462] Iteration: 10
+Random seed: 813832761
+Number of incompatibilities: 9
+Start: 0 , End: 100000
+Number of trees: 9624
+Number of flippings: 20
+[17:59:07.350] Iteration: 11
+Random seed: -1467035458
+Number of incompatibilities: 8
+Start: 1455 , End: 1596
+Number of trees: 9620
+Number of flippings: 20
+[17:59:14.029] Iteration: 12
+Random seed: -507148228
+Number of incompatibilities: 7
+Start: 0 , End: 100000
+Number of trees: 9623
+Number of flippings: 15
+[17:59:21.204] Iteration: 13
+Random seed: 1293364778
+Number of incompatibilities: 9
+Start: 76546 , End: 80932
+Number of trees: 9605
+Number of flippings: 13
+[17:59:28.114] Iteration: 14
+Random seed: 493822894
+Number of incompatibilities: 9
+Start: 69036 , End: 100000
+Number of trees: 9731
+Number of flippings: 14
+[17:59:35.179] Iteration: 15
+Random seed: 254444683
+Number of incompatibilities: 10
+Start: 67652 , End: 69315
+Number of trees: 9717
+Number of flippings: 14
+[17:59:42.141] Iteration: 16
+Random seed: 2095427529
+Number of incompatibilities: 9
+Start: 5844 , End: 100000
+Number of trees: 9649
+Number of flippings: 15
+[17:59:49.500] Iteration: 17
+Random seed: -2101208416
+Number of incompatibilities: 8
+Start: 61800 , End: 85294
+Number of trees: 9613
+Number of flippings: 15
+[17:59:56.630] Iteration: 18
+Random seed: 142949199
+Number of incompatibilities: 8
+Start: 90382 , End: 91529
+Number of trees: 9581
+Number of flippings: 16
+[18:00:03.925] Iteration: 19
+Random seed: -1631216539
+Number of incompatibilities: 6
+Start: 61589 , End: 64876
+Number of trees: 9585
+Number of flippings: 15
+[18:00:10.960] Iteration: 20
+Random seed: -1304455674
+Number of incompatibilities: 7
+Start: 55198 , End: 56572
+Number of trees: 9498
+Number of flippings: 16
+[18:00:17.845] Iteration: 21
+Random seed: -1933442393
+Number of incompatibilities: 8
+Start: 0 , End: 100000
+Number of trees: 9600
+Number of flippings: 14
+[18:00:25.432] Iteration: 22
+Random seed: 1158840896
+Number of incompatibilities: 6
+Start: 17245 , End: 18072
+Number of trees: 9659
+Number of flippings: 15
+[18:00:32.214] Iteration: 23
+Random seed: -1204987528
+Number of incompatibilities: 5
+Start: 19190 , End: 22197
+Number of trees: 9649
+Number of flippings: 16
+[18:00:39.386] Iteration: 24
+Random seed: 436312437
+Number of incompatibilities: 4
+Start: 48460 , End: 55222
+Number of trees: 9666
+Number of flippings: 18
+[18:00:46.647] Iteration: 25
+Random seed: -2128643473
+Number of incompatibilities: 4
+Start: 0 , End: 100000
+Number of trees: 9488
+Number of flippings: 17
+[18:00:54.491] Iteration: 26
+Random seed: 1344613128
+Number of incompatibilities: 3
+Start: 0 , End: 100000
+Number of trees: 9451
+Number of flippings: 16
+[18:01:02.695] Iteration: 27
+Random seed: -1470505716
+Number of incompatibilities: 3
+Start: 0 , End: 94081
+Number of trees: 9438
+Number of flippings: 14
+[18:01:09.578] Iteration: 28
+Random seed: -981970986
+Number of incompatibilities: 3
+Start: 0 , End: 70226
+Number of trees: 9484
+Number of flippings: 15
+[18:01:16.510] Iteration: 29
+Random seed: -181621052
+Number of incompatibilities: 4
+Start: 11705 , End: 65175
+Number of trees: 9457
+Number of flippings: 16
+[18:01:23.588] Iteration: 30
+Random seed: -391922037
+Number of incompatibilities: 5
+Start: 3718 , End: 100000
+Number of trees: 9437
+Number of flippings: 16
+[18:01:31.210] Iteration: 31
+Random seed: 530400050
+Number of incompatibilities: 5
+Start: 0 , End: 100000
+Number of trees: 9353
+Number of flippings: 14
+[18:01:38.947] Iteration: 32
+Random seed: -2018574170
+Number of incompatibilities: 7
+Start: 33418 , End: 48929
+Number of trees: 9356
+Number of flippings: 12
+[18:01:45.753] Iteration: 33
+Random seed: 1482045879
+Number of incompatibilities: 6
+Start: 14350 , End: 14888
+Number of trees: 9364
+Number of flippings: 12
+[18:01:53.087] Iteration: 34
+Random seed: 1651954372
+Number of incompatibilities: 6
+Start: 54227 , End: 100000
+Number of trees: 9318
+Number of flippings: 15
+[18:02:00.292] Iteration: 35
+Random seed: 1757226318
+Number of incompatibilities: 5
+Start: 6239 , End: 6657
+Number of trees: 9420
+Number of flippings: 12
+[18:02:07.248] Iteration: 36
+Random seed: 933618597
+Number of incompatibilities: 5
+Start: 9639 , End: 11276
+Number of trees: 9355
+Number of flippings: 12
+[18:02:14.282] Iteration: 37
+Random seed: 820308071
+Number of incompatibilities: 4
+Start: 39638 , End: 47585
+Number of trees: 9415
+Number of flippings: 13
+[18:02:21.001] Iteration: 38
+Random seed: 1834809912
+Number of incompatibilities: 3
+Start: 62297 , End: 64941
+Number of trees: 9405
+Number of flippings: 13
+[18:02:27.802] Iteration: 39
+Random seed: -1773543394
+Number of incompatibilities: 3
+Start: 0 , End: 52806
+Number of trees: 9458
+Number of flippings: 11
+[18:02:35.393] Iteration: 40
+Random seed: 1654249807
+Number of incompatibilities: 3
+Start: 44366 , End: 59197
+Number of trees: 9402
+Number of flippings: 11
+[18:02:42.502] Iteration: 41
+Random seed: 1771853001
+Number of incompatibilities: 3
+Start: 22671 , End: 23801
+Number of trees: 9527
+Number of flippings: 10
+[18:02:49.255] Iteration: 42
+Random seed: 1486067875
+Number of incompatibilities: 3
+Start: 0 , End: 100000
+Number of trees: 9444
+Number of flippings: 10
+[18:02:57.217] Iteration: 43
+Random seed: -1074030286
+Number of incompatibilities: 3
+Start: 59609 , End: 60303
+Number of trees: 9392
+Number of flippings: 10
+[18:03:03.790] Iteration: 44
+Random seed: -696402812
+Number of incompatibilities: 3
+Start: 17364 , End: 19385
+Number of trees: 9453
+Number of flippings: 10
+[18:03:10.770] Iteration: 45
+Random seed: 1093838200
+Number of incompatibilities: 3
+Start: 31556 , End: 100000
+Number of trees: 9443
+Number of flippings: 9
+[18:03:18.514] Iteration: 46
+Random seed: -619154883
+Number of incompatibilities: 3
+Start: 0 , End: 100000
+Number of trees: 9385
+Number of flippings: 9
+[18:03:25.928] Iteration: 47
+Random seed: 602151294
+Number of incompatibilities: 4
+Start: 0 , End: 62405
+Number of trees: 9381
+Number of flippings: 9
+[18:03:33.483] Iteration: 48
+Random seed: 1915055923
+Number of incompatibilities: 4
+Start: 0 , End: 84031
+Number of trees: 9346
+Number of flippings: 10
+[18:03:40.824] Iteration: 49
+Random seed: -1640302203
+Number of incompatibilities: 4
+Start: 18529 , End: 28752
+Number of trees: 9409
+Number of flippings: 13
+[18:03:47.537] Iteration: 50
+Random seed: 384557061
+Number of incompatibilities: 4
+Start: 2668 , End: 3380
+Number of trees: 9329
+Number of flippings: 12
+[18:03:54.523] Iteration: 51
+Random seed: -317913712
+Number of incompatibilities: 4
+Start: 33334 , End: 36288
+Number of trees: 9367
+Number of flippings: 12
+[18:04:01.682] Iteration: 52
+Random seed: 918851877
+Number of incompatibilities: 6
+Start: 50613 , End: 53632
+Number of trees: 9348
+Number of flippings: 11
+[18:04:08.447] Iteration: 53
+Random seed: -850350077
+Number of incompatibilities: 5
+Start: 3147 , End: 17451
+Number of trees: 9354
+Number of flippings: 9
+[18:04:15.348] Iteration: 54
+Random seed: 1952532861
+Number of incompatibilities: 5
+Start: 36980 , End: 39489
+Number of trees: 9350
+Number of flippings: 8
+[18:04:22.158] Iteration: 55
+Random seed: -829650565
+Number of incompatibilities: 4
+Start: 78547 , End: 97389
+Number of trees: 9421
+Number of flippings: 7
+[18:04:28.937] Iteration: 56
+Random seed: 746987952
+Number of incompatibilities: 3
+Start: 64851 , End: 69741
+Number of trees: 9382
+Number of flippings: 9
+[18:04:35.469] Iteration: 57
+Random seed: -336195722
+Number of incompatibilities: 4
+Start: 33758 , End: 38601
+Number of trees: 9333
+Number of flippings: 12
+[18:04:42.132] Iteration: 58
+Random seed: -239284109
+Number of incompatibilities: 4
+Start: 0 , End: 100000
+Number of trees: 9290
+Number of flippings: 13
+[18:04:50.816] Iteration: 59
+Random seed: 1875784460
+Number of incompatibilities: 3
+Start: 90049 , End: 100000
+Number of trees: 9293
+Number of flippings: 12
+[18:04:57.036] Iteration: 60
+Random seed: -1407130502
+Number of incompatibilities: 2
+Start: 14374 , End: 18619
+Number of trees: 9292
+Number of flippings: 12
+[18:05:03.037] Iteration: 61
+Random seed: 242697176
+Number of incompatibilities: 2
+Start: 0 , End: 100000
+Number of trees: 9337
+Number of flippings: 13
+[18:05:10.349] Iteration: 62
+Random seed: 394229988
+Number of incompatibilities: 3
+Start: 48576 , End: 100000
+Number of trees: 9379
+Number of flippings: 16
+[18:05:16.767] Iteration: 63
+Random seed: 399939232
+Number of incompatibilities: 4
+Start: 4337 , End: 6185
+Number of trees: 9430
+Number of flippings: 16
+[18:05:22.913] Iteration: 64
+Random seed: 659398313
+Number of incompatibilities: 4
+Start: 0 , End: 100000
+Number of trees: 9582
+Number of flippings: 15
+[18:05:29.307] Iteration: 65
+Random seed: -1771927549
+Number of incompatibilities: 4
+Start: 0 , End: 100000
+Number of trees: 9623
+Number of flippings: 15
+[18:05:36.475] Iteration: 66
+Random seed: 683580089
+Number of incompatibilities: 4
+Start: 93752 , End: 97065
+Number of trees: 9605
+Number of flippings: 14
+[18:05:42.705] Iteration: 67
+Random seed: 358789986
+Number of incompatibilities: 4
+Start: 23133 , End: 23222
+Number of trees: 9559
+Number of flippings: 15
+[18:05:49.135] Iteration: 68
+Random seed: -1051125709
+Number of incompatibilities: 4
+Start: 54442 , End: 55004
+Number of trees: 9498
+Number of flippings: 14
+[18:05:55.233] Iteration: 69
+Random seed: -1020421343
+Number of incompatibilities: 4
+Start: 20196 , End: 33406
+Number of trees: 9469
+Number of flippings: 14
+[18:06:01.137] Iteration: 70
+Random seed: -331303042
+Number of incompatibilities: 4
+Start: 0 , End: 100000
+Number of trees: 9414
+Number of flippings: 16
+[18:06:07.832] Iteration: 71
+Random seed: -1667334451
+Number of incompatibilities: 3
+Start: 0 , End: 100000
+Number of trees: 9419
+Number of flippings: 15
+[18:06:14.710] Iteration: 72
+Random seed: 735467642
+Number of incompatibilities: 3
+Start: 0 , End: 100000
+Number of trees: 9414
+Number of flippings: 14
+[18:06:22.269] Iteration: 73
+Random seed: -1363074466
+Number of incompatibilities: 3
+Start: 45437 , End: 94224
+Number of trees: 9368
+Number of flippings: 16
+[18:06:28.927] Iteration: 74
+Random seed: -1464501209
+Number of incompatibilities: 3
+Start: 48951 , End: 49227
+Number of trees: 9306
+Number of flippings: 14
+[18:06:35.101] Iteration: 75
+Random seed: 1538687204
+Number of incompatibilities: 3
+Start: 27179 , End: 28095
+Number of trees: 9386
+Number of flippings: 14
+[18:06:41.482] Iteration: 76
+Random seed: -1904927955
+Number of incompatibilities: 4
+Start: 3691 , End: 100000
+Number of trees: 9428
+Number of flippings: 12
+[18:06:47.394] Iteration: 77
+Random seed: -1957430588
+Number of incompatibilities: 4
+Start: 84758 , End: 92019
+Number of trees: 9447
+Number of flippings: 12
+[18:06:53.890] Iteration: 78
+Random seed: 147917796
+Number of incompatibilities: 4
+Start: 0 , End: 100000
+Number of trees: 9389
+Number of flippings: 11
+[18:07:00.598] Iteration: 79
+Random seed: -778024769
+Number of incompatibilities: 4
+Start: 3180 , End: 3739
+Number of trees: 9357
+Number of flippings: 11
+[18:07:06.765] Iteration: 80
+Random seed: 631872853
+Number of incompatibilities: 3
+Start: 16710 , End: 17124
+Number of trees: 9417
+Number of flippings: 12
+[18:07:13.074] Iteration: 81
+Random seed: 523671636
+Number of incompatibilities: 5
+Start: 14930 , End: 100000
+Number of trees: 9405
+Number of flippings: 13
+[18:07:20.061] Iteration: 82
+Random seed: 587091228
+Number of incompatibilities: 6
+Start: 56601 , End: 73804
+Number of trees: 9384
+Number of flippings: 14
+[18:07:26.638] Iteration: 83
+Random seed: 1003028058
+Number of incompatibilities: 4
+Start: 0 , End: 100000
+Number of trees: 9332
+Number of flippings: 13
+[18:07:33.125] Iteration: 84
+Random seed: -616870244
+Number of incompatibilities: 4
+Start: 0 , End: 100000
+Number of trees: 9235
+Number of flippings: 13
+[18:07:40.479] Iteration: 85
+Random seed: 1753531371
+Number of incompatibilities: 4
+Start: 2317 , End: 4242
+Number of trees: 9289
+Number of flippings: 14
+[18:07:46.905] Iteration: 86
+Random seed: 142040185
+Number of incompatibilities: 6
+Start: 62127 , End: 64686
+Number of trees: 9319
+Number of flippings: 13
+[18:07:52.954] Iteration: 87
+Random seed: 1154686843
+Number of incompatibilities: 6
+Start: 0 , End: 100000
+Number of trees: 9258
+Number of flippings: 11
+[18:08:00.441] Iteration: 88
+Random seed: 775211617
+Number of incompatibilities: 4
+Start: 0 , End: 100000
+Number of trees: 9239
+Number of flippings: 11
+[18:08:07.655] Iteration: 89
+Random seed: -1203057352
+Number of incompatibilities: 4
+Start: 32669 , End: 34038
+Number of trees: 9222
+Number of flippings: 11
+[18:08:13.911] Iteration: 90
+Random seed: -1583244598
+Number of incompatibilities: 4
+Start: 0 , End: 100000
+Number of trees: 9310
+Number of flippings: 11
+[18:08:20.982] Iteration: 91
+Random seed: 1462724006
+Number of incompatibilities: 4
+Start: 48213 , End: 50619
+Number of trees: 9272
+Number of flippings: 11
+[18:08:27.253] Iteration: 92
+Random seed: 443164307
+Number of incompatibilities: 4
+Start: 33341 , End: 33749
+Number of trees: 9309
+Number of flippings: 11
+[18:08:33.343] Iteration: 93
+Random seed: -652719266
+Number of incompatibilities: 4
+Start: 0 , End: 41874
+Number of trees: 9206
+Number of flippings: 11
+[18:08:39.453] Iteration: 94
+Random seed: -1566072988
+Number of incompatibilities: 3
+Start: 0 , End: 100000
+Number of trees: 9197
+Number of flippings: 10
+[18:08:46.794] Iteration: 95
+Random seed: 631688370
+Number of incompatibilities: 3
+Start: 15159 , End: 48132
+Number of trees: 9167
+Number of flippings: 11
+[18:08:53.341] Iteration: 96
+Random seed: -1302866077
+Number of incompatibilities: 3
+Start: 0 , End: 100000
+Number of trees: 9181
+Number of flippings: 12
+[18:09:00.815] Iteration: 97
+Random seed: -1125810700
+Number of incompatibilities: 3
+Start: 0 , End: 100000
+Number of trees: 9180
+Number of flippings: 13
+[18:09:07.450] Iteration: 98
+Random seed: 610411044
+Number of incompatibilities: 4
+Start: 0 , End: 100000
+Number of trees: 9186
+Number of flippings: 14
+[18:09:14.054] Iteration: 99
+Random seed: -1067885625
+Number of incompatibilities: 4
+Start: 12723 , End: 16925
+Number of trees: 9208
+Number of flippings: 12

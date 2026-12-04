@@ -1,0 +1,9 @@
+{
+  "source": "results/context-v4/budget.json",
+  "record": {
+    "running": false,
+    "elapsed_seconds": 3840.6368015008047,
+    "limit_seconds": 21600,
+    "ended_at": 1796224754.205513
+  }
+}

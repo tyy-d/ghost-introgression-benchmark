@@ -1,0 +1,94 @@
+{
+  "status": "frozen",
+  "source_role": "validation",
+  "operating_points": {
+    "short": {
+      "archie": {
+        "threshold": null,
+        "status": "no qualifying operating point",
+        "target_fdr": 0.05
+      },
+      "trace_true_arg": {
+        "threshold": null,
+        "status": "no qualifying operating point",
+        "target_fdr": 0.05
+      }
+    },
+    "long": {
+      "archie": {
+        "threshold": null,
+        "status": "no qualifying operating point",
+        "target_fdr": 0.05
+      },
+      "trace_true_arg": {
+        "threshold": 0.9999906315090511,
+        "status": "qualified",
+        "target_fdr": 0.05,
+        "validation_recall": 0.8391220924190618,
+        "validation_fdr": 0.04807664659639195,
+        "validation_called_bases": 347778.0
+      }
+    }
+  },
+  "thresholds": {
+    "short": {
+      "archie": null,
+      "trace_true_arg": null
+    },
+    "long": {
+      "archie": null,
+      "trace_true_arg": 0.9999906315090511
+    }
+  },
+  "validation_runs": [
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/full-local-v5/pairs/validation/intermediate/0/short",
+      "fingerprint": "7fbbe21ed320da07f782a74b02644b2ab50aa07a3ff3eaa666c163470046ac36"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/full-local-v5/pairs/validation/intermediate/1/short",
+      "fingerprint": "cab70d5964ce0d981559ac7883b1dce5f3647a2463cbeb29f262e39947f4353c"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/full-local-v5/pairs/validation/intermediate/2/short",
+      "fingerprint": "5a21220e0f1c6b23541e8ef340097c7b65e42949dbe4a126e2b8a65a4118b66e"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/full-local-v5/pairs/validation/intermediate/3/short",
+      "fingerprint": "b04778bd1e4b49d2043501101a0db955910e13ae0cc01485e876fc7a85bf6162"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/full-local-v5/pairs/validation/intermediate/4/short",
+      "fingerprint": "6d46db65c35394b39eeab7001e2ee385688d52a5699383706236d66409fb4b9c"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/full-local-v5/pairs/validation/intermediate/5/short",
+      "fingerprint": "c0bcd95b97203eeb33d351d3960ee6918278c8a4c955a62c4ca3e48bc474065b"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/full-local-v5/pairs/validation/intermediate/0/long",
+      "fingerprint": "626008a35ced5c44e716a7c93f905ac6a2a69a5d4d4aaae47ce0b4eedcedf451"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/full-local-v5/pairs/validation/intermediate/1/long",
+      "fingerprint": "1600ecb59d2d069f3cde1826bcc54e49d62f393908266f6dc4920f055edfd2be"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/full-local-v5/pairs/validation/intermediate/2/long",
+      "fingerprint": "5ab702b0cfd9a5712d47a4b153f062d082260cdda5f7cbf51f5d16123b69f312"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/full-local-v5/pairs/validation/intermediate/3/long",
+      "fingerprint": "99fc2287cddd4fb51234465720eebbb0221f983138c9b9e18ad2c995c4136184"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/full-local-v5/pairs/validation/intermediate/4/long",
+      "fingerprint": "798de63ea5c59a8a324e9f9ac5929d4311b8094e43a0486c4df02eddd6908cc2"
+    },
+    {
+      "path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/full-local-v5/pairs/validation/intermediate/5/long",
+      "fingerprint": "f7f98a86473b0f834f9d1e770e2caf20111defd1e3fc90eaae710109fc01614a"
+    }
+  ],
+  "protocol_sha256": "0c5c02ea512b6c2f1b93769d44c419229a34e4ae829b1c30a7660517fd57d720"
+}

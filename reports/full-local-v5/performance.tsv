@@ -1,0 +1,193 @@
+scenario	method	metric	estimate	ci_low	ci_high	bootstrap_defined_draws	bootstrap_draws	replicates	qualification	interpretation	callable_bases	called_bases	true_bases	comparison_panel	context_label	numeric_backend
+double_size	archie	recall	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	0.0	990293.0	oracle-genealogy	long	float64-audited
+double_size	archie	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	0.0	990293.0	oracle-genealogy	long	float64-audited
+double_size	archie	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	0.0	990293.0	oracle-genealogy	long	float64-audited
+double_size	archie	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	0.0	990293.0	oracle-genealogy	long	float64-audited
+double_size	archie	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	0.0	990293.0	oracle-genealogy	long	float64-audited
+double_size	archie	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	0.0	990293.0	oracle-genealogy	long	float64-audited
+double_size	trace_true_arg	recall	0.6745882279285019	0.5474207244651752	0.8672316823242813	2000	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	674876.0	990293.0	oracle-genealogy	long	float64-audited
+double_size	trace_true_arg	precision	0.98987073180851	0.9839990776450591	0.9941657275280156	2000	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	674876.0	990293.0	oracle-genealogy	long	float64-audited
+double_size	trace_true_arg	fdr	0.010129268191489993	0.00583427247198443	0.01600092235494082	2000	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	674876.0	990293.0	oracle-genealogy	long	float64-audited
+double_size	trace_true_arg	false_called_fraction	0.00034230318568295395	0.00020970536858342618	0.00047941546918719616	2000	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	674876.0	990293.0	oracle-genealogy	long	float64-audited
+double_size	trace_true_arg	false_called_kb_per_mb	0.3423031856829539	0.20970536858342617	0.47941546918719613	2000	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	674876.0	990293.0	oracle-genealogy	long	float64-audited
+double_size	trace_true_arg	call_rate	0.033793476410323174	0.024943601849597746	0.04309358770522845	2000	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	674876.0	990293.0	oracle-genealogy	long	float64-audited
+intermediate	archie	recall	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	0.0	519436.0	oracle-genealogy	long	float64-audited
+intermediate	archie	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	0.0	519436.0	oracle-genealogy	long	float64-audited
+intermediate	archie	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	0.0	519436.0	oracle-genealogy	long	float64-audited
+intermediate	archie	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	0.0	519436.0	oracle-genealogy	long	float64-audited
+intermediate	archie	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	0.0	519436.0	oracle-genealogy	long	float64-audited
+intermediate	archie	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	0.0	519436.0	oracle-genealogy	long	float64-audited
+intermediate	trace_true_arg	recall	0.8996565505663835	0.8399057610028104	0.972789489087857	2000	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	495657.0	519436.0	oracle-genealogy	long	float64-audited
+intermediate	trace_true_arg	precision	0.9428173111647773	0.8892733757440409	0.962385662061369	2000	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	495657.0	519436.0	oracle-genealogy	long	float64-audited
+intermediate	trace_true_arg	fdr	0.05718268883522275	0.03761433793863095	0.11072662425595908	2000	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	495657.0	519436.0	oracle-genealogy	long	float64-audited
+intermediate	trace_true_arg	false_called_fraction	0.0014177908414603401	0.0009893414684706745	0.001861315005459309	2000	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	495657.0	519436.0	oracle-genealogy	long	float64-audited
+intermediate	trace_true_arg	false_called_kb_per_mb	1.4177908414603402	0.9893414684706746	1.8613150054593093	2000	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	495657.0	519436.0	oracle-genealogy	long	float64-audited
+intermediate	trace_true_arg	call_rate	0.024794056913725004	0.012294242154893732	0.03709769477921451	2000	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	495657.0	519436.0	oracle-genealogy	long	float64-audited
+null	archie	recall				0	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	0.0	0.0	oracle-genealogy	long	float64-audited
+null	archie	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	0.0	0.0	oracle-genealogy	long	float64-audited
+null	archie	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	0.0	0.0	oracle-genealogy	long	float64-audited
+null	archie	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	0.0	0.0	oracle-genealogy	long	float64-audited
+null	archie	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	0.0	0.0	oracle-genealogy	long	float64-audited
+null	archie	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	0.0	0.0	oracle-genealogy	long	float64-audited
+null	trace_true_arg	recall				0	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	13996.0	0.0	oracle-genealogy	long	float64-audited
+null	trace_true_arg	precision	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	13996.0	0.0	oracle-genealogy	long	float64-audited
+null	trace_true_arg	fdr	1.0	1.0	1.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	13996.0	0.0	oracle-genealogy	long	float64-audited
+null	trace_true_arg	false_called_fraction	0.0006999847959861403	0.00030007553651531456	0.0011000404656850713	2000	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	13996.0	0.0	oracle-genealogy	long	float64-audited
+null	trace_true_arg	false_called_kb_per_mb	0.6999847959861404	0.30007553651531454	1.1000404656850715	2000	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	13996.0	0.0	oracle-genealogy	long	float64-audited
+null	trace_true_arg	call_rate	0.0006999847959861403	0.00030007553651531456	0.0011000404656850713	2000	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	13996.0	0.0	oracle-genealogy	long	float64-audited
+older	archie	recall	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	0.0	988471.0	oracle-genealogy	long	float64-audited
+older	archie	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	0.0	988471.0	oracle-genealogy	long	float64-audited
+older	archie	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	0.0	988471.0	oracle-genealogy	long	float64-audited
+older	archie	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	0.0	988471.0	oracle-genealogy	long	float64-audited
+older	archie	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	0.0	988471.0	oracle-genealogy	long	float64-audited
+older	archie	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	0.0	988471.0	oracle-genealogy	long	float64-audited
+older	trace_true_arg	recall	0.8260990964833567	0.7358160121976742	0.9098570101261395	2000	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	874421.0	988471.0	oracle-genealogy	long	float64-audited
+older	trace_true_arg	precision	0.9338465110055683	0.9082148686281383	0.9577675387553214	2000	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	874421.0	988471.0	oracle-genealogy	long	float64-audited
+older	trace_true_arg	fdr	0.06615348899443174	0.04223246124467857	0.09178513137186176	2000	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	874421.0	988471.0	oracle-genealogy	long	float64-audited
+older	trace_true_arg	false_called_fraction	0.0028937584542609476	0.0020649023848745554	0.0037780713206487346	2000	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	874421.0	988471.0	oracle-genealogy	long	float64-audited
+older	trace_true_arg	false_called_kb_per_mb	2.8937584542609476	2.0649023848745554	3.778071320648735	2000	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	874421.0	988471.0	oracle-genealogy	long	float64-audited
+older	trace_true_arg	call_rate	0.0437430965206464	0.036594751867653895	0.051245555457549385	2000	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	874421.0	988471.0	oracle-genealogy	long	float64-audited
+rare	archie	recall	0.0	0.0	0.0	1998	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	0.0	167375.0	oracle-genealogy	long	float64-audited
+rare	archie	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	0.0	167375.0	oracle-genealogy	long	float64-audited
+rare	archie	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	0.0	167375.0	oracle-genealogy	long	float64-audited
+rare	archie	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	0.0	167375.0	oracle-genealogy	long	float64-audited
+rare	archie	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	0.0	167375.0	oracle-genealogy	long	float64-audited
+rare	archie	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	0.0	167375.0	oracle-genealogy	long	float64-audited
+rare	trace_true_arg	recall	0.8454070201643017	0.6191455734382163	1.0	1998	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	151905.0	167375.0	oracle-genealogy	long	float64-audited
+rare	trace_true_arg	precision	0.9315032421579277	0.7928472741351692	0.9678905340501878	2000	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	151905.0	167375.0	oracle-genealogy	long	float64-audited
+rare	trace_true_arg	fdr	0.06849675784207235	0.03210946594981212	0.20715272586483055	2000	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	151905.0	167375.0	oracle-genealogy	long	float64-audited
+rare	trace_true_arg	false_called_fraction	0.0005204082040940446	0.0002641673654017974	0.0007664954067490182	2000	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	151905.0	167375.0	oracle-genealogy	long	float64-audited
+rare	trace_true_arg	false_called_kb_per_mb	0.5204082040940445	0.2641673654017974	0.7664954067490182	2000	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	151905.0	167375.0	oracle-genealogy	long	float64-audited
+rare	trace_true_arg	call_rate	0.007597559658136074	0.002696354216979703	0.013845979131986057	2000	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	151905.0	167375.0	oracle-genealogy	long	float64-audited
+recent	archie	recall	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	0.0	1023977.0	oracle-genealogy	long	float64-audited
+recent	archie	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	0.0	1023977.0	oracle-genealogy	long	float64-audited
+recent	archie	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	0.0	1023977.0	oracle-genealogy	long	float64-audited
+recent	archie	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	0.0	1023977.0	oracle-genealogy	long	float64-audited
+recent	archie	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	0.0	1023977.0	oracle-genealogy	long	float64-audited
+recent	archie	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	0.0	1023977.0	oracle-genealogy	long	float64-audited
+recent	trace_true_arg	recall	0.22048053813708707	0.11995938609276248	0.3483816379591785	2000	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	240834.0	1023977.0	oracle-genealogy	long	float64-audited
+recent	trace_true_arg	precision	0.9374382354650921	0.8390345417653159	0.9674397184791891	2000	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	240834.0	1023977.0	oracle-genealogy	long	float64-audited
+recent	trace_true_arg	fdr	0.06256176453490786	0.032560281520810905	0.16096545823468386	2000	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	240834.0	1023977.0	oracle-genealogy	long	float64-audited
+recent	trace_true_arg	false_called_fraction	0.0007537034869353727	0.00044998223155423464	0.0011110955756530431	2000	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	240834.0	1023977.0	oracle-genealogy	long	float64-audited
+recent	trace_true_arg	false_called_kb_per_mb	0.7537034869353727	0.44998223155423467	1.1110955756530432	2000	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	240834.0	1023977.0	oracle-genealogy	long	float64-audited
+recent	trace_true_arg	call_rate	0.012047350207247199	0.00494899751620326	0.020252273336176643	2000	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	240834.0	1023977.0	oracle-genealogy	long	float64-audited
+reference_admixed	archie	recall	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	0.0	1105253.0	oracle-genealogy	long	float64-audited
+reference_admixed	archie	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	0.0	1105253.0	oracle-genealogy	long	float64-audited
+reference_admixed	archie	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	0.0	1105253.0	oracle-genealogy	long	float64-audited
+reference_admixed	archie	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	0.0	1105253.0	oracle-genealogy	long	float64-audited
+reference_admixed	archie	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	0.0	1105253.0	oracle-genealogy	long	float64-audited
+reference_admixed	archie	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	0.0	1105253.0	oracle-genealogy	long	float64-audited
+reference_admixed	trace_true_arg	recall	0.49939878018878936	0.3324847050287392	0.781315562698668	2000	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	566612.0	1105253.0	oracle-genealogy	long	float64-audited
+reference_admixed	trace_true_arg	precision	0.974144564534461	0.943509037194943	0.9910006661856534	2000	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	566612.0	1105253.0	oracle-genealogy	long	float64-audited
+reference_admixed	trace_true_arg	fdr	0.025855435465539027	0.008999333814346588	0.05649096280505711	2000	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	566612.0	1105253.0	oracle-genealogy	long	float64-audited
+reference_admixed	trace_true_arg	false_called_fraction	0.0007329529649323282	0.00028001973987323907	0.0012793035245963061	2000	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	566612.0	1105253.0	oracle-genealogy	long	float64-audited
+reference_admixed	trace_true_arg	false_called_kb_per_mb	0.7329529649323282	0.2800197398732391	1.2793035245963063	2000	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	566612.0	1105253.0	oracle-genealogy	long	float64-audited
+reference_admixed	trace_true_arg	call_rate	0.028348119137627054	0.01994907055551512	0.03735217385072864	2000	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	566612.0	1105253.0	oracle-genealogy	long	float64-audited
+structure	archie	recall				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	0.0	0.0	oracle-genealogy	long	float64-audited
+structure	archie	precision				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	0.0	0.0	oracle-genealogy	long	float64-audited
+structure	archie	fdr				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	0.0	0.0	oracle-genealogy	long	float64-audited
+structure	archie	false_called_fraction				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	0.0	0.0	oracle-genealogy	long	float64-audited
+structure	archie	false_called_kb_per_mb				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	0.0	0.0	oracle-genealogy	long	float64-audited
+structure	archie	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	0.0	0.0	oracle-genealogy	long	float64-audited
+structure	trace_true_arg	recall				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	11996.0	0.0	oracle-genealogy	long	float64-audited
+structure	trace_true_arg	precision				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	11996.0	0.0	oracle-genealogy	long	float64-audited
+structure	trace_true_arg	fdr				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	11996.0	0.0	oracle-genealogy	long	float64-audited
+structure	trace_true_arg	false_called_fraction				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	11996.0	0.0	oracle-genealogy	long	float64-audited
+structure	trace_true_arg	false_called_kb_per_mb				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	11996.0	0.0	oracle-genealogy	long	float64-audited
+structure	trace_true_arg	call_rate	0.0006001372771497582	0.00025004249922040326	0.0010001401256749683	2000	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	11996.0	0.0	oracle-genealogy	long	float64-audited
+double_size	archie	recall	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	0.0	990293.0	oracle-genealogy	short	float64-audited
+double_size	archie	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	0.0	990293.0	oracle-genealogy	short	float64-audited
+double_size	archie	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	0.0	990293.0	oracle-genealogy	short	float64-audited
+double_size	archie	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	0.0	990293.0	oracle-genealogy	short	float64-audited
+double_size	archie	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	0.0	990293.0	oracle-genealogy	short	float64-audited
+double_size	archie	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	0.0	990293.0	oracle-genealogy	short	float64-audited
+double_size	trace_true_arg	recall	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	0.0	990293.0	oracle-genealogy	short	float64-audited
+double_size	trace_true_arg	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	0.0	990293.0	oracle-genealogy	short	float64-audited
+double_size	trace_true_arg	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	0.0	990293.0	oracle-genealogy	short	float64-audited
+double_size	trace_true_arg	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	0.0	990293.0	oracle-genealogy	short	float64-audited
+double_size	trace_true_arg	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	0.0	990293.0	oracle-genealogy	short	float64-audited
+double_size	trace_true_arg	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19970600.0	0.0	990293.0	oracle-genealogy	short	float64-audited
+intermediate	archie	recall	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	0.0	519436.0	oracle-genealogy	short	float64-audited
+intermediate	archie	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	0.0	519436.0	oracle-genealogy	short	float64-audited
+intermediate	archie	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	0.0	519436.0	oracle-genealogy	short	float64-audited
+intermediate	archie	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	0.0	519436.0	oracle-genealogy	short	float64-audited
+intermediate	archie	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	0.0	519436.0	oracle-genealogy	short	float64-audited
+intermediate	archie	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	0.0	519436.0	oracle-genealogy	short	float64-audited
+intermediate	trace_true_arg	recall	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	0.0	519436.0	oracle-genealogy	short	float64-audited
+intermediate	trace_true_arg	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	0.0	519436.0	oracle-genealogy	short	float64-audited
+intermediate	trace_true_arg	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	0.0	519436.0	oracle-genealogy	short	float64-audited
+intermediate	trace_true_arg	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	0.0	519436.0	oracle-genealogy	short	float64-audited
+intermediate	trace_true_arg	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	0.0	519436.0	oracle-genealogy	short	float64-audited
+intermediate	trace_true_arg	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990960.0	0.0	519436.0	oracle-genealogy	short	float64-audited
+null	archie	recall				0	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	0.0	0.0	oracle-genealogy	short	float64-audited
+null	archie	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	0.0	0.0	oracle-genealogy	short	float64-audited
+null	archie	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	0.0	0.0	oracle-genealogy	short	float64-audited
+null	archie	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	0.0	0.0	oracle-genealogy	short	float64-audited
+null	archie	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	0.0	0.0	oracle-genealogy	short	float64-audited
+null	archie	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	0.0	0.0	oracle-genealogy	short	float64-audited
+null	trace_true_arg	recall				0	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	0.0	0.0	oracle-genealogy	short	float64-audited
+null	trace_true_arg	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	0.0	0.0	oracle-genealogy	short	float64-audited
+null	trace_true_arg	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	0.0	0.0	oracle-genealogy	short	float64-audited
+null	trace_true_arg	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	0.0	0.0	oracle-genealogy	short	float64-audited
+null	trace_true_arg	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	0.0	0.0	oracle-genealogy	short	float64-audited
+null	trace_true_arg	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19994720.0	0.0	0.0	oracle-genealogy	short	float64-audited
+older	archie	recall	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	0.0	988471.0	oracle-genealogy	short	float64-audited
+older	archie	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	0.0	988471.0	oracle-genealogy	short	float64-audited
+older	archie	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	0.0	988471.0	oracle-genealogy	short	float64-audited
+older	archie	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	0.0	988471.0	oracle-genealogy	short	float64-audited
+older	archie	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	0.0	988471.0	oracle-genealogy	short	float64-audited
+older	archie	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	0.0	988471.0	oracle-genealogy	short	float64-audited
+older	trace_true_arg	recall	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	0.0	988471.0	oracle-genealogy	short	float64-audited
+older	trace_true_arg	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	0.0	988471.0	oracle-genealogy	short	float64-audited
+older	trace_true_arg	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	0.0	988471.0	oracle-genealogy	short	float64-audited
+older	trace_true_arg	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	0.0	988471.0	oracle-genealogy	short	float64-audited
+older	trace_true_arg	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	0.0	988471.0	oracle-genealogy	short	float64-audited
+older	trace_true_arg	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19989920.0	0.0	988471.0	oracle-genealogy	short	float64-audited
+rare	archie	recall	0.0	0.0	0.0	1998	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	0.0	167375.0	oracle-genealogy	short	float64-audited
+rare	archie	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	0.0	167375.0	oracle-genealogy	short	float64-audited
+rare	archie	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	0.0	167375.0	oracle-genealogy	short	float64-audited
+rare	archie	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	0.0	167375.0	oracle-genealogy	short	float64-audited
+rare	archie	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	0.0	167375.0	oracle-genealogy	short	float64-audited
+rare	archie	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	0.0	167375.0	oracle-genealogy	short	float64-audited
+rare	trace_true_arg	recall	0.0	0.0	0.0	1998	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	0.0	167375.0	oracle-genealogy	short	float64-audited
+rare	trace_true_arg	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	0.0	167375.0	oracle-genealogy	short	float64-audited
+rare	trace_true_arg	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	0.0	167375.0	oracle-genealogy	short	float64-audited
+rare	trace_true_arg	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	0.0	167375.0	oracle-genealogy	short	float64-audited
+rare	trace_true_arg	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	0.0	167375.0	oracle-genealogy	short	float64-audited
+rare	trace_true_arg	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19993920.0	0.0	167375.0	oracle-genealogy	short	float64-audited
+recent	archie	recall	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	0.0	1023977.0	oracle-genealogy	short	float64-audited
+recent	archie	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	0.0	1023977.0	oracle-genealogy	short	float64-audited
+recent	archie	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	0.0	1023977.0	oracle-genealogy	short	float64-audited
+recent	archie	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	0.0	1023977.0	oracle-genealogy	short	float64-audited
+recent	archie	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	0.0	1023977.0	oracle-genealogy	short	float64-audited
+recent	archie	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	0.0	1023977.0	oracle-genealogy	short	float64-audited
+recent	trace_true_arg	recall	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	0.0	1023977.0	oracle-genealogy	short	float64-audited
+recent	trace_true_arg	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	0.0	1023977.0	oracle-genealogy	short	float64-audited
+recent	trace_true_arg	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	0.0	1023977.0	oracle-genealogy	short	float64-audited
+recent	trace_true_arg	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	0.0	1023977.0	oracle-genealogy	short	float64-audited
+recent	trace_true_arg	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	0.0	1023977.0	oracle-genealogy	short	float64-audited
+recent	trace_true_arg	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19990620.0	0.0	1023977.0	oracle-genealogy	short	float64-audited
+reference_admixed	archie	recall	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	0.0	1105253.0	oracle-genealogy	short	float64-audited
+reference_admixed	archie	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	0.0	1105253.0	oracle-genealogy	short	float64-audited
+reference_admixed	archie	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	0.0	1105253.0	oracle-genealogy	short	float64-audited
+reference_admixed	archie	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	0.0	1105253.0	oracle-genealogy	short	float64-audited
+reference_admixed	archie	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	0.0	1105253.0	oracle-genealogy	short	float64-audited
+reference_admixed	archie	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	0.0	1105253.0	oracle-genealogy	short	float64-audited
+reference_admixed	trace_true_arg	recall	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	0.0	1105253.0	oracle-genealogy	short	float64-audited
+reference_admixed	trace_true_arg	precision				0	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	0.0	1105253.0	oracle-genealogy	short	float64-audited
+reference_admixed	trace_true_arg	fdr				0	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	0.0	1105253.0	oracle-genealogy	short	float64-audited
+reference_admixed	trace_true_arg	false_called_fraction	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	0.0	1105253.0	oracle-genealogy	short	float64-audited
+reference_admixed	trace_true_arg	false_called_kb_per_mb	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	0.0	1105253.0	oracle-genealogy	short	float64-audited
+reference_admixed	trace_true_arg	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	simulation accuracy	19987640.0	0.0	1105253.0	oracle-genealogy	short	float64-audited
+structure	archie	recall				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	0.0	0.0	oracle-genealogy	short	float64-audited
+structure	archie	precision				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	0.0	0.0	oracle-genealogy	short	float64-audited
+structure	archie	fdr				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	0.0	0.0	oracle-genealogy	short	float64-audited
+structure	archie	false_called_fraction				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	0.0	0.0	oracle-genealogy	short	float64-audited
+structure	archie	false_called_kb_per_mb				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	0.0	0.0	oracle-genealogy	short	float64-audited
+structure	archie	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	0.0	0.0	oracle-genealogy	short	float64-audited
+structure	trace_true_arg	recall				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	0.0	0.0	oracle-genealogy	short	float64-audited
+structure	trace_true_arg	precision				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	0.0	0.0	oracle-genealogy	short	float64-audited
+structure	trace_true_arg	fdr				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	0.0	0.0	oracle-genealogy	short	float64-audited
+structure	trace_true_arg	false_called_fraction				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	0.0	0.0	oracle-genealogy	short	float64-audited
+structure	trace_true_arg	false_called_kb_per_mb				0	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	0.0	0.0	oracle-genealogy	short	float64-audited
+structure	trace_true_arg	call_rate	0.0	0.0	0.0	2000	2000	10	replicate-bootstrap	alternative-history call rate	19988760.0	0.0	0.0	oracle-genealogy	short	float64-audited

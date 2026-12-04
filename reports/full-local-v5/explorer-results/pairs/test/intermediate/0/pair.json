@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "parent_region_id": "test/intermediate/0",
+  "archie_focal_predictions": "byte-equivalent values",
+  "truth_masks_samples": "identical",
+  "seconds": 40.54151291772723,
+  "context_fingerprints": {
+    "short": "a49563e970fb750b5c2fa189de3b144138c941a903c19e57876d16dce4377119",
+    "long": "fad8218eb0e550c1e94ecd77338474cb54282e1d91c5d92966decfe49741c034"
+  }
+}

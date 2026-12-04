@@ -1,5 +1,6 @@
 """Exercise the delivered full-data explorer and preserve acceptance evidence."""
 
+import argparse
 import json
 import os
 import shutil
@@ -35,20 +36,25 @@ def check_explorer(bundle):
 
 
 if __name__ == "__main__":
-    root = Path("results/context-v4")
-    destination = Path("reports/context-v4")
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--root',type=Path,default=Path('results/context-v4'))
+    parser.add_argument('--destination',type=Path,default=Path('reports/context-v4'))
+    parser.add_argument('--budget-seconds',type=int,default=21600)
+    parser.add_argument('--explorer-only',action='store_true')
+    args=parser.parse_args()
+    root,destination=args.root,args.destination
     os.environ.update(MPLCONFIGDIR=str(Path(".cache/matplotlib").resolve()),
                       PYTEST_DISABLE_PLUGIN_AUTOLOAD="1", OMP_NUM_THREADS="1",
                       OPENBLAS_NUM_THREADS="1", MKL_NUM_THREADS="1")
-    if "--explorer-only" in sys.argv:
+    if args.explorer_only:
         write_json(destination / "explorer_verification.json",
                    check_explorer(destination / "explorer-results"))
     else:
-        with Budget(root, 21600) as budget:
+        with Budget(root, args.budget_seconds) as budget:
             run_command([sys.executable, "-m", "pytest", "-p", "no:debugging", "-p", "no:capture",
                          "-q", "--junitxml", str(destination / "tests.xml")],
                         root / "final-tests.log", timeout=min(300, budget.remaining()))
-            run_command([sys.executable, __file__, "--explorer-only"],
+            run_command([sys.executable, __file__, "--explorer-only", "--destination", str(destination)],
                         root / "explorer-verification.log", timeout=min(600, budget.remaining()))
             validate_frozen_execution(root, Path("work/archie-anopheles/model.rds"))
             write_json(destination / "verification.json", {

@@ -1,0 +1,16 @@
+base: context-local.yaml
+name: full-local-v5
+budget_seconds: 43200
+validation_seed: 12000000
+seed: 13000000
+pilot_simulation_seed: 14000000
+pilot_chain_seed: 15000000
+scenarios:
+  - {name: 'null', admixture_fraction: 0.0}
+  - {name: recent, admixture_fraction: 0.05, admixture_time: 500}
+  - {name: intermediate, admixture_fraction: 0.05, admixture_time: 2000}
+  - {name: older, admixture_fraction: 0.05, admixture_time: 8000}
+  - {name: rare, admixture_fraction: 0.01, admixture_time: 2000}
+  - {name: structure, admixture_fraction: 0.0, ancestral_structure: true}
+  - {name: reference_admixed, admixture_fraction: 0.05, admixture_time: 2000, reference_admixture_fraction: 0.05}
+  - {name: double_size, admixture_fraction: 0.05, admixture_time: 2000, simulation_size_multiplier: 2.0}

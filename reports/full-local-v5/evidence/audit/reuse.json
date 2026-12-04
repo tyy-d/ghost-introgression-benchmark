@@ -1,0 +1,5 @@
+{
+  "source": "results/context-v4/audit",
+  "basis": "Same isolated numerical backend and focal-coordinate implementation; biological size multiplier does not change numerical kernels",
+  "new_numerical_audit_claimed": false
+}

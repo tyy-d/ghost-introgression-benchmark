@@ -1,0 +1,26 @@
+{
+  "command": [
+    "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.venv/bin/python",
+    "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer/convert_to_tskit",
+    "-input",
+    "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/full-local-v5/singer/pilot/100/intermediate/chain-0/singer",
+    "-output",
+    "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/full-local-v5/singer/pilot/100/intermediate/chain-0/singer",
+    "-start",
+    "100",
+    "-end",
+    "200",
+    "-step",
+    "1"
+  ],
+  "cwd": null,
+  "seconds": 5.15641662478447,
+  "returncode": 0,
+  "status": "complete",
+  "cpu_seconds_sampled": null,
+  "peak_tree_rss_bytes_sampled": null,
+  "sampling_seconds": 0.1,
+  "sampling_available": false,
+  "cleanup_error": null,
+  "resource_note": "Sampled process-tree lower bounds; very short-lived processes may be missed"
+}

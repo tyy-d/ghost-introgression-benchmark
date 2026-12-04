@@ -8,6 +8,42 @@ interactive threshold previews.
 **November 14**; final readiness targeted for **December 7**. The assignment states
 **December 8** as the submission deadline. See [course requirements](reports/course-requirements.md).
 
+## Full local campaign (December 3)
+
+The twelve-hour cumulative campaign completed **80 independent test parents**
+(ten in each of eight histories) and six fresh validation parents. It extends the
+paired-context design with rare introgression, ancestral migration, reference
+admixture, and doubled population-size epochs. Calibration is frozen before test
+execution; the independently trained ArchIE model remains fixed. Historical
+results are preserved. All 56 tests and the full-data explorer checks pass.
+
+The isolated SINGER patch passed the memory-error regression and full sanitizer
+replay. Twelve production chains completed without retries, but the 50/100/200
+sample settings failed the complete mixing screen. **Inferred accuracy remains
+unclaimed.** The reconstruction limitation is statistical after this repair,
+not a completed comparison of full pipelines.
+
+See [the full protocol](reports/full-local-plan.md) and the generated
+[full results report](reports/full-local-v5/research-report.md). The report separates
+oracle-genealogy accuracy from native reconstruction feasibility; successful
+native execution alone does not establish convergence. Twelve hours is a cap,
+not a required duration of repeated computation.
+
+```bash
+export MPLCONFIGDIR="$PWD/.cache/matplotlib"
+.venv/bin/python -m ghostbench.full_study
+.venv/bin/python scripts/continue_full.py
+.venv/bin/ghostbench view --output reports/full-local-v5/explorer-results
+```
+
+The continuation performs bounded isolated SINGER repair acceptance, chain
+screening, a fresh reproduction, exports and full-data explorer verification.
+It requires local artifacts from the earlier study for the exact native failure
+replay. Browsing the distributed results requires no raw data or native build.
+Completed native investigations are not overwritten by retrying this command.
+Source/model changes require a new calibration campaign; use the archived Git
+commit to reproduce an older campaign's exact source fingerprint.
+
 ## Paired context follow-up (December 2 update)
 
 The six-hour cumulative local follow-up completed **40 independent 1-Mb test

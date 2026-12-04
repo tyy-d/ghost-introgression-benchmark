@@ -1,0 +1,241 @@
+{
+  "status": "unresolved",
+  "inferred_performance_claimed": false,
+  "patch": "patches/singer-node-iterator.patch",
+  "patch_sha256": "b249d0f75852d37e0e7d3fede3d4f439b9cfdb873a3d5a9c780552e36a5b9c14",
+  "upstream_commit": "eb8e39b1a15be4a9a4df4fdaab61847bf73515d7",
+  "upstream_regression": "confirmed heap-use-after-free",
+  "node_regression": "passed",
+  "sanitized_sha256": "0c5737640b98fd43ce9cc29115f25e806b0b183718a365ecbd84a87751afcabe",
+  "sanitizer_replay": "passed",
+  "production_sha256": "999ddcfe5a5bb42d889e35186e4c30b0aa5db90b3b11b65abfbeb2aa173547c4",
+  "source_hashes": {
+    "RSP_smc.cpp": "c730f43a80716b50d99923109afa5c6a8fe11cae7f3873a9c1a7e4ecb33bfed7",
+    "Polar_emission.cpp": "cebd23c72b6fcd9b8d4362626bf0257f303f746a9e1c784e737455c6bb86ba2a",
+    "Coalescent_calculator.cpp": "83793fc7e0eba58748d743f8f5a4eb7c3515f6ad58fe19df3a0428169a210534",
+    "Scaler.hpp": "ed83c99fcf0d7f9fec3b54954407210685172b812c7413875661516aa9d93651",
+    "Reconstruction.hpp": "cb49e708e365fe938dc32076289f27910aacd96edbc4781f01ee71825dae5245",
+    "Normalizer.hpp": "06c587d8aaac598320fbd9b50084f1254b3818096f5eb855d691f29d014701db",
+    "approx_coalescent_calculator.cpp": "8e50984ed9572765783538a80981b5ba8e4080350c45d1634c377c4d53830490",
+    "random_utils.cpp": "8223c70fc84f91d856bdfe4356f7b26d893d2348dd6747104e960d921c0173ef",
+    "Emission.cpp": "68ba5bdbe32ca5cfada44ff7740d5d6397d23c2b71a1353a210407d75eec6bc2",
+    "sub_BSP.cpp": "7eaaa2708c3f75e207ef2fc1c0ea8da37f94e688caac967bee1c0d2e617b90a9",
+    "TSP_smc.cpp": "bf177a317be54410efaf71cbc637030e00984b1877a566fc72a84e08c11adeed",
+    "BSP_smc.hpp": "56b1934e54795a06e798f98d1f55b3abdb788be813ecfcb19d749cb8e00e4ec3",
+    "Interval.hpp": "f22568385c6ae27709126ed296efbe9da88dbf54959f37615862c505105ab4f4",
+    "TSP.hpp": "b363bcd4a4447acc06cde0e217526d87711c47e84eeb81197091278742aabd05",
+    "ARG.cpp": "1a8c638fe8d23a70f3f0793c05d1f47c02ebcaa8d4cf2fd2d511a2b99537fed8",
+    "Recombination.cpp": "37bb2f036e6c3a9a1cfc0cce88ecbae66f6e5b9c602d9ba4b9fcde19496a40f1",
+    "Trace_pruner.cpp": "14948a09d18b2a6d9ec6fb37806478a7c7adc795b9d20cfbd5b5ddc206afe0e1",
+    "fast_coalescent_calculator.hpp": "5a86f1022a6e9e04b9985afcdba985b1e48057bdc8257a8ca1d91d1edfe7bad7",
+    "Threader.cpp": "c83f40a41a03081e6c7a3eeb25931eb60fba513b86e59f81467b64afc93a6376",
+    "BSP.cpp": "598941d64929ed492b981d3bb454105654adb84068aa41dbb647692a4525205f",
+    "Branch.cpp": "528377b0621311c313801e9f4609102a508fe3f86a2ebe58b51540c8d5b38577",
+    "approx_BSP.cpp": "42e0de62ec032b49ffcee91e871bc7689b1d7ee03622df2ee81bf110b71a7f78",
+    "Test.cpp": "08e04aaa70f35596eec5bddb889e16a4cf3a8253cd1f8697e72f7fab1ba95bdc",
+    "Node.cpp": "1a8d858161fde6dcadeb6abf0bdd1d2e1641653b3051f6c8ba89545161046a5c",
+    "Fitch_reconstruction.hpp": "2485a70ab291642b649a214868073df99fdfe379868927f2eb5609ece993772c",
+    "succint_BSP.cpp": "a1b08ab6e8defe5f32bd750baf1ffbe44cd648cd4e9728224d321c95addd4be9",
+    "Threader_smc.hpp": "0cdaab1187c3ecbaf9214e13bc99c98f4d6fff89e30d5f72e324f20cbdfd206f",
+    "Pruner.hpp": "f2bcceacaeba6745f6cc0e3d2181ffa04eb60852e92f91d5f37a5c55ea9ad7cc",
+    "Sampler.cpp": "659b43dc3ddf4a74a27cf2dfe79e4cf4203dca8bd58f417a80a1e91e08a03356",
+    "Binary_emission.hpp": "a996162aa40a8402fe9da8347c5fbf28e9ee4fa660406dd1b49740083a6f69df",
+    "fast_BSP.cpp": "8a5fc9abc87add2cd9afccf9679952ee5862816737c19f0dc601300a359823b9",
+    "Rate_map.cpp": "f30fd8304b470f072e33e19f214d7bc438721e9ff5451aeedba030072db3db59",
+    "reduced_BSP.cpp": "553bb4fd760de13e5a8e2e666fe7e6bbb279c551122f0445b7d5da1031f3d1c4",
+    "fast_BSP_smc.cpp": "b0bc0e98f421203cd08c00a624b62214ddef32884850aa3bd5aada12b6fc0f63",
+    "Tree.cpp": "883c26edf920b283eaf6a68b1aa760a603ca809f9cf53d29143ac167b3328711",
+    "Threader.hpp": "91876d16654accbb34d9438a7b7824e755fe433dcadb74b41c0649f54545db23",
+    "BSP.hpp": "5ed3850902b9385665e115dd9e3c43a0c347df49782c468ca0103e059b1adde3",
+    "Branch.hpp": "c7db226b5ef73d6e1f771489a69719e24fe7a8dc293214cadbe7778a5bd9273d",
+    "approx_BSP.hpp": "006b2c2d19180b970ca3bc946d954d6a6bcd55e0514cab9f594c85736a57982d",
+    "Node.hpp": "80a32ab1a36fcf368d326897e4b1f25df3fa5aa157624910792c687b65fd6653",
+    "Test.hpp": "5cfda1ebc8fbfae88450cb328f8cb7596e3bc48b0e9742b4f1656a709fe37f5e",
+    "Fitch_reconstruction.cpp": "b023d237c5de4177a2b72539f0ea4f9c4145c4c9eef40b5edaff69681bc2a977",
+    "succint_BSP.hpp": "4dbc3ea8d5d7999c85a75f31645dca48b3d99ce8c5eee54fdc3dfc9211967a4f",
+    "Threader_smc.cpp": "68b4576428787b420b3dcde7aa1697efa2a790c2b9da44921804e547eb53a953",
+    "Pruner.cpp": "86cc881711577bcc1c16b4435d69bf0f86a79db591925f1cdf1ad9e0f2e3bb4a",
+    "Binary_emission.cpp": "154f81764cd774ac3041bb79fbd0fdc070130631169a867a2917dfc3d374382d",
+    "Sampler.hpp": "77857f3de7921bfd066bfaa435288e55914dac8a2e9963390f4487948e22520c",
+    "fast_BSP.hpp": "04742a4f8f60c0d5515732da127303c08394bc506837839e6515ebed613e0a69",
+    "reduced_BSP.hpp": "531b3a18e17c870d717098b11fa2b8d40dd61e5c4a0339b5bd6f1d853fb7b69c",
+    "Rate_map.hpp": "71e79bbbe500cc31f6e1a4866d604a652d5c9311f5ce91867c70a6e76606ec3e",
+    "fast_BSP_smc.hpp": "dbb96940c3d24abda500c22b45275ffd1cb9103054136cb309e11add2a1d8648",
+    "Tree.hpp": "492af4b2d55b06e84ede190cb9494a8a9b93cfe63ee32cd135a078f19488389e",
+    "RSP_smc.hpp": "e98136c39269d316fab9ba4be3e0aa1373ce94d1f0c405706e59bc77977af3e0",
+    "Polar_emission.hpp": "04a643fe0257d0cb7c9a6c6472a0a2bfcbc511a8f10cffa2d16682e720d21c01",
+    "Coalescent_calculator.hpp": "b323d83756c0f86540d0d2a943e6218dd4052b76dc42acf940d194b535d428dc",
+    "Scaler.cpp": "fc649dc388bbfb06d9676ea288f80921b2ef5712e2cf7956c5d3b23a4b498810",
+    "Reconstruction.cpp": "7e33ffc586b8af0272ae8be8fbf81818b45eb9bc9c143520a43640cb8e2a2f2a",
+    "approx_coalescent_calculator.hpp": "205dc1024749a7d0a516336f396485956e6156a9d57a304722e876fb1ae70b4e",
+    "Normalizer.cpp": "9f75638972cf62f4002f9e5095ee61507193eb2288d1884f483dfa224cfe4798",
+    "sub_BSP.hpp": "2e382c13659e7792e78aa82031472017c58325dfd029e020af8ec3e5412ed2e9",
+    "Emission.hpp": "8a711e5743547e782a619f2a433a8baaa6ae55e167099f76a76c8e2bc5a5088d",
+    "random_utils.hpp": "41bd60fed4ba3402ace0ae79ffcf920c40bdb1ed88b36300583f0e09ed456760",
+    "main.cpp": "71aecd125816e0bb37831efdfd1599bafa3558adfd112c05b367f5b1c9f5a2ca",
+    "TSP_smc.hpp": "b9d44664e860683a8f36b7c3cd1c13084c9a05fdd53d8b5ee97566ca277bde2b",
+    "TSP.cpp": "e4a99602cb22822096bac8de943ca337473f7f7d29d696d19d36547a295ac3f0",
+    "BSP_smc.cpp": "fde11f172a29c1d1fe2656a2f42e08f79430eb99ca14b082493e9f5744cc5004",
+    "Interval.cpp": "1e17ee429d5b77128ba09561466084b348eebf03138a55034cb765ec3cb778cc",
+    "Trace_pruner.hpp": "595dd7dd4b71785738922c83b07be55b3bb78bc8c89d3f10c18f68a6d258d148",
+    "Recombination.hpp": "848ddf2d90ad58687b70f6623a9bea23462df708d233a8964df41d17f99da7d4",
+    "ARG.hpp": "e5eff98d9e819bfaff36a63148f138acadd985a675c8fbc1abbfecdc9a0288cf",
+    "fast_coalescent_calculator.cpp": "887c90db9e09557af94dca7c1af21866a8cba8d89e1830a82169be74762e9aa6"
+  },
+  "screens": [
+    {
+      "retained": 50,
+      "conditions": [
+        {
+          "status": "unresolved",
+          "diagnostics": {
+            "diversity_fit": {
+              "rhat": 1.0872436306201785,
+              "ess": 16.039385922421168,
+              "status": "nonmixing"
+            },
+            "incompatibilities": {
+              "rhat": 1.7350991038342514,
+              "ess": 3.276902258989657,
+              "status": "nonmixing"
+            },
+            "deep_coalescence_fraction_h0": {
+              "rhat": 1.32101144730455,
+              "ess": 5.591345186277214,
+              "status": "nonmixing"
+            }
+          },
+          "note": "At least two informative statistics must pass; constant statistics cannot establish mixing",
+          "scenario": "null",
+          "retained": 50
+        },
+        {
+          "status": "unresolved",
+          "diagnostics": {
+            "diversity_fit": {
+              "rhat": 1.3304174290870516,
+              "ess": 5.154779610572132,
+              "status": "nonmixing"
+            },
+            "incompatibilities": {
+              "rhat": 1.4917835245617859,
+              "ess": 3.8953802979034964,
+              "status": "nonmixing"
+            },
+            "deep_coalescence_fraction_h0": {
+              "rhat": 1.7933210474680175,
+              "ess": 3.140387963661467,
+              "status": "nonmixing"
+            }
+          },
+          "note": "At least two informative statistics must pass; constant statistics cannot establish mixing",
+          "scenario": "intermediate",
+          "retained": 50
+        }
+      ]
+    },
+    {
+      "retained": 100,
+      "conditions": [
+        {
+          "status": "unresolved",
+          "diagnostics": {
+            "diversity_fit": {
+              "rhat": 1.7986581651434441,
+              "ess": 3.004360696031962,
+              "status": "nonmixing"
+            },
+            "incompatibilities": {
+              "rhat": 1.3005217672670752,
+              "ess": 5.283075602763863,
+              "status": "nonmixing"
+            },
+            "deep_coalescence_fraction_h0": {
+              "rhat": 1.1608962096318785,
+              "ess": 8.721823160607316,
+              "status": "nonmixing"
+            }
+          },
+          "note": "At least two informative statistics must pass; constant statistics cannot establish mixing",
+          "scenario": "null",
+          "retained": 100
+        },
+        {
+          "status": "unresolved",
+          "diagnostics": {
+            "diversity_fit": {
+              "rhat": 1.2140069808998089,
+              "ess": 9.635178700860065,
+              "status": "nonmixing"
+            },
+            "incompatibilities": {
+              "rhat": 1.2174176961241778,
+              "ess": 10.285545722219457,
+              "status": "nonmixing"
+            },
+            "deep_coalescence_fraction_h0": {
+              "rhat": 1.0305574552962136,
+              "ess": 23.175978275068736,
+              "status": "nonmixing"
+            }
+          },
+          "note": "At least two informative statistics must pass; constant statistics cannot establish mixing",
+          "scenario": "intermediate",
+          "retained": 100
+        }
+      ]
+    },
+    {
+      "retained": 200,
+      "conditions": [
+        {
+          "status": "unresolved",
+          "diagnostics": {
+            "diversity_fit": {
+              "rhat": 0.9977649053874927,
+              "ess": 71.10494051117557,
+              "status": "pass"
+            },
+            "incompatibilities": {
+              "rhat": 1.1403855473914553,
+              "ess": 17.122980334231816,
+              "status": "nonmixing"
+            },
+            "deep_coalescence_fraction_h0": {
+              "rhat": 1.0365593920146112,
+              "ess": 44.322705215679406,
+              "status": "nonmixing"
+            }
+          },
+          "note": "At least two informative statistics must pass; constant statistics cannot establish mixing",
+          "scenario": "null",
+          "retained": 200
+        },
+        {
+          "status": "unresolved",
+          "diagnostics": {
+            "diversity_fit": {
+              "rhat": 1.0644223513690318,
+              "ess": 43.260446785185955,
+              "status": "nonmixing"
+            },
+            "incompatibilities": {
+              "rhat": 1.1794119265269831,
+              "ess": 9.40606589453426,
+              "status": "nonmixing"
+            },
+            "deep_coalescence_fraction_h0": {
+              "rhat": 1.0346231356097448,
+              "ess": 39.798760118959734,
+              "status": "nonmixing"
+            }
+          },
+          "note": "At least two informative statistics must pass; constant statistics cannot establish mixing",
+          "scenario": "intermediate",
+          "retained": 200
+        }
+      ]
+    }
+  ],
+  "note": "Isolated patched SINGER native replay and chain-screen results are recorded. No qualifying inferred accuracy established."
+}

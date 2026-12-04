@@ -1,0 +1,11 @@
+{
+  "parent_simulation_seconds": 13.29835941735655,
+  "numeric_backend": "float64-audited",
+  "input_context_bp": 100000,
+  "evaluated_bp_per_haplotype": 100000,
+  "archie_inference_seconds": 1.2655220841988921,
+  "trace_true_arg_seconds": 1.7474605413153768,
+  "worker_cpu_seconds": 2.7923029999999986,
+  "worker_peak_rss_bytes": 413777920,
+  "resource_note": "RSS is a worker-lifetime high-water mark; contexts execute sequentially"
+}

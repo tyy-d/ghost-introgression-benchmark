@@ -1,0 +1,31 @@
+{
+  "source_excluded_bases": 494,
+  "focal_excluded_positions": [
+    4252,
+    15624,
+    28354,
+    29927,
+    30432,
+    30711,
+    39898,
+    43896,
+    44332,
+    46464,
+    51036,
+    51423,
+    54161,
+    56486,
+    67648,
+    69550,
+    74515,
+    78177,
+    78504,
+    78672,
+    80563,
+    87122,
+    87486,
+    97323,
+    99971
+  ],
+  "coordinate_system": "zero-based focal coordinates; source context filter retained in parent dataset"
+}

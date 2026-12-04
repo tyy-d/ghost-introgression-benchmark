@@ -26,7 +26,8 @@ def main():
     config = read_config(args.config or default_config)
     output = Path(args.output or default_output)
     if args.command == "view" and args.output is None:
-        candidates = [Path("results/context-v4"), Path("reports/context-v4/explorer-results"),
+        candidates = [Path("results/full-local-v5"), Path("reports/full-local-v5/explorer-results"),
+                      Path("results/context-v4"), Path("reports/context-v4/explorer-results"),
                       Path("results/anopheles-local-v3"), Path("reports/anopheles-local-v3/explorer-results"),
                       output, Path("reports/nov14-mvp/explorer-results")]
         output = next((path for path in candidates if path.exists()), output)

@@ -1,0 +1,15 @@
+--- a/Node.cpp
++++ b/Node.cpp
+@@ -31,10 +31,11 @@
+ 
+ void Node::write_state(double pos, double s) {
+     if (s == 0) {
+-        mutation_sites.erase(pos);
++        // Reset the cached iterator before erasing its map node.
+         if (it->first == pos) {
+             it = mutation_sites.begin();
+         }
++        mutation_sites.erase(pos);
+         return;
+     } else if (s == 1) {
+         mutation_sites[pos] = s;

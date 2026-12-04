@@ -1,3 +1,7 @@
+# December 3 full local extension
+
+The user authorized twelve cumulative hours. The full matrix in [full-local-plan.md](full-local-plan.md) is complete: 80 test parents and six validation parents. The current report is [full-local-v5](full-local-v5/research-report.md). Native repair is isolated and gated by sanitizer replay and independent-chain screening. Historical plans and results below remain preserved.
+
 # Research delivery plan, revised December 2, 2026
 
 The [paired context follow-up](context-followup-plan.md) has now completed its full

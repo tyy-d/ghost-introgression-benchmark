@@ -1,3 +1,7 @@
 # Preserve Matplotlib SVG path formatting and verbatim sanitizer evidence.
 reports/context-v4/*.svg -whitespace
 reports/context-v4/**/sanitizer-reproduction/native.txt -whitespace
+reports/full-local-v5/*.svg -whitespace
+reports/full-local-v5/evidence/native/*.txt -whitespace
+# Unified-diff context lines retain their required leading space.
+patches/*.patch -whitespace

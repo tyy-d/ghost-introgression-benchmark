@@ -1,0 +1,17 @@
+scenario	method	numeric_backend	short_ap	long_ap	difference_long_minus_short	ci_low	ci_high	paired_parent_regions	paired_ids	bootstrap_defined_draws	qualification
+double_size	archie	float64-audited	0.7503699070468428	0.7503699070468428	0.0	0.0	0.0	10	0,1,2,3,4,5,6,7,8,9	2000	paired parent-region bootstrap
+double_size	trace_true_arg	float64-audited	0.23209577397459077	0.803617183397661	0.5715214094230702	0.43702825881857693	0.7011285337545958	10	0,1,2,3,4,5,6,7,8,9	2000	paired parent-region bootstrap
+intermediate	archie	float64-audited	0.6359662345977404	0.6359662345977404	0.0	0.0	0.0	10	0,1,2,3,4,5,6,7,8,9	2000	paired parent-region bootstrap
+intermediate	trace_true_arg	float64-audited	0.2583760395172598	0.96502496408378	0.7066489245665202	0.4847768885089986	0.8691046677120513	10	0,1,2,3,4,5,6,7,8,9	2000	paired parent-region bootstrap
+null	archie	float64-audited						10	0,1,2,3,4,5,6,7,8,9	0	paired parent-region bootstrap
+null	trace_true_arg	float64-audited						10	0,1,2,3,4,5,6,7,8,9	0	paired parent-region bootstrap
+older	archie	float64-audited	0.2788439876385874	0.2788439876385874	0.0	0.0	0.0	10	0,1,2,3,4,5,6,7,8,9	2000	paired parent-region bootstrap
+older	trace_true_arg	float64-audited	0.565668477228093	0.9215218298680048	0.3558533526399118	0.20990944926295438	0.4923218580622416	10	0,1,2,3,4,5,6,7,8,9	2000	paired parent-region bootstrap
+rare	archie	float64-audited	0.6870891164512032	0.6870891164512032	0.0	0.0	0.0	10	0,1,2,3,4,5,6,7,8,9	1998	paired parent-region bootstrap
+rare	trace_true_arg	float64-audited	0.050162638454353536	0.9222106620678767	0.8720480236135232	0.6360946817997333	0.976420140545998	10	0,1,2,3,4,5,6,7,8,9	1998	paired parent-region bootstrap
+recent	archie	float64-audited	0.9528971427178801	0.9528971427178801	0.0	0.0	0.0	10	0,1,2,3,4,5,6,7,8,9	2000	paired parent-region bootstrap
+recent	trace_true_arg	float64-audited	0.052292468257936056	0.47956413554835486	0.4272716672904188	0.18752494203356834	0.6230248440150534	10	0,1,2,3,4,5,6,7,8,9	2000	paired parent-region bootstrap
+reference_admixed	archie	float64-audited	0.6102297836498555	0.6102297836498555	0.0	0.0	0.0	10	0,1,2,3,4,5,6,7,8,9	2000	paired parent-region bootstrap
+reference_admixed	trace_true_arg	float64-audited	0.12050589323957916	0.8892450315243107	0.7687391382847315	0.6601049677299924	0.8758820798798925	10	0,1,2,3,4,5,6,7,8,9	2000	paired parent-region bootstrap
+structure	archie	float64-audited						10	0,1,2,3,4,5,6,7,8,9	0	paired parent-region bootstrap
+structure	trace_true_arg	float64-audited						10	0,1,2,3,4,5,6,7,8,9	0	paired parent-region bootstrap

@@ -1,0 +1,8 @@
+{
+  "scenario": "reference_admixed",
+  "replicate": 3,
+  "haplotype": "h12",
+  "integrated_absolute_score_change_bp": 99932.8667609635,
+  "short_path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/full-local-v5/pairs/test/reference_admixed/3/short",
+  "long_path": "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/results/full-local-v5/pairs/test/reference_admixed/3/long"
+}

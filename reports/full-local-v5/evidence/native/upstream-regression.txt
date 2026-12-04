@@ -1,0 +1,68 @@
+=================================================================
+==20265==ERROR: AddressSanitizer: heap-use-after-free on address 0x000103400b30 at pc 0x0001006d401c bp 0x00016f72dff0 sp 0x00016f72dfe8
+READ of size 8 at 0x000103400b30 thread T0
+==20265==WARNING: external symbolizer didn't start up correctly!
+==20265==WARNING: Can't write to symbolizer at fd 4
+==20265==WARNING: external symbolizer didn't start up correctly!
+==20265==WARNING: Can't write to symbolizer at fd 5
+==20265==WARNING: external symbolizer didn't start up correctly!
+==20265==WARNING: Can't write to symbolizer at fd 6
+==20265==WARNING: external symbolizer didn't start up correctly!
+==20265==WARNING: Can't write to symbolizer at fd 7
+==20265==WARNING: external symbolizer didn't start up correctly!
+==20265==WARNING: Failed to use and restart external symbolizer!
+    #0 0x1006d4018 in Node::write_state(double, double)+0x2f4 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-repaired/node-regression-upstream:arm64+0x100004018)
+    #1 0x1006d1d9c in main+0x108 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-repaired/node-regression-upstream:arm64+0x100001d9c)
+    #2 0x1837690dc  (<unknown module>)
+
+0x000103400b30 is located 32 bytes inside of 48-byte region [0x000103400b10,0x000103400b40)
+freed by thread T0 here:
+    #0 0x100fb1b8c in wrap__ZdlPv+0x74 (/Library/Developer/CommandLineTools/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.asan_osx_dynamic.dylib:arm64e+0x61b8c)
+    #1 0x1006deb9c in std::__1::__tree<std::__1::__value_type<double, double>, std::__1::__map_value_compare<double, std::__1::__value_type<double, double>, std::__1::less<double>, true>, std::__1::allocator<std::__1::__value_type<double, double>>>::erase(std::__1::__tree_const_iterator<std::__1::__value_type<double, double>, std::__1::__tree_node<std::__1::__value_type<double, double>, void*>*, long>)+0x110 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-repaired/node-regression-upstream:arm64+0x10000eb9c)
+    #2 0x1006de7b0 in unsigned long std::__1::__tree<std::__1::__value_type<double, double>, std::__1::__map_value_compare<double, std::__1::__value_type<double, double>, std::__1::less<double>, true>, std::__1::allocator<std::__1::__value_type<double, double>>>::__erase_unique<double>(double const&)+0x54 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-repaired/node-regression-upstream:arm64+0x10000e7b0)
+    #3 0x1006d3e18 in Node::write_state(double, double)+0xf4 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-repaired/node-regression-upstream:arm64+0x100003e18)
+    #4 0x1006d1d9c in main+0x108 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-repaired/node-regression-upstream:arm64+0x100001d9c)
+    #5 0x1837690dc  (<unknown module>)
+
+previously allocated by thread T0 here:
+    #0 0x100fb174c in wrap__Znwm+0x74 (/Library/Developer/CommandLineTools/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.asan_osx_dynamic.dylib:arm64e+0x6174c)
+    #1 0x1006de1d4 in std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<double, double>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<double, double>, void*>>>> std::__1::__tree<std::__1::__value_type<double, double>, std::__1::__map_value_compare<double, std::__1::__value_type<double, double>, std::__1::less<double>, true>, std::__1::allocator<std::__1::__value_type<double, double>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<double const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<double const&>&&, std::__1::tuple<>&&)+0xe0 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-repaired/node-regression-upstream:arm64+0x10000e1d4)
+    #2 0x1006dde78 in std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<double, double>, std::__1::__tree_node<std::__1::__value_type<double, double>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<double, double>, std::__1::__map_value_compare<double, std::__1::__value_type<double, double>, std::__1::less<double>, true>, std::__1::allocator<std::__1::__value_type<double, double>>>::__emplace_unique_key_args<double, std::__1::piecewise_construct_t const&, std::__1::tuple<double const&>, std::__1::tuple<>>(double const&, std::__1::piecewise_construct_t const&, std::__1::tuple<double const&>&&, std::__1::tuple<>&&)+0x154 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-repaired/node-regression-upstream:arm64+0x10000de78)
+    #3 0x1006d2ccc in std::__1::map<double, double, std::__1::less<double>, std::__1::allocator<std::__1::pair<double const, double>>>::operator[](double const&)+0x108 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-repaired/node-regression-upstream:arm64+0x100002ccc)
+    #4 0x1006d3ec4 in Node::write_state(double, double)+0x1a0 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-repaired/node-regression-upstream:arm64+0x100003ec4)
+    #5 0x1006d1d78 in main+0xe4 (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-repaired/node-regression-upstream:arm64+0x100001d78)
+    #6 0x1837690dc  (<unknown module>)
+
+SUMMARY: AddressSanitizer: heap-use-after-free (/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-repaired/node-regression-upstream:arm64+0x100004018) in Node::write_state(double, double)+0x2f4
+Shadow bytes around the buggy address:
+  0x000103400880: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x000103400900: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x000103400980: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x000103400a00: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x000103400a80: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+=>0x000103400b00: fa fa fd fd fd fd[fd]fd fa fa 00 00 00 00 00 00
+  0x000103400b80: fa fa 00 00 00 00 00 00 fa fa 00 00 00 00 00 05
+  0x000103400c00: fa fa 00 00 00 00 00 00 fa fa 00 00 00 00 00 00
+  0x000103400c80: fa fa 00 00 00 00 00 00 fa fa 00 00 00 00 00 07
+  0x000103400d00: fa fa 00 00 00 00 00 00 fa fa 00 00 00 00 00 05
+  0x000103400d80: fa fa 00 00 00 00 00 00 fa fa 00 00 00 00 00 05
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==20265==ABORTING

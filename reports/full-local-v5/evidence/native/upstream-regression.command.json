@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Users/thomasyi/Desktop/Cornell/jun/BIO/ghost-introgression-benchmark/.tools/singer-repaired/node-regression-upstream"
+  ],
+  "cwd": null,
+  "seconds": 0.8498818324878812,
+  "returncode": -6,
+  "status": "failed",
+  "cpu_seconds_sampled": null,
+  "peak_tree_rss_bytes_sampled": null,
+  "sampling_seconds": 0.1,
+  "sampling_available": false,
+  "cleanup_error": null,
+  "resource_note": "Sampled process-tree lower bounds; very short-lived processes may be missed"
+}

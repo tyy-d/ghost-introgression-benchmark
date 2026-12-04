@@ -138,3 +138,29 @@ can instead use `scripts/bootstrap.sh` and the project-local Conda environment.
 Python package versions are in `requirements.lock.txt`; R session details and
 upstream source commits are saved with the reports/configuration. Bulk genomes,
 ARGs, environments and models remain ignored.
+
+## December 3 full local campaign
+
+The expanded matrix completed 80 independent 1-Mb test parents (eight histories,
+ten per history), each with two matched contexts, and six new validation parents.
+The new validation baseline freezes thresholds across all stress histories.
+The size-mismatch control explicitly doubles every demographic size epoch while
+retaining baseline inference settings and the independently trained ArchIE model.
+Historical result files are unchanged.
+
+All 56 tests pass. Fresh simulation reproduces both methods' inputs and predictions
+in both contexts. The 160 processed context runs (320 method/context rows) reproduce
+local summaries and bootstrap intervals exactly; the full-data explorer passes
+all three views, context switching and immutable threshold-preview checks.
+
+An isolated SINGER iterator-lifetime patch passes the upstream-failing regression
+and full 100-iteration sanitizer replay. All twelve production pilot chains finish
+without retries across 50/100/200 retained/burn-in samples, thinning five. None of
+the settings meets the complete split-Rhat/ESS screen. Inferred accuracy remains
+unclaimed; successful native execution does not establish posterior convergence.
+Patch, source/binary hashes, commands, statistics and compact diagnostic evidence
+are included in full-local-v5. Raw genomes, ARGs and binaries remain ignored.
+
+See [the full report](full-local-v5/research-report.md). The twelve-hour cumulative
+ledger carries forward all 3,840.64 seconds of prior computation; its final total
+is in full-local-v5/budget.json. No additional jobs are scheduled to fill unused time.

@@ -1,0 +1,33 @@
+comparison_panel	scenario	method	average_precision	ci_low	ci_high	donor_prevalence	regions	bootstrap_defined_draws	qualification	context_label	numeric_backend
+oracle-genealogy	double_size	archie	0.7503699070468428	0.6015481991112441	0.8421500894428178	0.049587543689223156	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	long	float64-audited
+oracle-genealogy	double_size	trace_true_arg	0.803617183397661	0.7156796670478246	0.9215069252400403	0.049587543689223156	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	long	float64-audited
+oracle-genealogy	intermediate	archie	0.6359662345977404	0.49013780777608734	0.7280522206944654	0.025983544562142087	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	long	float64-audited
+oracle-genealogy	intermediate	trace_true_arg	0.96502496408378	0.9439651001316964	0.9795674552077765	0.025983544562142087	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	long	float64-audited
+oracle-genealogy	null	archie				0.0	10	0	secondary PR-curve summary; frozen FDR endpoint unchanged	long	float64-audited
+oracle-genealogy	null	trace_true_arg				0.0	10	0	secondary PR-curve summary; frozen FDR endpoint unchanged	long	float64-audited
+oracle-genealogy	older	archie	0.2788439876385874	0.18688645742462617	0.35504711372248965	0.04944847202990307	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	long	float64-audited
+oracle-genealogy	older	trace_true_arg	0.9215218298680048	0.8549675269812532	0.9656428505617556	0.04944847202990307	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	long	float64-audited
+oracle-genealogy	rare	archie	0.6870891164512032	0.28418448352160713	0.8746620532458144	0.008371294873641588	10	1998	secondary PR-curve summary; frozen FDR endpoint unchanged	long	float64-audited
+oracle-genealogy	rare	trace_true_arg	0.9222106620678767	0.7727934895392415	0.9904355522604426	0.008371294873641588	10	1998	secondary PR-curve summary; frozen FDR endpoint unchanged	long	float64-audited
+oracle-genealogy	recent	archie	0.9528971427178801	0.879657569541242	0.9815676306106066	0.05122287352768448	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	long	float64-audited
+oracle-genealogy	recent	trace_true_arg	0.47956413554835486	0.24440419532357865	0.664892146537937	0.05122287352768448	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	long	float64-audited
+oracle-genealogy	reference_admixed	archie	0.6102297836498555	0.330131825314181	0.7911202447056518	0.055296823436883996	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	long	float64-audited
+oracle-genealogy	reference_admixed	trace_true_arg	0.8892450315243107	0.7820793799946182	0.9837206881541856	0.055296823436883996	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	long	float64-audited
+oracle-genealogy	structure	archie				0.0	10	0	secondary PR-curve summary; frozen FDR endpoint unchanged	long	float64-audited
+oracle-genealogy	structure	trace_true_arg				0.0	10	0	secondary PR-curve summary; frozen FDR endpoint unchanged	long	float64-audited
+oracle-genealogy	double_size	archie	0.7503699070468428	0.6015481991112441	0.8421500894428178	0.049587543689223156	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	short	float64-audited
+oracle-genealogy	double_size	trace_true_arg	0.23209577397459077	0.14026953936243297	0.3650485698591828	0.049587543689223156	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	short	float64-audited
+oracle-genealogy	intermediate	archie	0.6359662345977404	0.49013780777608734	0.7280522206944654	0.025983544562142087	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	short	float64-audited
+oracle-genealogy	intermediate	trace_true_arg	0.2583760395172598	0.08687900171485705	0.4834426215313913	0.025983544562142087	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	short	float64-audited
+oracle-genealogy	null	archie				0.0	10	0	secondary PR-curve summary; frozen FDR endpoint unchanged	short	float64-audited
+oracle-genealogy	null	trace_true_arg				0.0	10	0	secondary PR-curve summary; frozen FDR endpoint unchanged	short	float64-audited
+oracle-genealogy	older	archie	0.2788439876385874	0.18688645742462617	0.35504711372248965	0.04944847202990307	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	short	float64-audited
+oracle-genealogy	older	trace_true_arg	0.565668477228093	0.4366933046703955	0.7168939594852377	0.04944847202990307	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	short	float64-audited
+oracle-genealogy	rare	archie	0.6870891164512032	0.28418448352160713	0.8746620532458144	0.008371294873641588	10	1998	secondary PR-curve summary; frozen FDR endpoint unchanged	short	float64-audited
+oracle-genealogy	rare	trace_true_arg	0.050162638454353536	0.00490998117904816	0.20689285956147424	0.008371294873641588	10	1998	secondary PR-curve summary; frozen FDR endpoint unchanged	short	float64-audited
+oracle-genealogy	recent	archie	0.9528971427178801	0.879657569541242	0.9815676306106066	0.05122287352768448	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	short	float64-audited
+oracle-genealogy	recent	trace_true_arg	0.052292468257936056	0.02729891080825055	0.08035227423960718	0.05122287352768448	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	short	float64-audited
+oracle-genealogy	reference_admixed	archie	0.6102297836498555	0.330131825314181	0.7911202447056518	0.055296823436883996	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	short	float64-audited
+oracle-genealogy	reference_admixed	trace_true_arg	0.12050589323957916	0.08401591783276499	0.18673054027270394	0.055296823436883996	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged	short	float64-audited
+oracle-genealogy	structure	archie				0.0	10	0	secondary PR-curve summary; frozen FDR endpoint unchanged	short	float64-audited
+oracle-genealogy	structure	trace_true_arg				0.0	10	0	secondary PR-curve summary; frozen FDR endpoint unchanged	short	float64-audited
