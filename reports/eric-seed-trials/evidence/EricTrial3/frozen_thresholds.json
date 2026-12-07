@@ -1,0 +1,94 @@
+{
+  "status": "frozen",
+  "source_role": "validation",
+  "operating_points": {
+    "short": {
+      "archie": {
+        "threshold": null,
+        "status": "no qualifying operating point",
+        "target_fdr": 0.05
+      },
+      "trace_true_arg": {
+        "threshold": null,
+        "status": "no qualifying operating point",
+        "target_fdr": 0.05
+      }
+    },
+    "long": {
+      "archie": {
+        "threshold": null,
+        "status": "no qualifying operating point",
+        "target_fdr": 0.05
+      },
+      "trace_true_arg": {
+        "threshold": 0.9999994855973647,
+        "status": "qualified",
+        "target_fdr": 0.05,
+        "validation_recall": 0.5119061997265608,
+        "validation_fdr": 0.049037469149652235,
+        "validation_called_bases": 222850.0
+      }
+    }
+  },
+  "thresholds": {
+    "short": {
+      "archie": null,
+      "trace_true_arg": null
+    },
+    "long": {
+      "archie": null,
+      "trace_true_arg": 0.9999994855973647
+    }
+  },
+  "validation_runs": [
+    {
+      "path": "pairs/validation/intermediate/0/short",
+      "fingerprint": "b8a56c3975224d49e8b51042ba46062a627c4b6336e10a99f327a9e0d32eec02"
+    },
+    {
+      "path": "pairs/validation/intermediate/1/short",
+      "fingerprint": "389603722ee14a472f2af63926bea75ca608cbfe673943b8a85b51623c9b1f82"
+    },
+    {
+      "path": "pairs/validation/intermediate/2/short",
+      "fingerprint": "d98eb4085ce78ff00b03585614c2e4b293b80be5d7b2176b1ce2af5a938ce281"
+    },
+    {
+      "path": "pairs/validation/intermediate/3/short",
+      "fingerprint": "30d5ef7ce00a44cef7416b299901846455536d82b190aa3e1587d92ed62ee37d"
+    },
+    {
+      "path": "pairs/validation/intermediate/4/short",
+      "fingerprint": "3055d8b611d329c2b04d2f8d8087e24e72ab98fe119c1a5c036cf4b133d4a788"
+    },
+    {
+      "path": "pairs/validation/intermediate/5/short",
+      "fingerprint": "225fdce1e2a4603235891a54848494daffd6dcb799657add730618f33eb9f0c0"
+    },
+    {
+      "path": "pairs/validation/intermediate/0/long",
+      "fingerprint": "815f85a5b582b3b5624fc4ca62c9917f1d117bec2940123658da992b0ede625c"
+    },
+    {
+      "path": "pairs/validation/intermediate/1/long",
+      "fingerprint": "bc766a9191a18d9ba225be08c1c99651c69fe168f4813c7d0881075bb94e7a3d"
+    },
+    {
+      "path": "pairs/validation/intermediate/2/long",
+      "fingerprint": "fc639477045a40bc8fcaeb3721c97c19d0ad38184a25bdaef4436d0eadedd5f8"
+    },
+    {
+      "path": "pairs/validation/intermediate/3/long",
+      "fingerprint": "0f4137051a3b751722620a3dd38872ab2ad6b2c50af1c09128acf068068a9a04"
+    },
+    {
+      "path": "pairs/validation/intermediate/4/long",
+      "fingerprint": "323947a4892531cdf2f9a327bf547ace5e0489de48dcab7f914efd2c7b95c120"
+    },
+    {
+      "path": "pairs/validation/intermediate/5/long",
+      "fingerprint": "701f51d01ba95e3dd57051354655a4f2a8caeda20caf443588c0810706fc3f43"
+    }
+  ],
+  "protocol_sha256": "89fd908fcdd8c41525644032076658ea823024b711a62cdbb42ae22043eb4e54"
+}
