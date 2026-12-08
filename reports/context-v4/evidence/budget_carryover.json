@@ -1,9 +1,0 @@
-{
-  "source": "results/anopheles-local-v3/budget.json",
-  "record": {
-    "running": false,
-    "elapsed_seconds": 2228.3796993764117,
-    "limit_seconds": 43200,
-    "ended_at": 1796015743.7199411
-  }
-}

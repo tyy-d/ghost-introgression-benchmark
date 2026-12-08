@@ -1,9 +1,0 @@
-scenario	method	numeric_backend	short_ap	long_ap	difference_long_minus_short	ci_low	ci_high	paired_parent_regions	paired_ids	bootstrap_defined_draws	qualification
-intermediate	archie	float64-audited	0.7337305808859819	0.7337305808859819	0.0	0.0	0.0	10	0,1,2,3,4,5,6,7,8,9	2000	paired parent-region bootstrap
-intermediate	trace_true_arg	float64-audited	0.2386714479290087	0.7836586469276966	0.5449871989986879	0.3434775361020912	0.7317472449395461	10	0,1,2,3,4,5,6,7,8,9	2000	paired parent-region bootstrap
-null	archie	float64-audited						10	0,1,2,3,4,5,6,7,8,9	0	paired parent-region bootstrap
-null	trace_true_arg	float64-audited						10	0,1,2,3,4,5,6,7,8,9	0	paired parent-region bootstrap
-older	archie	float64-audited	0.26111844402059287	0.26111844402059287	0.0	0.0	0.0	10	0,1,2,3,4,5,6,7,8,9	2000	paired parent-region bootstrap
-older	trace_true_arg	float64-audited	0.5256577454036068	0.9517856827672495	0.42612793736364274	0.3583293173505131	0.49768316065126034	10	0,1,2,3,4,5,6,7,8,9	2000	paired parent-region bootstrap
-recent	archie	float64-audited	0.8928970454109382	0.8928970454109382	0.0	0.0	0.0	10	0,1,2,3,4,5,6,7,8,9	2000	paired parent-region bootstrap
-recent	trace_true_arg	float64-audited	0.07800904659838209	0.45739744746104494	0.37938840086266284	0.2732051603105205	0.4948764825251601	10	0,1,2,3,4,5,6,7,8,9	2000	paired parent-region bootstrap

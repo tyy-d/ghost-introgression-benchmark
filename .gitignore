@@ -14,3 +14,9 @@ __pycache__/
 .env
 *.log
 configs/local*.yaml
+
+# Written report and generated narrative sources are submitted separately.
+/output/pdf/
+/reports/full-local-v5/*-source.md
+/reports/full-local-v5/research-report.md
+/reports/full-local-v5/pr_curves.tsv

@@ -1,5 +1,0 @@
-comparison_panel	scenario	second_method	difference_ap_minus_archie	ci_low	ci_high	paired_regions	bootstrap_defined_draws
-oracle-genealogy	intermediate	trace_true_arg	-0.4451763687764982	-0.6270363973571248	-0.17932785213873523	10	2000
-oracle-genealogy	null	trace_true_arg				10	0
-oracle-genealogy	older	trace_true_arg	0.12586524481263023	0.06388618428396753	0.20217035482987036	10	2000
-oracle-genealogy	recent	trace_true_arg	-0.9215646511423214	-0.9548662528346712	-0.8824319405563866	10	2000

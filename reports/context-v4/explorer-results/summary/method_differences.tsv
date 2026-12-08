@@ -1,9 +1,0 @@
-comparison_panel	scenario	second_method	difference_ap_minus_archie	ci_low	ci_high	paired_regions	bootstrap_defined_draws	context_label	numeric_backend
-oracle-genealogy	intermediate	trace_true_arg	0.049928066041714736	-0.06707549066427076	0.16456863441604533	10	2000	long	float64-audited
-oracle-genealogy	null	trace_true_arg				10	0	long	float64-audited
-oracle-genealogy	older	trace_true_arg	0.6906672387466566	0.6386854444030966	0.7598872597256957	10	2000	long	float64-audited
-oracle-genealogy	recent	trace_true_arg	-0.43549959794989324	-0.5429538261235951	-0.3248204934941975	10	2000	long	float64-audited
-oracle-genealogy	intermediate	trace_true_arg	-0.4950591329569731	-0.6174204197572564	-0.34313472958437613	10	2000	short	float64-audited
-oracle-genealogy	null	trace_true_arg				10	0	short	float64-audited
-oracle-genealogy	older	trace_true_arg	0.2645393013830139	0.1674882845244479	0.369968999676325	10	2000	short	float64-audited
-oracle-genealogy	recent	trace_true_arg	-0.8148879988125561	-0.8529770914752551	-0.7691952786733585	10	2000	short	float64-audited

@@ -105,7 +105,7 @@ def budgeted_audit(config, root):
     if not (root / 'budget.json').exists():
         source = ROOT / 'results/anopheles-local-v3/budget.json'
         if not source.exists():
-            source = ROOT / 'reports/anopheles-local-v3/budget.json'
+            source = ROOT / 'reports/full-local-v5/evidence/historical-anopheles-budget.json'
         prior = json.loads(source.read_text())
         if prior.get('running'):
             raise ValueError('Prior budget requires reconciliation')

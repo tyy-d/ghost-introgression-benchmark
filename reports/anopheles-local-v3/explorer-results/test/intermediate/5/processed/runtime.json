@@ -1,9 +1,0 @@
-{
-  "archie_training_seconds_one_time": 231.45595383271575,
-  "archie_inference_seconds": 1.2106403345242143,
-  "trace_true_arg_seconds": 1.8672381658107042,
-  "worker_cpu_seconds": 3.349374,
-  "children_cpu_seconds": 0.29865699999999995,
-  "worker_peak_rss_bytes": 346849280,
-  "largest_child_peak_rss_bytes": 118947840
-}

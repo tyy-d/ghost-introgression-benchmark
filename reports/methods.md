@@ -32,23 +32,47 @@ commit `eb8e39b1a15be4a9a4df4fdaab61847bf73515d7`. Extract genealogical statisti
 on a 1-kb grid for each retained posterior ARG and average them before fitting the
 upstream TRACE HMM. State 1 is archaic, following upstream output utilities.
 
-Run SINGER with the configured mutation/recombination ratio, population size, and
-polarized VCF. Convert retained posterior samples with its accompanying converter.
-Use the upstream `singer_master` wrapper, which can recover from native crashes
-using its documented debug/resume path; retain its logged seeds and retries.
-Account separately for ARG inference and TRACE computation and report their sum.
-The short smoke chain is only a functional test; inspect convergence before a
-scientific performance comparison. True ARGs are separately labeled diagnostics.
+The completed full campaign supplies true simulated genealogies to TRACE, with
+population and migration labels removed. This is an oracle information advantage,
+not a comparison of full sequence-analysis pipelines. Each independent parent
+provides short and long input contexts; both are scored on the identical central
+100 kb. ArchIE focal predictions must agree exactly across those contexts.
+
+The isolated float64 TRACE extension changes two Cython local declarations to
+double precision and uses an explicit 1e-12 transition boundary. Its numerical
+reference audit, source/binary hashes and limited sensitivity checks are retained
+in the current evidence directory. Historical numerical backends are not pooled.
+
+The separate reconstruction investigation applies the explicit SINGER iterator-
+lifetime patch, tests it against the upstream-failing regression, and replays the
+failing input under sanitizers. Twelve production chains finished without retries,
+but no 50/100/200 retained/burn-in setting (thinning five) passed the complete
+split-Rhat <=1.05 and ESS >=50 screen. Scalar diagnostics are only screening
+proxies; constant statistics do not establish mixing. Inferred accuracy and
+reconstruction-loss estimates remain unclaimed. Oracle TRACE timing excludes
+ARG reconstruction; reused ArchIE training is accounted for separately.
 
 ## Evaluation
 
-Project coordinates are zero-based half-open, VCF is one-based. Both predictions
-and truth are integrated over the same callable bases and 50-kb grid. Classify
-grid cells by their callable-weighted truth fraction; report ambiguous cells
-separately. Precision–recall uses probability thresholds, and the full benchmark
-freezes an F1-optimal validation threshold before test-scenario evaluation.
+Primary scoring uses exact intersections between called and true donor ancestry
+over all callable bases, including mixed-ancestry regions, at native prediction
+resolution. TP, FP, FN and TN are base counts. Coordinates are zero-based half-open;
+VCF positions are one-based. Common 50-kb window scores are secondary diagnostics.
 
-The structure-only scenario allows low continuous migration between ancestral
-populations after target/reference divergence, with no recent pulse. Any detections
-are reported as departures under this alternative history, not proof that the
-detector is wrong: that model does include ancient movement of lineages.
+Six independent baseline validation parents select context-specific thresholds
+that maximize recall subject to estimated nonempty-call FDR <=5%, with stricter
+thresholds preferred on ties. The fixed ArchIE model is not retrained on test
+histories. Thresholds freeze before all stress tests. No qualifying nonempty
+operating point means abstention; precision and FDR are undefined for empty calls.
+Achieved test FDR is reported separately from the validation target.
+
+Confidence intervals use 2,000 bootstrap draws of independent parent regions,
+paired across methods and contexts. Crops, haplotypes and bases are not independent
+replicates. The pure null is also summarized by false-called kb/Mb. The ancestral-
+structure scenario contains migration and is interpreted as an alternative-history
+call rate rather than ordinary false-positive accuracy.
+
+Illustrative context tracks maximize integrated absolute score change without
+filtering on truth; they are extreme examples, not typical effects. Missing,
+failed or corrupted outputs never become zero-ancestry predictions. Run manifests,
+frozen thresholds, sample/mask controls and numerical hashes support verification.

@@ -73,7 +73,7 @@ def package(root: Path, destination: Path, model: Path, expected_parents=40):
         "not resumable inference runs. Predictions, truth-intersection segments, masks, "
         "software provenance and frozen operating points are included. "
         "Raw genotypes, ARGs, models and binaries are omitted.\n\n"
-        "Run `ghostbench view --output reports/context-v4/explorer-results`.\n"
+        f"Run `ghostbench view --output {bundle.as_posix()}`.\n"
     )
     return record
 

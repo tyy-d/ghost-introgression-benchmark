@@ -1,1 +1,0 @@
-.tools/singer/singer: Mach-O 64-bit executable arm64

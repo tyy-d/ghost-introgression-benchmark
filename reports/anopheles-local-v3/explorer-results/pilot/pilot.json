@@ -1,9 +1,0 @@
-{
-  "fingerprint": "6128d8b516f1ae89dc90bbdabc0c33afe963eba1d6394a367db82bf4b72cbb81",
-  "status": "interrupted",
-  "finished": true,
-  "attempts": [],
-  "statistic_definition": "50-kb diversity MSE, unmapped sites, topology-only deep-coalescence fraction for h0 (not ancestry calls)",
-  "error": "KeyboardInterrupt: ",
-  "elapsed_seconds": 201.60991774965078
-}

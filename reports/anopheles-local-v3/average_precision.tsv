@@ -1,9 +1,0 @@
-comparison_panel	scenario	method	average_precision	ci_low	ci_high	donor_prevalence	regions	bootstrap_defined_draws	qualification
-oracle-genealogy	intermediate	archie	0.7082805888100184	0.5488309535355214	0.8139576987817844	0.04210683499015512	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged
-oracle-genealogy	intermediate	trace_true_arg	0.26310422003352024	0.15807102164144288	0.39996222555948896	0.04210683499015512	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged
-oracle-genealogy	null	archie				0.0	10	0	secondary PR-curve summary; frozen FDR endpoint unchanged
-oracle-genealogy	null	trace_true_arg				0.0	10	0	secondary PR-curve summary; frozen FDR endpoint unchanged
-oracle-genealogy	older	archie	0.3852533244123238	0.3172730355235724	0.43472963719721336	0.06373481727701072	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged
-oracle-genealogy	older	trace_true_arg	0.511118569224954	0.4760029220092582	0.5534891449875036	0.06373481727701072	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged
-oracle-genealogy	recent	archie	0.9529542308831893	0.9089492686758369	0.9861426580209979	0.0465456066376224	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged
-oracle-genealogy	recent	trace_true_arg	0.03138957974086789	0.020249714755328566	0.044326433935646566	0.0465456066376224	10	2000	secondary PR-curve summary; frozen FDR endpoint unchanged
